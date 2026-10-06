@@ -1,65 +1,588 @@
 # Historias de Usuario
- 
+
 ## 1. Gestión de las obras
- 
+
 ### Historia 1.1
- 
+
 **Como usuario, quiero marcar una obra con un estado básico (quiero ver o leer / visto o leído) para organizar el contenido.**
- 
+
 #### Criterios de aceptación
- 
+
 - Puedo cambiar el estado del contenido en cualquier momento.
 - El estado del contenido se refleja en mi perfil y en mis listas.
 - El estado es diferente según el tipo de obra (libro, película, serie, videojuego o música).
- 
+
 ---
- 
+
 ### Historia 1.2
- 
+
 **Como usuario, quiero ver la ficha técnica detallada de una obra para consultar sus datos formales.**
- 
+
 #### Criterios de aceptación
- 
+
 - La ficha incluye los metadatos relevantes según el tipo de obra.
 - La ficha muestra autores, reparto o creadores.
 - La ficha muestra mi estado personal sobre la obra.
 - La ficha muestra mi valoración si existe.
- 
+
 ---
- 
+
 ### Historia 1.3
- 
+
 **Como autor, quiero poder subir mi obra a la plataforma para que los usuarios puedan descubrirla.**
- 
+
 #### Criterios de aceptación
- 
+
 - Puedo crear una ficha nueva.
 - La ficha queda pendiente de validación.
 - Puedo editar la información enviada.
 - Puedo consultar el estado de validación.
- 
+
 ---
- 
+
 ### Historia 1.4
- 
+
 **Como usuario, quiero valorar una obra mediante estrellas para reflejar mi opinión de forma rápida.**
- 
+
 #### Criterios de aceptación
- 
+
 - Puedo asignar entre 0 y 5 estrellas.
 - Puedo modificar mi valoración.
 - La valoración se guarda en mi perfil.
 - La valoración aparece en la ficha de la obra.
- 
+
 ---
- 
+
 ### Historia 1.5
- 
+
 **Como usuario, quiero escribir una reseña de una obra para compartir una opinión más detallada.**
- 
+
 #### Criterios de aceptación
- 
+
 - Puedo escribir una reseña de hasta 200 palabras.
 - Puedo editar mi reseña.
 - Puedo eliminar mi reseña.
 - La reseña aparece en mi perfil.
+
+---
+
+### Historia 1.6
+
+**Como usuario, quiero crear listas personalizadas para organizar mis obras.**
+
+#### Criterios de aceptación
+
+- Puedo asignar un nombre a la lista.
+- Puedo seleccionar si es pública o privada.
+- Puedo acceder a ella desde mi perfil.
+- Puedo modificar sus datos posteriormente.
+
+---
+
+### Historia 1.7
+
+**Como usuario, quiero añadir obras a mis listas para organizarlas según mis propios criterios.**
+
+#### Criterios de aceptación
+
+- Puedo añadir una obra a varias listas.
+- Puedo eliminar una obra de una lista.
+- Puedo consultar cuántas obras contiene una lista.
+- Los cambios se guardan automáticamente.
+
+---
+
+### Historia 1.8
+
+**Como usuario, quiero registrar mi progreso en una obra para saber cuánto me falta para completarla.**
+
+#### Criterios de aceptación
+
+- En libros puedo registrar páginas leídas.
+- En series puedo registrar episodios vistos.
+- En videojuegos puedo registrar porcentaje completado.
+- El progreso se muestra en mi perfil.
+
+---
+
+### Historia 1.9
+
+**Como usuario, quiero marcar una obra como abandonada para reflejar que no deseo continuarla.**
+
+#### Criterios de aceptación
+
+- Puedo establecer el estado "Abandonado".
+- El estado se muestra en mi perfil.
+- Puedo cambiar posteriormente a otro estado.
+- La obra permanece registrada en mi historial.
+
+---
+
+### Historia 1.10
+
+**Como usuario, quiero consultar estadísticas de mi actividad para conocer mis hábitos de consumo cultural.**
+
+#### Criterios de aceptación
+
+- Puedo ver el número de películas vistas.
+- Puedo ver el número de libros leídos.
+- Puedo consultar mis géneros favoritos.
+- Puedo filtrar estadísticas por periodo temporal.
+
+---
+
+### Historia 1.11
+
+**Como usuario, quiero exportar mis datos personales para conservar una copia de mi actividad.**
+
+#### Criterios de aceptación
+
+- Puedo exportar listas.
+- Puedo exportar valoraciones.
+- Puedo exportar reseñas.
+- El archivo se descarga correctamente.
+
+---
+
+## 2. Descubrir contenido
+
+### Historia 2.1
+
+**Como usuario, quiero conocer en qué plataformas está disponible una obra para acceder a ella fácilmente.**
+
+#### Criterios de aceptación
+
+- La disponibilidad aparece en la ficha técnica.
+- La información se adapta al país configurado.
+- Se muestran plataformas de streaming y tiendas digitales.
+- La información se actualiza periódicamente.
+
+---
+
+### Historia 2.2
+
+**Como usuario, quiero disponer de un buscador unificado para encontrar obras rápidamente.**
+
+#### Criterios de aceptación
+
+- El buscador admite búsquedas por título.
+- El buscador muestra resultados relevantes.
+- El buscador permite acceder a las fichas técnicas.
+- Los resultados aparecen agrupados por tipo.
+
+---
+
+### Historia 2.3
+
+**Como usuario, quiero filtrar los resultados de búsqueda por tipo de obra para encontrar contenido más fácilmente.**
+
+#### Criterios de aceptación
+
+- Existen filtros para libros.
+- Existen filtros para películas.
+- Existen filtros para series.
+- Existen filtros para videojuegos y música.
+
+---
+
+### Historia 2.4
+
+**Como usuario, quiero descubrir obras similares a una que me gusta para ampliar mis opciones de consumo.**
+
+#### Criterios de aceptación
+
+- La ficha muestra obras relacionadas.
+- Las recomendaciones siguen criterios de similitud.
+- Puedo acceder a las fichas de las obras sugeridas.
+- Se muestran al menos cinco recomendaciones.
+
+---
+
+### Historia 2.5
+
+**Como usuario, quiero recibir recomendaciones basadas en mis valoraciones para descubrir contenido afín a mis gustos.**
+
+#### Criterios de aceptación
+
+- Se consideran mis valoraciones.
+- Se consideran mis géneros favoritos.
+- Las recomendaciones se actualizan periódicamente.
+- Son accesibles desde la página principal.
+
+---
+
+### Historia 2.6
+
+**Como usuario, quiero consultar las listas públicas de otros usuarios para encontrar nuevas recomendaciones.**
+
+#### Criterios de aceptación
+
+- Puedo acceder a listas públicas.
+- Puedo abrir las fichas de las obras que contienen.
+- Puedo ver quién creó la lista.
+- Las listas muestran una descripción.
+
+---
+
+### Historia 2.7
+
+**Como usuario, quiero consultar las tendencias del momento para descubrir contenido popular.**
+
+#### Criterios de aceptación
+
+- Existe una sección de tendencias.
+- Las tendencias están separadas por tipo de obra.
+- Puedo acceder a la ficha técnica desde la tendencia.
+- La información se actualiza automáticamente.
+
+---
+
+## 3. Fichas técnicas de creadores
+
+### Historia 3.1
+
+**Como usuario, quiero acceder a la ficha de un creador desde una obra para conocer más información sobre él.**
+
+#### Criterios de aceptación
+
+- El nombre del creador es un enlace.
+- La ficha incluye una fotografía.
+- La ficha incluye una biografía.
+- La ficha muestra sus obras relacionadas.
+
+---
+
+### Historia 3.2
+
+**Como usuario, quiero consultar la filmografía o bibliografía completa de un creador para explorar toda su trayectoria.**
+
+#### Criterios de aceptación
+
+- Las obras están ordenadas por año.
+- Se muestran las tres obras más relevantes.
+- Existen enlaces a las fichas de cada obra.
+- La información está agrupada por tipo de contenido.
+
+---
+
+### Historia 3.3
+
+**Como usuario, quiero navegar entre creadores relacionados para descubrir colaboraciones y conexiones.**
+
+#### Criterios de aceptación
+
+- Las fichas muestran colaboradores frecuentes.
+- Puedo acceder a sus perfiles mediante enlaces.
+- Se indican los proyectos compartidos.
+- Los enlaces funcionan correctamente.
+
+---
+
+## 4. Perfil y personalización
+
+### Historia 4.1
+
+**Como usuario, quiero fijar mis obras favoritas en mi perfil para mostrar mis preferencias principales.**
+
+#### Criterios de aceptación
+
+- Puedo fijar hasta cinco obras por categoría.
+- Las obras aparecen destacadas.
+- Puedo cambiar el orden.
+- Puedo sustituirlas por otras.
+
+---
+
+### Historia 4.2
+
+**Como usuario, quiero personalizar mi foto de perfil para identificar visualmente mi cuenta.**
+
+#### Criterios de aceptación
+
+- Puedo subir una imagen.
+- Puedo cambiarla posteriormente.
+- La imagen aparece en mi perfil.
+- La imagen aparece junto a mis publicaciones.
+
+---
+
+### Historia 4.3
+
+**Como usuario, quiero escribir una biografía para presentarme ante otros usuarios.**
+
+#### Criterios de aceptación
+
+- Puedo escribir una descripción personal.
+- Puedo editarla.
+- Se muestra en el perfil.
+- Existe un límite de caracteres.
+
+---
+
+### Historia 4.4
+
+**Como usuario, quiero establecer una imagen de banner para personalizar la cabecera de mi perfil.**
+
+#### Criterios de aceptación
+
+- Puedo subir una imagen de banner.
+- Puedo cambiarla cuando quiera.
+- Se muestra en la parte superior del perfil.
+- Cumple las restricciones de tamaño definidas.
+
+---
+
+### Historia 4.5
+
+**Como usuario, quiero ver un resumen de mi actividad reciente para consultar rápidamente mis últimas acciones.**
+
+#### Criterios de aceptación
+
+- Se muestran las últimas valoraciones.
+- Se muestran las últimas reseñas.
+- Se muestran las últimas obras completadas.
+- La información está ordenada cronológicamente.
+
+---
+
+## 5. Privacidad y notificaciones
+
+### Historia 5.1
+
+**Como usuario, quiero configurar qué notificaciones recibo para evitar información irrelevante.**
+
+#### Criterios de aceptación
+
+- Puedo activar o desactivar notificaciones.
+- Existen categorías configurables.
+- Los cambios se guardan automáticamente.
+- La configuración persiste entre sesiones.
+
+---
+
+### Historia 5.2
+
+**Como usuario, quiero recibir una notificación cuando alguien interactúe con mi contenido para mantenerme informado.**
+
+#### Criterios de aceptación
+
+- Recibo notificaciones por comentarios.
+- Recibo notificaciones por nuevos seguidores.
+- Recibo notificaciones por valoraciones recibidas.
+- Puedo acceder al contenido relacionado.
+
+---
+
+### Historia 5.3
+
+**Como usuario, quiero configurar la privacidad de mi perfil para controlar quién ve mi actividad.**
+
+#### Criterios de aceptación
+
+- Puedo elegir entre perfil público, privado o solo para amigos.
+- La configuración se aplica inmediatamente.
+- Los usuarios no autorizados no acceden al contenido restringido.
+- La configuración se conserva entre sesiones.
+
+---
+
+### Historia 5.4
+
+**Como usuario, quiero controlar quién puede ver mis listas para gestionar mejor mi privacidad.**
+
+#### Criterios de aceptación
+
+- Puedo configurar cada lista como pública o privada.
+- Puedo modificar la visibilidad posteriormente.
+- Los cambios se reflejan inmediatamente.
+- Los usuarios sin permisos no pueden acceder.
+
+---
+
+## 6. Registro y autenticación
+
+### Historia 6.1
+
+**Como usuario, quiero registrarme mediante correo electrónico para disponer de una cuenta personal.**
+
+#### Criterios de aceptación
+
+- Debo proporcionar un correo válido.
+- Recibo un correo de verificación.
+- No puedo registrar correos duplicados.
+- La cuenta queda activa tras la validación.
+
+---
+
+### Historia 6.2
+
+**Como usuario, quiero iniciar sesión para acceder a mis datos personales.**
+
+#### Criterios de aceptación
+
+- Puedo acceder utilizando correo y contraseña.
+- El sistema valida las credenciales.
+- Se muestra un mensaje en caso de error.
+- Mi sesión permanece iniciada según la configuración elegida.
+
+---
+
+### Historia 6.3
+
+**Como usuario, quiero recuperar mi contraseña para recuperar el acceso a mi cuenta cuando la olvide.**
+
+#### Criterios de aceptación
+
+- Puedo solicitar la recuperación desde la pantalla de acceso.
+- Recibo instrucciones por correo electrónico.
+- Puedo establecer una nueva contraseña.
+- El enlace de recuperación tiene una fecha de caducidad.
+
+---
+
+## 7. Funcionalidades sociales
+
+### Historia 7.1
+
+**Como usuario, quiero seguir a otros usuarios para conocer su actividad.**
+
+#### Criterios de aceptación
+
+- Puedo seguir usuarios.
+- Puedo dejar de seguir usuarios.
+- Puedo consultar seguidores y seguidos.
+- El perfil muestra estas cifras.
+
+---
+
+### Historia 7.2
+
+**Como usuario, quiero enviar solicitudes de amistad para compartir contenido privado con otros usuarios.**
+
+#### Criterios de aceptación
+
+- Puedo enviar solicitudes.
+- Puedo aceptarlas o rechazarlas.
+- Puedo eliminarlas.
+- Solo los amigos acceden al contenido restringido.
+
+---
+
+### Historia 7.3
+
+**Como usuario, quiero comentar las reseñas de otros usuarios para intercambiar opiniones.**
+
+#### Criterios de aceptación
+
+- Puedo crear comentarios.
+- Puedo editarlos.
+- Puedo eliminarlos.
+- El autor recibe una notificación.
+
+---
+
+### Historia 7.4
+
+**Como usuario, quiero indicar que una reseña me ha gustado para reconocer el contenido útil.**
+
+#### Criterios de aceptación
+
+- Puedo dar un "me gusta".
+- Puedo retirarlo.
+- El contador se actualiza.
+- El autor recibe una notificación.
+
+---
+
+### Historia 7.5
+
+**Como usuario, quiero compartir una lista pública mediante un enlace para recomendar contenido a otras personas.**
+
+#### Criterios de aceptación
+
+- Cada lista pública dispone de una URL única.
+- Puedo copiar la URL.
+- Los usuarios autorizados pueden acceder.
+- La lista mantiene su configuración de privacidad.
+
+---
+
+## 8. Moderación y administración
+
+### Historia 8.1
+
+**Como moderador, quiero revisar las obras enviadas por autores para garantizar la calidad del catálogo.**
+
+#### Criterios de aceptación
+
+- Puedo aprobar obras.
+- Puedo rechazar obras.
+- Puedo escribir una justificación.
+- El autor recibe una notificación.
+
+---
+
+### Historia 8.2
+
+**Como usuario, quiero reportar contenido inapropiado para contribuir a una comunidad segura.**
+
+#### Criterios de aceptación
+
+- Puedo seleccionar un motivo.
+- El reporte queda registrado.
+- Los moderadores pueden revisarlo.
+- El sistema almacena su estado.
+
+---
+
+### Historia 8.3
+
+**Como administrador, quiero suspender usuarios que incumplen las normas para proteger la comunidad.**
+
+#### Criterios de aceptación
+
+- Puedo suspender una cuenta.
+- Puedo restaurarla.
+- Existe un historial de sanciones.
+- Las cuentas suspendidas no pueden iniciar sesión.
+
+---
+
+## 9. Gamificación
+
+### Historia 9.1
+
+**Como usuario, quiero conseguir insignias por mi actividad para aumentar mi motivación.**
+
+#### Criterios de aceptación
+
+- Existen insignias predefinidas.
+- Se conceden automáticamente.
+- Se muestran en el perfil.
+- El usuario recibe una notificación.
+
+---
+
+### Historia 9.2
+
+**Como usuario, quiero disponer de un nivel de experiencia para visualizar mi participación en la plataforma.**
+
+#### Criterios de aceptación
+
+- El sistema calcula puntos de actividad.
+- Existe un nivel asociado.
+- Se muestra el progreso hacia el siguiente nivel.
+- Otros usuarios pueden verlo.
+
+---
+
+### Historia 9.3
+
+**Como usuario, quiero consultar mis logros desbloqueados para hacer seguimiento de mis objetivos dentro de la plataforma.**
+
+#### Criterios de aceptación
+
+- Existe una sección de logros.
+- Los logros muestran su fecha de obtención.
+- Los logros conseguidos se distinguen de los bloqueados.
+- Puedo consultar los requisitos para conseguir cada logro.
