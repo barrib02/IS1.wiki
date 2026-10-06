@@ -1,5 +1,4 @@
 # Sprint 1 - Planificación
- 
 ## Objetivo del Sprint
 Desarrollar una primera versión funcional de la plataforma que permita a un usuario:
 - Buscar una obra.
@@ -54,7 +53,6 @@ Desarrollar una primera versión funcional de la plataforma que permita a un usu
 - La reseña aparece en mi perfil.
 
 # Reparto del Trabajo
- 
 # Persona 1 - Gestión de Obras
 ## Historia asignada: H1.2 - Ficha técnica de obra
 
@@ -70,11 +68,11 @@ Desarrollar una primera versión funcional de la plataforma que permita a un usu
 ### Frontend
 - Página de detalle de obra.
 - Mostrar:
-- título
-- imagen
-- descripción
-- autor o creador
-- tipo de obra
+    * título
+    * imagen
+    * descripción
+    * autor o creador
+    * tipo de obra
  
 ## Dependencias
 Ninguna.
@@ -101,9 +99,7 @@ Ninguna.
 Únicamente necesita acceso a las obras creadas por Persona 1.
 
 # Persona 3 - Estados
- 
 ## Historia asignada: H1.1 - Gestión de estados
- 
 ## Tareas
 ### Base de datos
 - Tabla de estados de usuario.
