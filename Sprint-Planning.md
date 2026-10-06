@@ -13,7 +13,7 @@ Este sprint se centra en la interacción básica del usuario con el contenido, *
 ## Tareas para realizar el sprint 
 ### Historia 2.2: Buscador unificado
 * Endpoint /search
-* Filtros por tipo 
+* Sin filtros por tipo aún 
 * Vista de resultados
 
 ### Historia 1.2: Ficha técnica
@@ -32,6 +32,6 @@ Este sprint se centra en la interacción básica del usuario con el contenido, *
 3. La documentación en la Wiki está actualizada.
 
 ## Entregables
-1. Buscador funcional: 
+1. Buscador funcional
 2. Ficha técnica mínima 
 3. Estado de obra básico
