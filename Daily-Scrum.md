@@ -10,3 +10,15 @@
 1. Vamos a ayudarnos de la IA para dividir las tareas en este primer Sprint.
 2. Vamos a definir mejor las tareas del Sprint Planning, poniendo dependencias y tamaños.
 3. Vamos a empezar a poner las primeras líneas de código, intentando familiarizarnos con las tecnologías.
+
+
+#07/10/2026
+## ¿Qué hemos hecho?
+1. Hemos creado los paquetes sobre los que trabajaremos durante todo el proyecto.
+2. Hemos creado una clase para el dto.
+3. Hemos creado una clase de control para comprobar que funciona el dto.
+
+## ¿Qué vamos a hacer?
+1. Hay que crear las entidades obra, usuario, reseña y recomendación.
+2. Conectarlo al postgre.
+3. Crear las tablas y guardar los datos.
