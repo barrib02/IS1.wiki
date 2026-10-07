@@ -12,7 +12,7 @@
 3. Vamos a empezar a poner las primeras líneas de código, intentando familiarizarnos con las tecnologías.
 
 
-#07/10/2026
+# 07/10/2026
 ## ¿Qué hemos hecho?
 1. Hemos creado los paquetes sobre los que trabajaremos durante todo el proyecto.
 2. Hemos creado una clase para el dto.
