@@ -586,3 +586,141 @@
 - Los logros muestran su fecha de obtención.
 - Los logros conseguidos se distinguen de los bloqueados.
 - Puedo consultar los requisitos para conseguir cada logro.
+
+-—-
+
+## 10. Asistente Inteligente
+
+### Historia 10.1
+
+**Como usuario, quiero pedir recomendaciones personalizadas al asistente para descubrir nuevas obras acordes a mis gustos.**
+
+#### Criterios de aceptación
+
+- Puedo escribir una consulta en lenguaje natural.
+- El asistente utiliza mis valoraciones y listas para generar recomendaciones.
+- El asistente devuelve al menos tres recomendaciones cuando existen resultados suficientes.
+- Puedo acceder a la ficha técnica de las obras recomendadas.
+
+---
+
+### Historia 10.2
+
+**Como usuario, quiero solicitar recomendaciones a partir de una obra concreta para encontrar contenido similar.**
+
+#### Criterios de aceptación
+
+- Puedo realizar la consulta desde la ficha de una obra.
+- El asistente utiliza la información de la obra seleccionada.
+- El asistente devuelve una explicación breve de cada recomendación.
+- Puedo acceder a las fichas técnicas recomendadas.
+
+---
+
+### Historia 10.3
+
+**Como usuario, quiero pedir recomendaciones adaptadas a una situación concreta para encontrar contenido adecuado a cada momento.**
+
+#### Criterios de aceptación
+
+- Puedo describir una situación mediante texto libre.
+- El asistente interpreta la petición realizada.
+- El asistente propone obras presentes en el catálogo de la plataforma.
+- Las recomendaciones incluyen una breve justificación.
+
+#### Ejemplos de uso
+
+- "Quiero una película para ver en familia."
+- "Recomiéndame una serie corta para un fin de semana."
+- "Busco un libro de fantasía parecido a El Hobbit."
+
+---
+
+### Historia 10.4
+
+**Como usuario, quiero generar listas automáticamente mediante instrucciones en lenguaje natural para ahorrar tiempo organizando contenido.**
+
+#### Criterios de aceptación
+
+- Puedo indicar una temática o criterio para la lista.
+- El asistente genera una propuesta de lista basada en la petición.
+- Puedo guardar la lista generada en mi perfil.
+- Puedo modificar la lista antes de guardarla definitivamente.
+
+---
+
+### Historia 10.5
+
+**Como usuario, quiero recibir un análisis de mis gustos para conocer mejor mis preferencias culturales.**
+
+#### Criterios de aceptación
+
+- El asistente analiza mis valoraciones y actividad.
+- Identifica mis géneros favoritos.
+- Identifica mis tipos de contenido más consumidos.
+- Genera un resumen comprensible para el usuario.
+
+---
+
+### Historia 10.6
+
+**Como usuario, quiero descubrir obras fuera de mis hábitos habituales para ampliar mis intereses.**
+
+#### Criterios de aceptación
+
+- El asistente analiza mis preferencias actuales.
+- Propone obras de géneros o categorías poco frecuentes para mí.
+- Explica por qué pueden resultarme interesantes.
+- Las recomendaciones pertenecen al catálogo de la plataforma.
+
+---
+
+### Historia 10.7
+
+**Como usuario, quiero preguntar qué obra debería consumir a continuación entre varias opciones para recibir ayuda en la decisión.**
+
+#### Criterios de aceptación
+
+- Puedo proporcionar varias obras candidatas.
+- El asistente compara las opciones disponibles.
+- El asistente recomienda una o varias alternativas.
+- La respuesta incluye una breve justificación.
+
+---
+
+### Historia 10.8
+
+**Como usuario, quiero recibir un resumen generado automáticamente de mi actividad mensual para conocer mi evolución dentro de la plataforma.**
+
+#### Criterios de aceptación
+
+- El sistema analiza la actividad registrada durante el mes.
+- El resumen incluye estadísticas relevantes.
+- El resumen identifica géneros predominantes.
+- Puedo consultar el resumen desde mi perfil.
+
+---
+
+### Historia 10.9
+
+**Como usuario, quiero pedir recomendaciones basadas en mis amigos para descubrir contenido con gustos similares.**
+
+#### Criterios de aceptación
+
+- El asistente tiene en cuenta las valoraciones de mis amigos.
+- Identifica coincidencias de gustos entre los usuarios.
+- Recomienda obras populares entre usuarios afines.
+- Explica brevemente el motivo de cada recomendación.
+
+---
+
+### Historia 10.10
+
+**Como usuario, quiero hacer preguntas sobre un creador para obtener información resumida rápidamente.**
+
+#### Criterios de aceptación
+
+- Puedo acceder al asistente desde la ficha de un creador.
+- El asistente utiliza la información disponible en la plataforma.
+- La respuesta incluye datos relevantes de su trayectoria.
+- La respuesta proporciona enlaces a obras relacionadas cuando estén disponibles.
