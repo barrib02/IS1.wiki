@@ -40,8 +40,8 @@
 2. Realizar pruebas adicionales para detectar posibles errores.
 3. Corregir las incidencias que puedan aparecer durante la integración.
 
-#17/10/2026
-##¿Qué hemos hecho?
+# 17/10/2026
+## ¿Qué hemos hecho?
 1. Hemos instalado y configurado PostgreSQL para el proyecto, creando la base de datos goodreadsplus y conectándola correctamente con Spring Boot.
 2. Hemos creado el modelo de datos de las obras mediante la entidad Obra, además de los enumerados TipoObra y los géneros de las obras.
 3. Hemos creado el repositorio ObraRepository usando JPA para poder acceder a las obras almacenadas en la base de datos.
@@ -54,7 +54,7 @@
 10. Hemos realizado pruebas del buscador comprobando búsquedas sin resultados, coincidencias parciales y resultados múltiples.
 11. Hemos revisado el modelo de datos y detectado que los estados, valoraciones y reseñas deben estar asociados a cada usuario en lugar de a la obra, preparando el sistema para futuras funcionalidades de usuarios.
 
-##¿Qué vamos a hacer?
+## ¿Qué vamos a hacer?
 1. Vamos a mejorar la ficha técnica de las obras para mostrar más información y cambiar mismo estilo visual utilizado en el buscador.
 2. Vamos a seguir adaptando el modelo de datos para que los estados, valoraciones y reseñas sean personales para cada usuario que inicie sesión.
 3. Vamos a revisar los datos almacenados en PostgreSQL y completar las descripciones e información de prueba de las obras.
