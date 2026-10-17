@@ -39,3 +39,24 @@
 1. Comprobar la integración de las valoraciones y reseñas con el resto de funcionalidades del proyecto.
 2. Realizar pruebas adicionales para detectar posibles errores.
 3. Corregir las incidencias que puedan aparecer durante la integración.
+
+#17/10/2026
+##¿Qué hemos hecho?
+1. Hemos instalado y configurado PostgreSQL para el proyecto, creando la base de datos goodreadsplus y conectándola correctamente con Spring Boot.
+2. Hemos creado el modelo de datos de las obras mediante la entidad Obra, además de los enumerados TipoObra y los géneros de las obras.
+3. Hemos creado el repositorio ObraRepository usando JPA para poder acceder a las obras almacenadas en la base de datos.
+4. Hemos migrado el servicio de obras para que deje de utilizar listas en memoria y empiece a trabajar con PostgreSQL.
+5. Hemos implementado el endpoint de búsqueda por título utilizando consultas sobre la base de datos y búsquedas parciales mediante Spring Data JPA.
+6. Hemos solucionado distintos errores de configuración y mapeo en Spring Boot, incluyendo conflictos entre controladores y rutas duplicadas.
+7. Hemos creado la página search.html con una barra de búsqueda que consulta el backend mediante peticiones HTTP.
+8. Hemos implementado la página de resultados para mostrar las obras encontradas y la información básica de cada una.
+9. Hemos añadido enlaces desde los resultados de búsqueda hacia la ficha de cada obra para facilitar la navegación dentro de la aplicación.
+10. Hemos realizado pruebas del buscador comprobando búsquedas sin resultados, coincidencias parciales y resultados múltiples.
+11. Hemos revisado el modelo de datos y detectado que los estados, valoraciones y reseñas deben estar asociados a cada usuario en lugar de a la obra, preparando el sistema para futuras funcionalidades de usuarios.
+
+##¿Qué vamos a hacer?
+1. Vamos a mejorar la ficha técnica de las obras para mostrar más información y cambiar mismo estilo visual utilizado en el buscador.
+2. Vamos a seguir adaptando el modelo de datos para que los estados, valoraciones y reseñas sean personales para cada usuario que inicie sesión.
+3. Vamos a revisar los datos almacenados en PostgreSQL y completar las descripciones e información de prueba de las obras.
+4. Vamos a terminar la integración entre buscador, fichas técnicas y resto de funcionalidades de la plataforma.
+5. Vamos a realizar más pruebas de integración para validar el funcionamiento conjunto de la base de datos, backend y frontend.
