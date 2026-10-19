@@ -53,6 +53,8 @@
 9. Hemos añadido enlaces desde los resultados de búsqueda hacia la ficha de cada obra para facilitar la navegación dentro de la aplicación.
 10. Hemos realizado pruebas del buscador comprobando búsquedas sin resultados, coincidencias parciales y resultados múltiples.
 11. Hemos revisado el modelo de datos y detectado que los estados, valoraciones y reseñas deben estar asociados a cada usuario en lugar de a la obra, preparando el sistema para futuras funcionalidades de usuarios.
+12. Hemos modificado ObraService para adecuarlo a los cambios hechos en el código.
+13. Hemos implementado el endpoint para cambiar el estado de una obra
 
 ## ¿Qué vamos a hacer?
 1. Vamos a mejorar la ficha técnica de las obras para mostrar más información y cambiar mismo estilo visual utilizado en el buscador.
