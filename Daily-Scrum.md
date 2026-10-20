@@ -63,7 +63,7 @@
 5. Vamos a realizar más pruebas de integración para validar el funcionamiento conjunto de la base de datos, backend y frontend.
 
 
-#18/10/2026
+# 18/10/2026
 
 ## ¿Qué hemos hecho?
 1. Hemos modificado ObraService para adecuarlo a los cambios hechos en el código.
