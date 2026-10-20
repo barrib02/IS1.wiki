@@ -47,6 +47,7 @@ Aunque la estructura principal ya está diseñada, la funcionalidad no quedó co
 
 ## Incidencias encontradas
 **Rediseño del sistema de estados**
+
 La principal incidencia del Sprint fue no haber identificado durante la planificación que los estados debían ser personales para cada usuario.
 
 Esto provocó:
