@@ -42,12 +42,6 @@ Esto redujo el tiempo disponible para completar funcionalidades como:
 - Reseñas.
 - Integración completa de los estados de usuario.
 
-**Definición insuficiente de requisitos técnicos**
-Aunque los requisitos funcionales estaban claros, algunos detalles de implementación no se analizaron en profundidad antes de comenzar el desarrollo.
-
-Esto provocó cambios estructurales una vez iniciado el Sprint.
-
-
 ## ¿Qué hemos aprendido? 
 - Es importante dedicar más tiempo al diseño del modelo de datos antes de implementar funcionalidades.
 - Los datos personalizados de usuario deben modelarse como relaciones independientes y no como propiedades globales de una obra.
