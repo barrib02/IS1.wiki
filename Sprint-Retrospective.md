@@ -55,14 +55,7 @@ Continuar el desarrollo de la entidad EstadoObraUsuario, completando la asociaci
 **2. Revisar el modelo de datos antes de implementar nuevas funcionalidades**
 Realizar una validación conjunta del diseño de las entidades antes de comenzar a programar para reducir retrabajo.
 
-**3. Completar las funcionalidades pendientes**
-Priorizar:
-- Gestión de estados.
-- Valoraciones.
-- Reseñas.
-- Integración completa con el frontend.
-
-**4. Incrementar las pruebas de integración**
+**3. Incrementar las pruebas de integración**
 Realizar pruebas más frecuentes entre backend y base de datos para detectar incidencias cuanto antes.
 
 ## Conclusión
