@@ -45,9 +45,6 @@ Como consecuencia:
 
 Aunque la estructura principal ya está diseñada, la funcionalidad no quedó completamente terminada dentro del Sprint.
 
-### H1.5 - Reseñas
-Debido a la prioridad dada a la integración de la base de datos y al rediseño del sistema de estados, la funcionalidad de reseñas no pudo abordarse completamente durante este Sprint.
-
 ## Incidencias encontradas
 **Rediseño del sistema de estados**
 La principal incidencia del Sprint fue no haber identificado durante la planificación que los estados debían ser personales para cada usuario.
