@@ -53,8 +53,7 @@
 9. Hemos añadido enlaces desde los resultados de búsqueda hacia la ficha de cada obra para facilitar la navegación dentro de la aplicación.
 10. Hemos realizado pruebas del buscador comprobando búsquedas sin resultados, coincidencias parciales y resultados múltiples.
 11. Hemos revisado el modelo de datos y detectado que los estados, valoraciones y reseñas deben estar asociados a cada usuario en lugar de a la obra, preparando el sistema para futuras funcionalidades de usuarios.
-12. Hemos modificado ObraService para adecuarlo a los cambios hechos en el código.
-13. Hemos implementado el endpoint para cambiar el estado de una obra.
+
 
 ## ¿Qué vamos a hacer?
 1. Vamos a mejorar la ficha técnica de las obras para mostrar más información y cambiar mismo estilo visual utilizado en el buscador.
@@ -62,3 +61,15 @@
 3. Vamos a revisar los datos almacenados en PostgreSQL y completar las descripciones e información de prueba de las obras.
 4. Vamos a terminar la integración entre buscador, fichas técnicas y resto de funcionalidades de la plataforma.
 5. Vamos a realizar más pruebas de integración para validar el funcionamiento conjunto de la base de datos, backend y frontend.
+
+
+#18/10/2026
+
+## ¿Qué hemos hecho?
+1. Hemos modificado ObraService para adecuarlo a los cambios hechos en el código.
+2. Hemos implementado el endpoint para cambiar el estado de una obra.
+
+## ¿Qué vamos a hacer?
+
+1. Vamos a ampliar la información visible de cada obra.
+2. Vamos a conectar conn PostgreSQL para que los datos se mantengan al cerrar la aplicación.
