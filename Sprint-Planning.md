@@ -236,81 +236,112 @@ Desarrollar una versión más completa de la plataforma que permita a un usuario
 
 # Historias de Usuario Incluidas
 
-## H3.1 - Registro e inicio de sesión
+## H6.1 - Registro
 
-**Como usuario, quiero poder registrarme e iniciar sesión para disponer de una cuenta personal y acceder a mis datos.**
+**Como usuario, quiero registrarme mediante correo electrónico para disponer de una cuenta personal.**
+
+### Criterios de aceptación
+
+- Debo proporcionar un correo válido.
+- Recibo un correo de verificación.
+- No puedo registrar correos duplicados.
+- La cuenta queda activa tras la validación.
+
+---
+
+## H6.2 - Inicio de sesión
+
+**Como usuario, quiero iniciar sesión para acceder a mis datos personales.**
 
 ### Criterios de aceptación
 
 - El usuario puede registrarse con nombre, correo y contraseña.
 - El usuario puede iniciar sesión con sus credenciales.
-- La contraseña se almacena de forma segura.
+- Se muestra un mensaje en caso de error.
 - La sesión se mantiene durante la navegación.
 
 ---
 
 ## H3.2 - Perfil de usuario
 
-**Como usuario, quiero disponer de un perfil personalizado para mostrar información personal y gestionar mi actividad.**
+**Como usuario, quiero escribir una biografía para presentarme ante otros usuarios.**
 
 ### Criterios de aceptación
 
-- El perfil muestra nombre de usuario y biografía.
-- El usuario puede editar su biografía.
-- El perfil muestra obras favoritas.
-- El perfil muestra listas creadas por el usuario.
-- El perfil muestra valoraciones y reseñas realizadas.
+- Puedo escribir una descripción personal.
+- Puedo editarla.
+- Se muestra en el perfil.
+- Existe un límite de caracteres.
 
 ---
 
-## H3.3 - Favoritos
+## H4.1 - Favoritos
 
-**Como usuario, quiero marcar obras como favoritas para encontrarlas fácilmente más adelante.**
+**Como usuario, quiero fijar mis obras favoritas en mi perfil para mostrar mis preferencias principales.**
 
 ### Criterios de aceptación
 
-- Puedo añadir una obra a favoritos.
-- Puedo eliminar una obra de favoritos.
-- Los favoritos aparecen en mi perfil.
-- Los favoritos se guardan entre sesiones.
+- Puedo fijar hasta cinco obras por categoría.
+- Las obras aparecen destacadas.
+- Puedo cambiar el orden.
+- Puedo sustituirlas por otras.
+
 
 ---
 
-## H3.4 - Listas personalizadas
+## H1.6 - Crear listas personalizadas
 
-**Como usuario, quiero crear listas personalizadas de obras para organizar mejor mi catálogo personal.**
+**Como usuario, quiero crear listas personalizadas para organizar mis obras.**
 
 ### Criterios de aceptación
 
-- Puedo crear listas.
-- Puedo eliminar listas.
-- Puedo añadir una obra a una lista.
+- Puedo asignar un nombre a la lista.
+- Puedo seleccionar si es pública o privada.
+- Puedo acceder a ella desde mi perfil.
+- Puedo modificar sus datos posteriormente.
+
+---
+
+## H1.7 - Modificar listas personalizadas
+
+**Como usuario, quiero añadir obras a mis listas para organizarlas según mis propios criterios.**
+
+### Criterios de aceptación
+
+- Puedo añadir una obra a varias listas.
 - Puedo eliminar una obra de una lista.
-- Las listas aparecen en mi perfil.
+- Puedo consultar cuántas obras contiene una lista.
+- Los cambios se guardan automáticamente.
 
 ---
 
-## H1.1 - Gestión avanzada de estados
+## H1.1 - Gestión estados
 
-**Como usuario, quiero modificar mis estados de consumo desde la página web para gestionar mejor mi progreso.**
-
-### Estados incluidos
-
-- Quiero ver / leer.
-- Viendo / leyendo.
-- Visto / leído.
-- Abandonado.
+**Como usuario, quiero marcar una obra con un estado básico (quiero ver o leer / visto o leído) para organizar el contenido.**
 
 ### Criterios de aceptación
 
-- Puedo cambiar el estado desde la ficha técnica.
-- El cambio se guarda automáticamente.
-- El estado aparece actualizado en el perfil.
-- El estado es independiente para cada usuario.
+- Puedo cambiar el estado del contenido en cualquier momento.
+- El estado del contenido se refleja en mi perfil y en mis listas.
+- El estado es diferente según el tipo de obra (libro, película, serie, videojuego o música).
 
 ---
 
-## H1.4 y H1.5 - Valoraciones y reseñas personalizadas
+## H1.9 - Abandonar una obra
+
+**Como usuario, quiero marcar una obra como abandonada para reflejar que no deseo continuarla.**
+
+### Criterios de aceptación
+
+- Puedo establecer el estado "Abandonado".
+- El estado se muestra en mi perfil.
+- Puedo cambiar posteriormente a otro estado.
+- La obra permanece registrada en mi historial.
+
+
+---
+
+## H1.12 - Valoraciones y reseñas individuales
 
 **Como usuario, quiero que mis valoraciones y reseñas estén asociadas únicamente a mi perfil.**
 
@@ -330,9 +361,10 @@ Desarrollar una versión más completa de la plataforma que permita a un usuario
 
 ### Criterios de aceptación
 
-- Puedo filtrar por tipo de obra.
-- Los filtros se pueden combinar con el buscador.
-- Los resultados se actualizan correctamente.
+- Existen filtros para libros.
+- Existen filtros para películas.
+- Existen filtros para series.
+- Existen filtros para videojuegos y música.
 
 ---
 
@@ -348,7 +380,7 @@ Desarrollar una versión más completa de la plataforma que permita a un usuario
 
 ---
 
-## H4.1 - Mejora visual de la plataforma
+## H11.1 - Mejora visual de la plataforma
 
 **Como usuario, quiero una interfaz visual más agradable para mejorar la experiencia de uso.**
 
@@ -361,19 +393,7 @@ Desarrollar una versión más completa de la plataforma que permita a un usuario
 
 ---
 
-## H5.1 - Base de datos compartida
-
-**Como desarrollador, quiero una base de datos compartida para facilitar el desarrollo colaborativo.**
-
-### Criterios de aceptación
-
-- Todos los miembros pueden conectarse a la misma base de datos.
-- La información es persistente.
-- La configuración queda documentada.
-
----
-
-## H5.2 - Ampliación del catálogo
+## H2.9 - Ampliación del catálogo
 
 **Como usuario, quiero disponer de más contenido para explorar la plataforma.**
 
@@ -391,7 +411,7 @@ Desarrollar una versión más completa de la plataforma que permita a un usuario
 
 ### Historia asignada
 
-H3.1 - Registro e inicio de sesión
+H6.1 y H.2 - Registro e inicio de sesión
 
 ### Tareas
 
@@ -422,8 +442,8 @@ Ninguna.
 ### Historias asignadas
 
 - H3.2 Perfil de usuario
-- H3.3 Favoritos
-- H3.4 Listas personalizadas
+- H4.1 Favoritos
+- H1.6 y H1.7 Listas personalizadas
 
 ### Tareas
 
@@ -455,9 +475,9 @@ Necesita usuarios creados por Persona 1.
 
 ### Historias asignadas
 
-- H1.1 Gestión avanzada de estados
-- H1.4 Valoraciones
-- H1.5 Reseñas
+- H1.1 Gestión de estados
+- H1.9 Abandonar una obra
+- H1.12 Valoraciones y reseñas individuales
 
 ### Tareas
 
@@ -520,7 +540,7 @@ Necesita obras disponibles en la base de datos.
 
 ### Historia asignada
 
-H4.1 Mejora visual de la plataforma
+- H11.1 Mejora visual de la plataforma
 
 ### Tareas
 
@@ -545,6 +565,8 @@ H4.1 Mejora visual de la plataforma
 
 Necesita las páginas principales desarrolladas por el resto del equipo.
 
+---
+Conjuntamente, haremos la historia H2.9, ampliando todos la base de datos conjunta.
 ---
 
 # Cronograma sugerido
