@@ -217,295 +217,442 @@ El usuario podrá:
 Este Sprint constituye el PMV inicial sobre el que se desarrollarán las funcionalidades más avanzadas en los siguientes sprints.
 
 # Sprint 2 - Planificación
+
 ## Objetivo del Sprint
+
 Desarrollar una versión más completa de la plataforma que permita a un usuario:
 
-1. Crear y gestionar listas personalizadas.
-2. Añadir y eliminar obras de sus listas.
-3. Consultar y editar información básica de su perfil.
-4. Ver una ficha técnica de obra completa con información personalizada.
-5. Mejorar el buscador incorporando filtros por tipo.
-6. Disponer de una base de datos poblada y pruebas automatizadas básicas.
+- Registrarse e iniciar sesión.
+- Disponer de un perfil personalizado.
+- Guardar obras favoritas.
+- Crear listas personalizadas de obras.
+- Gestionar estados de consumo desde la propia página web.
+- Asociar valoraciones y reseñas a su perfil.
+- Buscar obras empleando filtros y autocompletado.
+- Disfrutar de una interfaz visual más atractiva.
+- Trabajar sobre una base de datos compartida por todo el equipo.
 
-## Historias de Usuario Incluidas
+---
 
-### H1.2 - Ficha técnica de una obra (Ampliación)
-**Como usuario, quiero ver una ficha técnica detallada de una obra para consultar sus datos formales y mi interacción personal con ella.**
+# Historias de Usuario Incluidas
 
-#### Criterios de aceptación
-- La ficha incluye los datos relevantes de la obra.
-- La ficha muestra autor o creador.
-- La ficha muestra el estado personal del usuario.
-- La ficha muestra la valoración del usuario si existe.
-- La información se obtiene de la base de datos.
+## H3.1 - Registro e inicio de sesión
 
-### H1.6 - Crear listas personalizadas
-**Como usuario, quiero crear listas personalizadas para organizar mis obras.**
+**Como usuario, quiero poder registrarme e iniciar sesión para disponer de una cuenta personal y acceder a mis datos.**
 
-#### Criterios de aceptación
-- Puedo asignar un nombre a la lista.
-- Puedo indicar si la lista es pública o privada.
-- Puedo consultar mis listas desde el perfil.
-- Puedo modificar posteriormente los datos de la lista.
+### Criterios de aceptación
 
-### H1.7 - Gestionar obras dentro de listas
-**Como usuario, quiero añadir obras a mis listas para organizarlas según mis propios criterios.**
+- El usuario puede registrarse con nombre, correo y contraseña.
+- El usuario puede iniciar sesión con sus credenciales.
+- La contraseña se almacena de forma segura.
+- La sesión se mantiene durante la navegación.
 
-#### Criterios de aceptación
+---
+
+## H3.2 - Perfil de usuario
+
+**Como usuario, quiero disponer de un perfil personalizado para mostrar información personal y gestionar mi actividad.**
+
+### Criterios de aceptación
+
+- El perfil muestra nombre de usuario y biografía.
+- El usuario puede editar su biografía.
+- El perfil muestra obras favoritas.
+- El perfil muestra listas creadas por el usuario.
+- El perfil muestra valoraciones y reseñas realizadas.
+
+---
+
+## H3.3 - Favoritos
+
+**Como usuario, quiero marcar obras como favoritas para encontrarlas fácilmente más adelante.**
+
+### Criterios de aceptación
+
+- Puedo añadir una obra a favoritos.
+- Puedo eliminar una obra de favoritos.
+- Los favoritos aparecen en mi perfil.
+- Los favoritos se guardan entre sesiones.
+
+---
+
+## H3.4 - Listas personalizadas
+
+**Como usuario, quiero crear listas personalizadas de obras para organizar mejor mi catálogo personal.**
+
+### Criterios de aceptación
+
+- Puedo crear listas.
+- Puedo eliminar listas.
 - Puedo añadir una obra a una lista.
 - Puedo eliminar una obra de una lista.
-- Puedo consultar cuántas obras contiene una lista.
-- Los cambios se guardan automáticamente.
+- Las listas aparecen en mi perfil.
 
-### H2.3 - Filtrado de resultados
-**Como usuario, quiero filtrar los resultados de búsqueda por tipo de obra para encontrar contenido más fácilmente.**
+---
 
-#### Criterios de aceptación
-- Existen filtros para libros.
-- Existen filtros para películas.
-- Existen filtros para series.
-- Existen filtros para videojuegos.
-- Los filtros pueden combinarse con la búsqueda por título.
+## H1.1 - Gestión avanzada de estados
 
-### H4.3 - Biografía de usuario
-**Como usuario, quiero escribir una biografía para presentarme ante otros usuarios.**
+**Como usuario, quiero modificar mis estados de consumo desde la página web para gestionar mejor mi progreso.**
 
-#### Criterios de aceptación
-- Puedo escribir una descripción personal.
-- Puedo editarla.
-- Se muestra en mi perfil.
-- Existe un límite de caracteres.
+### Estados incluidos
 
-### H4.5 - Actividad reciente
-**Como usuario, quiero ver un resumen de mi actividad reciente para consultar rápidamente mis últimas acciones.**
+- Quiero ver / leer.
+- Viendo / leyendo.
+- Visto / leído.
+- Abandonado.
 
-#### Criterios de aceptación
-- Se muestran las últimas valoraciones.
-- Se muestran las últimas reseñas.
-- Se muestran las últimas obras completadas.
-- La información aparece ordenada cronológicamente.
+### Criterios de aceptación
 
-## Reparto del Trabajo
+- Puedo cambiar el estado desde la ficha técnica.
+- El cambio se guarda automáticamente.
+- El estado aparece actualizado en el perfil.
+- El estado es independiente para cada usuario.
 
-### Persona 1 - Listas Personalizadas
-#### Historias asignadas
-- H1.6 Crear listas personalizadas.
-- H1.7 Gestión de obras dentro de listas.
-#### Tareas
-**Base de datos**
-- Crear entidad Lista.
-- Crear entidad ListaObra.
-- Crear relaciones con las obras.
+---
 
-**Backend**
-- Crear lista.
-- Modificar lista.
-- Eliminar lista.
-- Consultar lista.
-- Añadir obra a lista.
-- Eliminar obra de lista.
+## H1.4 y H1.5 - Valoraciones y reseñas personalizadas
 
-**Endpoints previstos**
-1. POST /listas
-2. GET /listas/{id}
-3. PUT /listas/{id}
-4. DELETE /listas/{id}
-5. POST /listas/{id}/obras/{obraId}
-6. DELETE /listas/{id}/obras/{obraId}
+**Como usuario, quiero que mis valoraciones y reseñas estén asociadas únicamente a mi perfil.**
 
-**Frontend**
-- Página de listas.
-- Formulario de creación.
-- Formulario de edición.
-- Visualización de las obras contenidas.
-- Indicador del número de obras.
+### Criterios de aceptación
 
-**Testing**
-- Creación de lista.
-- Modificación de lista.
-- Añadir una obra.
-- Eliminar una obra.
+- Cada valoración pertenece a un usuario concreto.
+- Cada reseña pertenece a un usuario concreto.
+- Puedo modificar mis valoraciones.
+- Puedo modificar mis reseñas.
+- Mi actividad aparece en mi perfil.
 
-#### Dependencias
-Necesita acceso a la entidad Obra.
+---
 
-### Persona 2 - Perfil de Usuario
-#### Historias asignadas
-- H4.3 Biografía.
-- H4.5 Actividad reciente.
+## H2.3 - Filtros de búsqueda
 
-#### Tareas
-**Base de datos**
-- Crear entidad Usuario, con campos iniciales: 
-1. id
-2. nombre 
-3. email
-4. biografía
+**Como usuario, quiero filtrar los resultados de búsqueda para encontrar obras más fácilmente.**
 
-**Backend**
-- Obtener perfil.
-- Modificar biografía.
-- Obtener actividad reciente.
+### Criterios de aceptación
 
-**Endpoints previstos**
-1. GET /users/{id}
-2. PUT /users/{id} 
-3. GET /users/{id}/activity
+- Puedo filtrar por tipo de obra.
+- Los filtros se pueden combinar con el buscador.
+- Los resultados se actualizan correctamente.
 
-**Frontend**
-- Página de perfil.
-- Edición de biografía.
-- Visualización de actividad reciente.
-- Mostrar reseñas y valoraciones realizadas.
+---
 
-**Testing**
-- Edición de biografía.
-- Recuperación de actividad.
-- Persistencia de cambios.
+## H2.4 - Autocompletado
 
-#### Dependencias
-Necesita acceso a valoraciones, reseñas y estados.
+**Como usuario, quiero recibir sugerencias mientras escribo para encontrar obras de forma más rápida.**
 
-### Persona 3 - Ficha Técnica Completa
-#### Historias asignadas
-- H1.2 Ficha técnica de obra (ampliación).
+### Criterios de aceptación
+
+- El buscador muestra sugerencias en tiempo real.
+- Las sugerencias coinciden con títulos existentes.
+- Puedo acceder directamente a una obra desde una sugerencia.
+
+---
+
+## H4.1 - Mejora visual de la plataforma
+
+**Como usuario, quiero una interfaz visual más agradable para mejorar la experiencia de uso.**
+
+### Criterios de aceptación
+
+- El diseño es consistente en todas las páginas.
+- Los resultados de búsqueda tienen un formato uniforme.
+- La ficha técnica presenta correctamente toda la información.
+- La aplicación es usable desde dispositivos móviles.
+
+---
+
+## H5.1 - Base de datos compartida
+
+**Como desarrollador, quiero una base de datos compartida para facilitar el desarrollo colaborativo.**
+
+### Criterios de aceptación
+
+- Todos los miembros pueden conectarse a la misma base de datos.
+- La información es persistente.
+- La configuración queda documentada.
+
+---
+
+## H5.2 - Ampliación del catálogo
+
+**Como usuario, quiero disponer de más contenido para explorar la plataforma.**
+
+### Criterios de aceptación
+
+- La base de datos contiene un número significativo de obras.
+- Las obras incluyen información básica completa.
+- Las obras pueden aparecer en el buscador y en las fichas técnicas.
+
+---
+
+# Reparto del Trabajo
+
+## Persona 1 - Usuarios y Autenticación
+
+### Historia asignada
+
+H3.1 - Registro e inicio de sesión
 
 ### Tareas
-**Backend**
-- Crear DTO: ObraDetalleDTO
 
-_Ejemplo:_
+#### Base de datos
 
-_JSON_
-_{_
-_"id": 1,_
-_"titulo": "Dune",_
-_"autor": "Frank Herbert",_
-_"descripcion": "...",_
-_"tipo": "LIBRO",_
-_"generos": ["CIENCIA_FICCION"],_
-_"estadoUsuario": "COMPLETADA",_
-_"valoracionUsuario": 5_
-_}_
+- Crear tabla Usuario.
+- Configurar almacenamiento seguro de contraseñas.
 
-- Modificar endpoint: GET /work/{id} para incluir: 
-1. Datos completos de obra.
-2. Estado del usuario.
-3. Valoración del usuario.
+#### Backend
 
-**Frontend**
-- Actualizar página de obra para mostrar:
-1. Información general.
-2. Géneros.
-3. Estado personal.
-4. Valoración del usuario.
-5. Accesos rápidos a valoración y cambio de estado.
+- Endpoint de registro.
+- Endpoint de inicio de sesión.
+- Gestión de autenticación.
 
-**Testing**
-- Recuperación correcta de datos.
-- Obra sin valoración.
-- Obra sin estado asignado.
+#### Frontend
 
-#### Dependencias
-Necesita acceso a módulos de estados y valoraciones.
+- Página de registro.
+- Página de inicio de sesión.
 
-### Persona 4 - Buscador Avanzado
-#### Historias asignadas
-- H2.2 Buscador unificado (mejora).
-- H2.3 Filtrado por tipo.
+### Dependencias
 
-#### Tareas
-**Backend**
-- Añadir consultas:
-1. findByTipo(TipoObra tipo)
-2. findByTituloContainingIgnoreCaseAndTipo(String titulo, TipoObra tipo)
-- Actualizar endpoint GET /search?titulo=dune&tipo=LIBRO
-
-**Frontend**
-- Añadir filtros por tipo.
-- Mostrar resultados agrupados.
-- Mantener búsqueda por título.
-
-**Testing**
-- Búsqueda filtrada.
-- Búsqueda con múltiples resultados.
-- Búsqueda sin resultados.
-- Búsqueda solo por tipo.
-
-#### Dependencias
-Necesita acceso a las obras almacenadas.
-
-### Persona 5 - Integración y Calidad
-#### Historias asignadas
-- Soporte general del sprint.
-
-#### Tareas
-**Base de datos**
-- Crear catálogo inicial de datos.
-
-**Testing**
-- Crear pruebas unitarias:
-1. ObraServiceTest
-2. EstadoUsuarioObraServiceTest
-3. ValoracionServiceTest
-4. ResenaServiceTest
-- Crear pruebas de integración: MockMvc
-
-**Integración**
-- Verificar PostgreSQL.
-- Revisar endpoints.
-- Resolver conflictos de Git.
-- Ayudar en incidencias técnicas.
-
-**Apoyo al equipo**
-- Integrar las ramas.
-- Revisar pull requests.
-- Preparar la demo final del sprint.
-
-**Dependencias**
 Ninguna.
 
-## Cronograma orientativo
-### Semana 1
-#### Días 1-2
-- Diseño de entidades nuevas.
-- Diseño de relaciones.
-- Creación de repositorios.
-- Definición de endpoints.
-#### Días 3-5
-- Desarrollo backend.
-- Desarrollo frontend.
-- Pruebas unitarias iniciales.
-### Semana 2
-#### Días 6-8
-- Integración frontend-backend.
-- Resolución de incidencias.
-- Integración entre módulos.
-#### Días 9-10
-- Testing final.
-- Corrección de bugs.
-- Preparación de la demo.
-- Actualización de documentación individual.
+---
 
-## Definición de Hecho
+## Persona 2 - Perfil, Favoritos y Listas
+
+### Historias asignadas
+
+- H3.2 Perfil de usuario
+- H3.3 Favoritos
+- H3.4 Listas personalizadas
+
+### Tareas
+
+#### Base de datos
+
+- Tabla de favoritos.
+- Tabla de listas.
+- Relaciones usuario-obra.
+
+#### Backend
+
+- Endpoints de favoritos.
+- Endpoints de listas.
+- Endpoint de perfil.
+
+#### Frontend
+
+- Página de perfil.
+- Gestión de favoritos.
+- Gestión de listas.
+
+### Dependencias
+
+Necesita usuarios creados por Persona 1.
+
+---
+
+## Persona 3 - Estados, Valoraciones y Reseñas
+
+### Historias asignadas
+
+- H1.1 Gestión avanzada de estados
+- H1.4 Valoraciones
+- H1.5 Reseñas
+
+### Tareas
+
+#### Base de datos
+
+- Adaptar estados para que dependan del usuario.
+- Relacionar valoraciones con usuarios.
+- Relacionar reseñas con usuarios.
+
+#### Backend
+
+- Actualizar endpoints de estados.
+- Actualizar endpoints de valoraciones.
+- Actualizar endpoints de reseñas.
+
+#### Frontend
+
+- Selector de estados en ficha técnica.
+- Mostrar valoración del usuario.
+- Mostrar reseña del usuario.
+
+### Dependencias
+
+Necesita autenticación implementada.
+
+---
+
+## Persona 4 - Buscador Avanzado
+
+### Historias asignadas
+
+- H2.3 Filtros de búsqueda
+- H2.4 Autocompletado
+
+### Tareas
+
+#### Backend
+
+- Endpoint de autocompletado.
+- Endpoint de filtrado.
+
+#### Frontend
+
+- Filtros por tipo.
+- Sugerencias dinámicas.
+- Integración con búsqueda existente.
+
+#### Testing
+
+- Pruebas de autocompletado.
+- Pruebas de filtros combinados.
+
+### Dependencias
+
+Necesita obras disponibles en la base de datos.
+
+---
+
+## Persona 5 - Diseño y Experiencia de Usuario
+
+### Historia asignada
+
+H4.1 Mejora visual de la plataforma
+
+### Tareas
+
+#### Diseño
+
+- Rediseño de cabecera y navegación.
+- Mejora de estilos globales.
+- Mejora de páginas de resultados.
+- Mejora de ficha técnica.
+- Unificar la visualización de ficha técnica, valoraciones y reseñas.
+
+#### Frontend
+
+- Aplicar estilos responsivos.
+- Unificar componentes visuales.
+
+#### Testing
+
+- Pruebas en diferentes resoluciones.
+
+### Dependencias
+
+Necesita las páginas principales desarrolladas por el resto del equipo.
+
+---
+
+## Persona 6 - Integración, Base de Datos y Calidad
+
+### Historias asignadas
+
+- H5.1 Base de datos compartida
+- H5.2 Ampliación del catálogo
+
+### Tareas
+
+#### Infraestructura
+
+- Configurar PostgreSQL compartido.
+- Documentar acceso para el equipo.
+- Mantener entorno común.
+
+#### Datos
+
+- Introducir nuevas obras.
+- Validar la calidad de los datos.
+- Comprobar integridad de relaciones.
+
+#### Testing
+
+- Pruebas de integración.
+- Verificación de criterios de aceptación.
+- Preparación de la demo.
+
+### Dependencias
+
+Necesita coordinación con todos los miembros.
+
+---
+
+# Cronograma sugerido
+
+## Semana 1
+
+### Días 1-2
+
+- Configuración de la base de datos compartida.
+- Diseño del sistema de usuarios.
+- Creación de entidades y relaciones.
+
+### Días 3-5
+
+- Desarrollo de registro e inicio de sesión.
+- Desarrollo del perfil.
+- Implementación de listas y favoritos.
+- Desarrollo de filtros y autocompletado.
+
+---
+
+## Semana 2
+
+### Días 6-8
+
+- Integración de usuarios con estados, valoraciones y reseñas.
+- Mejoras visuales.
+- Carga de nuevas obras.
+
+### Días 9-10
+
+- Testing completo.
+- Corrección de errores.
+- Documentación.
+- Preparación de la presentación.
+
+---
+
+# Definición de Hecho
 
 Una historia se considerará terminada cuando:
-1. El código esté subido al repositorio.
-2. Cumpla todos los criterios de aceptación.
-3. Haya sido revisada por otro miembro del equipo.
-4. No tenga errores críticos.
-5. Esté integrada en la rama principal.
-6. Funcione correctamente con PostgreSQL.
 
-## Resultado esperado al finalizar el Sprint
+- El código esté subido al repositorio.
+- Cumpla todos los criterios de aceptación.
+- Haya sido revisada por otro miembro del equipo.
+- Funcione correctamente con la base de datos compartida.
+- No tenga errores críticos.
+- Esté integrada en la rama principal.
+
+---
+
+# Resultado esperado al finalizar el Sprint
+
+El usuario podrá:
+
+✅ Registrarse e iniciar sesión.
+
+✅ Disponer de un perfil personalizado.
+
+✅ Añadir obras favoritas.
+
 ✅ Crear listas personalizadas.
-✅ Añadir y eliminar obras de listas.
-✅ Consultar perfiles de usuario.
-✅ Editar biografía.
-✅ Ver actividad reciente.
-✅ Consultar fichas técnicas completas.
-✅ Ver estado y valoración en la ficha.
-✅ Buscar obras por título.
-✅ Filtrar obras por tipo.
-✅ Disponer de pruebas básicas automatizadas.
-✅ Tener una base de datos con contenido de prueba estable.
+
+✅ Gestionar estados directamente desde la web.
+
+✅ Guardar valoraciones y reseñas asociadas a su perfil.
+
+✅ Buscar obras utilizando filtros.
+
+✅ Utilizar autocompletado en el buscador.
+
+✅ Acceder a una interfaz más cuidada y moderna.
+
+✅ Consultar un catálogo más amplio de obras.
+
+✅ Utilizar una base de datos compartida entre todo el equipo.
+
+Este Sprint constituye un producto mínimo viable.
