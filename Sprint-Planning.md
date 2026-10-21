@@ -547,39 +547,6 @@ Necesita las páginas principales desarrolladas por el resto del equipo.
 
 ---
 
-## Persona 6 - Integración, Base de Datos y Calidad
-
-### Historias asignadas
-
-- H5.1 Base de datos compartida
-- H5.2 Ampliación del catálogo
-
-### Tareas
-
-#### Infraestructura
-
-- Configurar PostgreSQL compartido.
-- Documentar acceso para el equipo.
-- Mantener entorno común.
-
-#### Datos
-
-- Introducir nuevas obras.
-- Validar la calidad de los datos.
-- Comprobar integridad de relaciones.
-
-#### Testing
-
-- Pruebas de integración.
-- Verificación de criterios de aceptación.
-- Preparación de la demo.
-
-### Dependencias
-
-Necesita coordinación con todos los miembros.
-
----
-
 # Cronograma sugerido
 
 ## Semana 1
@@ -633,26 +600,6 @@ Una historia se considerará terminada cuando:
 
 El usuario podrá:
 
-✅ Registrarse e iniciar sesión.
-
-✅ Disponer de un perfil personalizado.
-
-✅ Añadir obras favoritas.
-
-✅ Crear listas personalizadas.
-
-✅ Gestionar estados directamente desde la web.
-
-✅ Guardar valoraciones y reseñas asociadas a su perfil.
-
-✅ Buscar obras utilizando filtros.
-
-✅ Utilizar autocompletado en el buscador.
-
-✅ Acceder a una interfaz más cuidada y moderna.
-
-✅ Consultar un catálogo más amplio de obras.
-
-✅ Utilizar una base de datos compartida entre todo el equipo.
+✅ Registrarse e iniciar sesión.✅ Disponer de un perfil personalizado.✅ Añadir obras favoritas.✅ Crear listas personalizadas.✅ Gestionar estados directamente desde la web.✅ Guardar valoraciones y reseñas asociadas a su perfil.✅ Buscar obras utilizando filtros.✅ Utilizar autocompletado en el buscador.✅ Acceder a una interfaz más cuidada y moderna.✅ Consultar un catálogo más amplio de obras.✅ Utilizar una base de datos compartida entre todo el equipo.
 
 Este Sprint constituye un producto mínimo viable.
