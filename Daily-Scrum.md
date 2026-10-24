@@ -75,15 +75,14 @@
 2. Vamos a conectar conn PostgreSQL para que los datos se mantengan al cerrar la aplicación.
 
 # 23/10/2026
-
-##¿Qué hemos hecho?
+## ¿Qué hemos hecho?
 1. Hemos configurado una base de datos PostgreSQL compartida en Neon para el proyecto.
 2. Hemos conectado correctamente el proyecto de Spring Boot en Eclipse con la base de datos de Neon mediante JDBC.
 3. Hemos solucionado los problemas de conexión provocados por el bloqueo del puerto 5432 en la red Wi-Fi.
 4. Hemos configurado las credenciales mediante variables de entorno (DB_USER y DB_PASSWORD) para evitar incluirlas en el código y en GitHub.
 5. Hemos comprobado que la aplicación arranca correctamente y que Hibernate crea las tablas correspondientes en Neon.
 
-##¿Qué vamos a hacer?
+## ¿Qué vamos a hacer?
 1.Configurar la conexión a Neon en los Eclipse de todos los integrantes del equipo.
 2.Configurar pgAdmin 4 en cada ordenador para poder consultar y gestionar la base de datos compartida.
 3.Comprobar que todos los integrantes pueden acceder correctamente a las mismas tablas y datos.
