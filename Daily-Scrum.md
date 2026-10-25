@@ -87,3 +87,27 @@
 2.Configurar pgAdmin 4 en cada ordenador para poder consultar y gestionar la base de datos compartida.
 3.Comprobar que todos los integrantes pueden acceder correctamente a las mismas tablas y datos.
 4.Realizar pruebas de inserción, modificación y consulta de datos desde diferentes ordenadores para verificar que la base de datos funciona de forma compartida.
+
+# 25/10/2026
+## ¿Qué hemos hecho?
+- Hemos implementado el registro de nuevos usuarios en Shelfie.
+- Hemos configurado el almacenamiento de las cuentas en la base de datos común.
+- Hemos añadido la protección de las contraseñas de los usuarios.
+- Hemos implementado el envío automático de correos de verificación.
+- Hemos añadido enlaces para confirmar el correo electrónico al registrarse.
+- Hemos comprobado que las cuentas se activan correctamente al verificar el correo.
+- Hemos implementado el inicio de sesión con correo y contraseña.
+- Hemos añadida la opción de cerrar sesión.
+- Hemos configurado el sistema para mantener la sesión iniciada.
+- Hemos impedido el acceso a usuarios que todavía no han verificado su correo.
+- Hemos realizado pruebas con diferentes usuarios para comprobar el registro y el acceso.
+- Hemos comprobado que los usuarios registrados pueden iniciar y cerrar sesión correctamente.
+- Hemos organizado los archivos modificados y añadidos durante el desarrollo.
+- Hemos subido los cambios a GitHub para compartirlos con el equipo.
+
+## ¿Qué vamos a hacer?
+- Comprobar que todos los cambios funcionan desde la versión subida a GitHub.
+- Configurar el proyecto en los ordenadores de los demás compañeros.
+- Comprobar que todos podemos acceder a la misma base de datos.
+- Realizar pruebas del registro y del inicio de sesión en otros equipos.
+- Continuar con las siguientes historias de usuario.
