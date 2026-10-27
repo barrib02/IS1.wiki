@@ -155,7 +155,7 @@
 - La valoración aparece en mi perfil.
 - La valoración aparece en la ficha de la obra correspondiente.
 
--—-
+---
 
 ### Historia 1.13
 
@@ -625,7 +625,7 @@
 - Los logros conseguidos se distinguen de los bloqueados.
 - Puedo consultar los requisitos para conseguir cada logro.
 
--—-
+---
 
 ## 10. Asistente Inteligente
 
@@ -763,7 +763,7 @@
 - La respuesta incluye datos relevantes de su trayectoria.
 - La respuesta proporciona enlaces a obras relacionadas cuando estén disponibles.
 
--—-
+---
 
 ## 11. Aspecto y utilización de la plataforma
 
@@ -778,7 +778,7 @@
 - Los resultados de búsqueda utilizan el mismo formato de presentación.
 - Las fichas técnicas siguen una estructura común para mostrar la información.
 
--—-
+---
 
 ### Historia 11.2
 
