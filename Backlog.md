@@ -146,15 +146,27 @@
 
 ### Historia 1.12
 
-**Como usuario, quiero que mis valoraciones y reseñas estén asociadas únicamente a mi perfil.**
+**Como usuario, quiero que mis valoraciones estén asociadas a mi cuenta para identificarlas como propias.**
 
-### Criterios de aceptación
+#### Criterios de aceptación
 
 - Cada valoración pertenece a un usuario concreto.
+- Solo puedo modificar mis propias valoraciones.
+- La valoración aparece en mi perfil.
+- La valoración aparece en la ficha de la obra correspondiente.
+
+-—-
+
+### Historia 1.13
+
+**Como usuario, quiero que mis reseñas estén asociadas a mi cuenta para identificarlas como propias.**
+
+#### Criterios de aceptación
+
 - Cada reseña pertenece a un usuario concreto.
-- Puedo modificar mis valoraciones.
-- Puedo modificar mis reseñas.
-- Mi actividad aparece en mi perfil.
+- Solo puedo modificar mis propias reseñas.
+- La reseña aparece en mi perfil.
+- La reseña aparece en la ficha de la obra correspondiente.
 
 ---
 
@@ -169,7 +181,7 @@
 - La disponibilidad aparece en la ficha técnica.
 - La información se adapta al país configurado.
 - Se muestran plataformas de streaming y tiendas digitales.
-- La información se actualiza periódicamente.
+- La información de disponibilidad se actualiza al menos una vez al día.
 
 ---
 
@@ -220,7 +232,7 @@
 
 - Se consideran mis valoraciones.
 - Se consideran mis géneros favoritos.
-- Las recomendaciones se actualizan periódicamente.
+- Las recomendaciones se recalculan cuando se registra nueva actividad relevante.
 - Son accesibles desde la página principal.
 
 ---
@@ -247,31 +259,19 @@
 - Existe una sección de tendencias.
 - Las tendencias están separadas por tipo de obra.
 - Puedo acceder a la ficha técnica desde la tendencia.
-- La información se actualiza automáticamente.
+- Las tendencias se actualizan al menos una vez cada 24 horas.
 
 ---
 
-### Historia 2. 8
+### Historia 2.8
 
-**Como usuario, quiero recibir sugerencias mientras escribo para encontrar obras de forma más rápida.**
+**Como usuario, quiero recibir sugerencias de obras durante una búsqueda para encontrarlas más rápidamente.**
 
-### Criterios de aceptación
+#### Criterios de aceptación
 
-- El buscador muestra sugerencias en tiempo real.
+- El buscador muestra sugerencias durante la escritura.
 - Las sugerencias coinciden con títulos existentes.
 - Puedo acceder directamente a una obra desde una sugerencia.
-
----
-
-### Historia 2.9
-
-**Como usuario, quiero disponer de más contenido para explorar la plataforma.**
-
-### Criterios de aceptación
-
-- La base de datos contiene un número significativo de obras.
-- Las obras incluyen información básica completa.
-- Las obras pueden aparecer en el buscador y en las fichas técnicas.
 
 ---
 
@@ -594,10 +594,10 @@
 
 #### Criterios de aceptación
 
-- Existen insignias predefinidas.
-- Se conceden automáticamente.
-- Se muestran en el perfil.
-- El usuario recibe una notificación.
+- Existen al menos diez insignias predefinidas.
+- Las insignias se conceden automáticamente cuando se cumplen sus requisitos.
+- Las insignias se muestran en el perfil.
+- El usuario recibe una notificación al desbloquear una insignia.
 
 ---
 
@@ -607,10 +607,10 @@
 
 #### Criterios de aceptación
 
-- El sistema calcula puntos de actividad.
-- Existe un nivel asociado.
+- El sistema asigna puntos por actividades definidas en la plataforma.
+- Existe un nivel asociado a la cantidad de puntos acumulados.
 - Se muestra el progreso hacia el siguiente nivel.
-- Otros usuarios pueden verlo.
+- Otros usuarios pueden consultar el nivel alcanzado.
 
 ---
 
@@ -763,15 +763,30 @@
 - La respuesta incluye datos relevantes de su trayectoria.
 - La respuesta proporciona enlaces a obras relacionadas cuando estén disponibles.
 
+-—-
+
 ## 11. Aspecto y utilización de la plataforma
 
 ### Historia 11.1
 
-**Como usuario, quiero una interfaz visual más agradable para mejorar la experiencia de uso.**
+**Como usuario, quiero que la interfaz sea consistente en toda la aplicación para navegar más fácilmente.**
 
-### Criterios de aceptación
+#### Criterios de aceptación
 
-- El diseño es consistente en todas las páginas.
-- Los resultados de búsqueda tienen un formato uniforme.
-- La ficha técnica presenta correctamente toda la información.
-- La aplicación es usable desde dispositivos móviles.
+- Los elementos de navegación mantienen la misma disposición en todas las páginas.
+- Los colores y estilos visuales son consistentes en toda la aplicación.
+- Los resultados de búsqueda utilizan el mismo formato de presentación.
+- Las fichas técnicas siguen una estructura común para mostrar la información.
+
+-—-
+
+### Historia 11.2
+
+**Como usuario, quiero que las fichas técnicas presenten la información de manera clara para encontrar rápidamente los datos relevantes.**
+
+#### Criterios de aceptación
+
+- Los datos principales de la obra aparecen en una posición destacada.
+- La información está agrupada en secciones claramente diferenciadas.
+- Los enlaces relacionados son fácilmente identificables.
+- La ficha mantiene una estructura uniforme para todos los tipos de obra.
