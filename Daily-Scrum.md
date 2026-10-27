@@ -111,3 +111,20 @@
 - Comprobar que todos podemos acceder a la misma base de datos.
 - Realizar pruebas del registro y del inicio de sesión en otros equipos.
 - Continuar con las siguientes historias de usuario.
+
+# 26/10/2026
+
+## ¿Qué hemos hecho?
+- Revisar la implementación actual del buscador y la estructura del backend relacionada con las obras.
+- Implementar los filtros por tipo de obra en el backend (Se modificaron ObraRepository, ObraService y ObraController).
+- Actualizar el frontend (search.html) para añadir un selector de tipo de obra.
+- Insertar obras de prueba en la base de datos para validar el funcionamiento del buscador.
+- Realizar pruebas de búsqueda por título, por tipo y combinando ambos filtros.
+
+## ¿Qué vamos a hacer?
+- Implementar la historia **H2.4 - Autocompletado**.
+- Crear un endpoint que devuelva sugerencias de títulos mientras el usuario escribe.
+- Modificar "search.html" para mostrar sugerencias dinámicamente bajo la barra de búsqueda.
+- Permitir acceder directamente a la ficha técnica al pulsar una sugerencia.
+- Realizar pruebas funcionales del autocompletado.
+- Integrar los cambios y subirlos al repositorio.
