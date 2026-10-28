@@ -128,3 +128,15 @@
 - Permitir acceder directamente a la ficha técnica al pulsar una sugerencia.
 - Realizar pruebas funcionales del autocompletado.
 - Integrar los cambios y subirlos al repositorio.
+
+# 28/10/2026
+
+## ¿Qué hemos hecho?
+
+1. Hemos creado el backend del perfil de usuario, de favoritos y de listas personalizadas.
+2. Hemos creado el frontend del perfil y de las listas.
+3. Hemos ampliado el catálogo de la base de datos compartida con 24 obras nuevas.
+
+## ¿Qué vamos a hacer?
+1. Vamos a añadir un enlace a "Mi perfil" en la navegación (`search.html` y `work.html`).
+3. Vamos a integrar el estado de cada obra en las listas y la actividad (valoraciones y reseñas).
