@@ -1,4 +1,3 @@
-- Hay que meter las historias de usuario 1.12, 11.1, 2.8 y 2.9 en el kanban.
 - Hay que marcar en el kanban las historias de este sprint en "en progreso"/"ready".
 - Hay que hacer pruebas unitarias al menos, pero también de caja blanca/negra (es un requisito de cara al proyecto).
 - Hay que buscar la API de obras para no meterlas manualmente todas. 
@@ -33,6 +32,20 @@ Propiedades de las pruebas;  automáticas, completas, repetibles, independientes
 
 **TheThreeRulesOfTdd: suele poner preguntas en el examen sobre el contenido de esta página **. Explica cómo funcionan las pruebas creo. 
 
-
+Sprint 3:
+1. buscar usuarios/listas ajenas con el buscador 2.6
+2. darle al intro para buscar.
+3. mejorar el frontend.
+4. mirar como hacer que la pagina vaya mas rapido.
+5. poner estrellas en las valoraciones.
+6. subir obras como autor 1.3
+7. marcar el progreso de una obra 1.8
+8. meter obras automaticamente, para poner mas detalles en la ficha tecnica.
+9. que salgan los generos de las obras en la fichas tecnica.
+10. que salgan todas las obras automaticamente antes de buscar nada.
+11. incluir enlace al creador en la ficha tecnica 3.1/3.2/3.3
+12. incluir foto de perfil/banner en la biografia 4.2/4.4
+13. poner un circulito en la esquina superior derecha para acceder rapidamente al perfil.
+13. crear un logo de la pagina y ponerlo en el inicio.
 
 
