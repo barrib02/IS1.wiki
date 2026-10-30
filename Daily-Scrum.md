@@ -129,6 +129,20 @@
 - Realizar pruebas funcionales del autocompletado.
 - Integrar los cambios y subirlos al repositorio.
 
+# 27/20/2026
+
+## ¿Qué hemos hecho?
+
+1. Hemos comprobbado el correcto arranque de la aplicación con Java y la conexión exitosa con la base de datos PostgreSQL alojada en Neon.
+2. Hemos implementado los endpoints para consultar y actualizar el estado de una obra por usuario.
+3. Hemos adaptado las entidades correspondientes (como Valoración o Resena, por ejemplo) para poder asociarlas a los usuarios.
+4. Hemos actualizado los formularios frontend de valoraciones y reseñas para incluir el identificador de usuario.
+
+## ¿Qué vamos a hacer?
+
+1. Vamos a probar todas las funcionalidades desde la interfaz web.
+
+
 # 28/10/2026
 
 ## ¿Qué hemos hecho?
@@ -139,4 +153,5 @@
 
 ## ¿Qué vamos a hacer?
 1. Vamos a añadir un enlace a "Mi perfil" en la navegación (`search.html` y `work.html`).
-3. Vamos a integrar el estado de cada obra en las listas y la actividad (valoraciones y reseñas).
+2. Vamos a integrar el estado de cada obra en las listas y la actividad (valoraciones y reseñas).
+3. Vamos a realizar más pruebas de integración para verificar que todo funcione correctamente con la base de datos.
