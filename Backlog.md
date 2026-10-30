@@ -790,3 +790,118 @@
 - La información está agrupada en secciones claramente diferenciadas.
 - Los enlaces relacionados son fácilmente identificables.
 - La ficha mantiene una estructura uniforme para todos los tipos de obra.
+
+# Tamaño y prioridad de las HU
+## 1. Gestión de las obras
+
+| Historia | Tamaño | Prioridad |
+|-----------|----------|----------|
+| 1.1 Estado de obra | Pequeño | Alta |
+| 1.2 Ficha técnica detallada | Grande | Alta |
+| 1.3 Subir obra | Grande | Media |
+| 1.4 Valoración por estrellas | Pequeño | Alta |
+| 1.5 Reseñas | Mediano | Alta |
+| 1.6 Crear listas | Mediano | Media |
+| 1.7 Añadir obras a listas | Pequeño | Media |
+| 1.8 Registrar progreso | Grande | Media |
+| 1.9 Marcar abandonada | Muy pequeño | Media |
+| 1.10 Estadísticas | Grande | Baja |
+| 1.11 Exportar datos | Mediano | Baja |
+| 1.12 Valoraciones asociadas al usuario | Muy pequeño | Alta |
+| 1.13 Reseñas asociadas al usuario | Muy pequeño | Alta |
+
+## 2. Descubrir contenido
+
+| Historia | Tamaño | Prioridad |
+|-----------|----------|----------|
+| 2.1 Disponibilidad en plataformas | Muy grande | Baja |
+| 2.2 Buscador unificado | Grande | Alta |
+| 2.3 Filtros de búsqueda | Pequeño | Media |
+| 2.4 Obras similares | Mediano | Media |
+| 2.5 Recomendaciones por gustos | Muy grande | Baja |
+| 2.6 Listas públicas | Mediano | Media |
+| 2.7 Tendencias | Grande | Baja |
+| 2.8 Sugerencias en búsqueda | Pequeño | Media |
+
+## 3. Fichas técnicas de creadores
+
+| Historia | Tamaño | Prioridad |
+|-----------|----------|----------|
+| 3.1 Ficha de creador | Mediano | Media |
+| 3.2 Filmografía/Bibliografía | Mediano | Media |
+| 3.3 Creadores relacionados | Grande | Baja |
+
+## 4. Perfil y personalización
+
+| Historia | Tamaño | Prioridad |
+|-----------|----------|----------|
+| 4.1 Obras favoritas | Pequeño | Media |
+| 4.2 Foto de perfil | Pequeño | Alta |
+| 4.3 Biografía | Muy pequeño | Alta |
+| 4.4 Banner | Pequeño | Media |
+| 4.5 Actividad reciente | Mediano | Media |
+
+## 5. Privacidad y notificaciones
+
+| Historia | Tamaño | Prioridad |
+|-----------|----------|----------|
+| 5.1 Configuración de notificaciones | Mediano | Baja |
+| 5.2 Notificaciones de interacción | Grande | Baja |
+| 5.3 Privacidad del perfil | Mediano | Media |
+| 5.4 Privacidad de listas | Pequeño | Media |
+
+## 6. Registro y autenticación
+
+| Historia | Tamaño | Prioridad |
+|-----------|----------|----------|
+| 6.1 Registro | Mediano | Alta |
+| 6.2 Inicio de sesión | Pequeño | Alta |
+| 6.3 Recuperación de contraseña | Mediano | Media |
+
+## 7. Funcionalidades sociales
+
+| Historia | Tamaño | Prioridad |
+|-----------|----------|----------|
+| 7.1 Seguir usuarios | Mediano | Media |
+| 7.2 Solicitudes de amistad | Grande | Baja |
+| 7.3 Comentarios en reseñas | Mediano | Media |
+| 7.4 Me gusta en reseñas | Pequeño | Media |
+| 7.5 Compartir listas | Pequeño | Media |
+
+## 8. Moderación y administración
+
+| Historia | Tamaño | Prioridad |
+|-----------|----------|----------|
+| 8.1 Validación de obras | Grande | Baja |
+| 8.2 Reportar contenido | Mediano | Baja |
+| 8.3 Suspender usuarios | Mediano | Baja |
+
+## 9. Gamificación
+
+| Historia | Tamaño | Prioridad |
+|-----------|----------|----------|
+| 9.1 Insignias | Grande | Baja |
+| 9.2 Niveles de experiencia | Grande | Baja |
+| 9.3 Logros | Mediano | Baja |
+
+## 10. Asistente Inteligente
+
+| Historia | Tamaño | Prioridad |
+|-----------|----------|----------|
+| 10.1 Recomendaciones personalizadas | Muy grande | Baja |
+| 10.2 Recomendaciones desde una obra | Grande | Baja |
+| 10.3 Recomendaciones por situación | Muy grande | Baja |
+| 10.4 Generación automática de listas | Muy grande | Baja |
+| 10.5 Análisis de gustos | Grande | Baja |
+| 10.6 Descubrir obras fuera de hábitos | Muy grande | Baja |
+| 10.7 Ayuda para decidir | Mediano | Baja |
+| 10.8 Resumen mensual | Grande | Baja |
+| 10.9 Recomendaciones basadas en amigos | Muy grande | Baja |
+| 10.10 Preguntas sobre creadores | Grande | Baja |
+
+## 11. Aspecto y utilización de la plataforma
+
+| Historia | Tamaño | Prioridad |
+|-----------|----------|----------|
+| 11.1 Consistencia visual | Pequeño | Alta |
+| 11.2 Claridad de fichas técnicas | Pequeño | Alta |
