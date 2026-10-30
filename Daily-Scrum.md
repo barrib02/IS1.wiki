@@ -141,7 +141,8 @@
 ## ¿Qué vamos a hacer?
 
 1. Vamos a probar todas las funcionalidades desde la interfaz web.
-
+2. Vamos a integrar el estado de cada obra en las listas y la actividad (valoraciones y reseñas).
+3. Vamos a realizar más pruebas de integración para verificar que todo funcione correctamente con la base de datos.
 
 # 28/10/2026
 
@@ -153,5 +154,3 @@
 
 ## ¿Qué vamos a hacer?
 1. Vamos a añadir un enlace a "Mi perfil" en la navegación (`search.html` y `work.html`).
-2. Vamos a integrar el estado de cada obra en las listas y la actividad (valoraciones y reseñas).
-3. Vamos a realizar más pruebas de integración para verificar que todo funcione correctamente con la base de datos.
