@@ -907,7 +907,7 @@ Datos de obras existentes.
 
 ---
 
-## Persona 5 (Nadia) - Perfil, UX, integración y documentación
+## Persona 5 - Perfil, UX, integración y documentación
 
 ### Historias asignadas
 
