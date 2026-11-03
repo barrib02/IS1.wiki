@@ -60,3 +60,99 @@ No obstante, esta incidencia permitió definir una solución más escalable y co
 
 ## Conclusión
 El Sprint ha permitido construir la base técnica de la aplicación, especialmente en lo referente al backend y la persistencia de datos. Aunque la funcionalidad de estados no pudo completarse debido a un problema de diseño detectado durante el desarrollo, se ha identificado una solución adecuada mediante la entidad EstadoObraUsuario, que servirá como base para completar esta funcionalidad durante el siguiente Sprint. La mayor parte de la infraestructura necesaria para el PMV ya se encuentra implementada y operativa.
+
+# Sprint 2
+
+## Objetivo del sprint
+
+Completar las funcionalidades de interacción de los usuarios con las obras mediante la gestión de estados, valoraciones y reseñas, además de ampliar las capacidades de búsqueda e integración entre el backend y la base de datos.
+
+## Funcionalidades completadas
+
+### H1.1 - Gestión de estados de obras
+
+Se ha completado la funcionalidad de gestión de estados personalizados para cada usuario.
+
+La funcionalidad permite:
+
+- Asociar un estado específico a cada usuario para una obra concreta.
+- Consultar el estado actual de una obra.
+- Modificar el estado cuando el usuario lo desee.
+- Persistir la información de forma independiente para cada usuario.
+
+La implementación se ha realizado utilizando la entidad `EstadoObraUsuario`, diseñada durante el Sprint anterior.
+
+### H1.4 - Valoraciones
+
+Se ha implementado el sistema de valoraciones de obras.
+
+La funcionalidad permite:
+
+- Registrar valoraciones asociadas a usuarios y obras.
+- Consultar las valoraciones almacenadas.
+- Persistir la información en la base de datos.
+- Integrar la funcionalidad con el resto de entidades del sistema.
+
+### H1.5 - Reseñas
+
+Se ha desarrollado una primera versión funcional del sistema de reseñas.
+
+La funcionalidad permite:
+
+- Crear reseñas asociadas a una obra.
+- Consultar las reseñas existentes.
+- Almacenar la información de forma persistente.
+- Relacionar las reseñas con los usuarios correspondientes.
+
+### H2.2 - Mejora del buscador unificado
+
+Se ha ampliado la funcionalidad del buscador desarrollada en el Sprint anterior.
+
+Las mejoras implementadas incluyen:
+
+- Filtrado de obras por tipo.
+- Optimización de las consultas realizadas sobre la base de datos.
+- Mejora de la obtención de resultados.
+- Verificación de la funcionalidad mediante pruebas de integración.
+
+## Funcionalidades no completadas
+
+### Mejoras avanzadas de interfaz y experiencia de usuario
+
+Aunque las funcionalidades principales se encuentran operativas, algunas mejoras visuales y de experiencia de usuario previstas inicialmente no pudieron completarse dentro del Sprint.
+
+Entre ellas:
+
+- Refinamiento de determinadas vistas.
+- Mejoras de usabilidad en formularios.
+- Ajustes visuales de integración entre funcionalidades.
+
+Estas tareas se trasladarán al siguiente Sprint.
+
+## Incidencias encontradas
+
+### Integración entre estados, valoraciones y reseñas
+
+Durante el desarrollo aparecieron incidencias relacionadas con la integración de las nuevas funcionalidades.
+
+Esto provocó:
+
+- Ajustes en algunas relaciones entre entidades.
+- Modificaciones en repositorios y servicios ya implementados.
+- Realización de pruebas adicionales para validar la persistencia de los datos.
+
+No obstante, las incidencias fueron resueltas dentro del Sprint y las funcionalidades quedaron operativas.
+
+### Complejidad superior a la estimada
+
+Algunas historias de usuario requirieron un esfuerzo mayor del inicialmente previsto debido a:
+
+- Dependencias entre distintas funcionalidades.
+- Necesidad de realizar más pruebas de integración.
+- Adaptaciones derivadas de cambios en el modelo de datos.
+
+A pesar de ello, se consiguieron completar las funcionalidades principales previstas para el Sprint.
+
+## Conclusión
+
+El Sprint 2 ha permitido completar funcionalidades fundamentales para el Producto Mínimo Viable, especialmente aquellas relacionadas con la interacción de los usuarios con las obras. Se ha finalizado la gestión de estados personalizados, así como los sistemas de valoraciones y reseñas, además de ampliar la funcionalidad del buscador. Aunque surgieron dificultades durante la integración de las distintas funcionalidades, estas pudieron resolverse satisfactoriamente. El resultado es una aplicación más completa, con una mayor capacidad de personalización para los usuarios y una base sólida para continuar desarrollando nuevas funcionalidades en los siguientes Sprints.
