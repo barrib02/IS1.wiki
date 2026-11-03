@@ -143,15 +143,12 @@ Esto provocó:
 
 No obstante, las incidencias fueron resueltas dentro del Sprint y las funcionalidades quedaron operativas.
 
-### Complejidad superior a la estimada
+### Problemas técnicos
 
-Algunas historias de usuario requirieron un esfuerzo mayor del inicialmente previsto debido a:
+Uno de los miembros del equipo no ha dispuesto de un ordenador portátil operativo durante parte del sprint, lo que ha impedido avanzar en las tareas asignadas relacionadas con la mejora y rediseño del frontend de la aplicación.
 
-- Dependencias entre distintas funcionalidades.
-- Necesidad de realizar más pruebas de integración.
-- Adaptaciones derivadas de cambios en el modelo de datos.
-
-A pesar de ello, se consiguieron completar las funcionalidades principales previstas para el Sprint.
+- No se han podido implementar las mejoras visuales previstas para la interfaz de usuario.
+- Parte de los objetivos planificados para el sprint han quedado pendientes.
 
 ## Conclusión
 
