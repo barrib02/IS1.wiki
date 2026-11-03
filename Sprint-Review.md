@@ -150,6 +150,14 @@ Uno de los miembros del equipo no ha dispuesto de un ordenador portátil operati
 - No se han podido implementar las mejoras visuales previstas para la interfaz de usuario.
 - Parte de los objetivos planificados para el sprint han quedado pendientes.
 
+### Falta de pruebas unitarias.
+
+Durante la planificación inicial del sprint no se contempló la realización de pruebas unitarias dentro de las tareas estimadas. Como consecuencia, el equipo centró sus esfuerzos en el desarrollo de funcionalidades y no se reservaron recursos ni tiempo suficiente para implementar y ejecutar dichas pruebas.
+
+- La cobertura de pruebas del proyecto es inferior a la prevista.
+- Algunas funcionalidades no han sido validadas mediante pruebas automatizadas.
+- Existe un mayor riesgo de que aparezcan errores en futuras integraciones o modificaciones.
+
 ## Conclusión
 
 El Sprint 2 ha permitido completar funcionalidades fundamentales para el Producto Mínimo Viable, especialmente aquellas relacionadas con la interacción de los usuarios con las obras. Se ha finalizado la gestión de estados personalizados, así como los sistemas de valoraciones y reseñas, además de ampliar la funcionalidad del buscador. Aunque surgieron dificultades durante la integración de las distintas funcionalidades, estas pudieron resolverse satisfactoriamente. El resultado es una aplicación más completa, con una mayor capacidad de personalización para los usuarios y una base sólida para continuar desarrollando nuevas funcionalidades en los siguientes Sprints.
