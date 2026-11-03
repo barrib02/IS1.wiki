@@ -110,9 +110,6 @@ Como consecuencia:
 - Fue necesario reorganizar prioridades durante el Sprint.
 - Quedó menos tiempo disponible para tareas secundarias y mejoras.
 
-## Falta de pruebas unitarias.
-- Hubo fallos en el código y al no tener pruebas unitarias se tardó más en detectar esos fallos.
-
 ## ¿Qué hemos aprendido?
 
 - La comunicación temprana de los problemas permite encontrar soluciones más rápidas.
@@ -138,9 +135,6 @@ Descomponer las tareas complejas en actividades más pequeñas para estimar el e
 ### 4. Compartir conocimiento técnico
 
 Fomentar que los miembros del equipo expliquen soluciones y problemas encontrados para que el conocimiento no quede centralizado en una sola persona.
-
-### 5. Aumentar las pruebas unitarias:
-Incluir al menos un número considerable de pruebas unitarias para confirmar que el código hace lo que corresponde.
 
 ## Conclusión
 
