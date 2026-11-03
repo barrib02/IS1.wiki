@@ -60,118 +60,89 @@ Realizar pruebas más frecuentes entre backend y base de datos para detectar inc
 
 ## Conclusión
 El Sprint puede considerarse positivo, ya que se han completado los elementos fundamentales de la infraestructura técnica y se dispone de una base estable sobre la que seguir construyendo la aplicación. La principal incidencia detectada fue el diseño inicial del sistema de estados, que obligó a replantear parte del trabajo realizado. Sin embargo, se identificó una solución adecuada mediante la creación de la entidad EstadoObraUsuario, cuya implementación se continuará durante el próximo Sprint. El equipo finaliza el Sprint con una mejor comprensión del dominio del problema y con una arquitectura más preparada para soportar las funcionalidades futuras.
-
-# Sprint 2
+# Sprint 2 - Retrospectiva del equipo
 
 ## ¿Qué ha ido bien?
 
-### Implementación de funcionalidades de usuario
+### Buena colaboración entre los miembros del equipo
 
-Durante este Sprint se ha avanzado significativamente en las funcionalidades que permiten la interacción personalizada de los usuarios con las obras:
+Durante el Sprint se ha observado una mayor coordinación entre los integrantes del equipo en comparación con el Sprint anterior.
 
-- Implementación del sistema de estados por usuario (Viendo, Pendiente, Completado, etc.).
-- Creación de la relación entre usuarios y obras mediante una entidad específica.
-- Desarrollo de endpoints para consultar y modificar estados.
-- Persistencia correcta de la información en la base de datos.
+- Los miembros del equipo han mantenido una comunicación más frecuente.
+- Se han resuelto dudas técnicas de forma colaborativa.
+- Las tareas se han distribuido de manera equilibrada entre los distintos integrantes.
+- Ha existido predisposición para ayudar cuando algún miembro encontraba dificultades.
 
-### Ampliación del sistema de búsqueda
+### Mejor uso de Git y GitHub
 
-Se amplió la funcionalidad del buscador incorporando nuevos criterios de filtrado, mejorando la experiencia de navegación y localización de contenido dentro de la plataforma.
+El equipo ha mejorado la gestión del código fuente y la integración de cambios.
 
-- Filtrado por tipo de obra.
-- Mejora de las consultas realizadas sobre la base de datos.
-- Verificación de resultados mediante pruebas con distintos conjuntos de datos.
+- Se han realizado commits con mayor frecuencia.
+- La integración del trabajo individual se ha realizado de forma más continua.
+- Los conflictos surgidos durante los merges se han resuelto satisfactoriamente.
+- Se ha adquirido una mayor familiaridad con el flujo de trabajo basado en ramas.
 
-### Desarrollo de valoraciones y reseñas
+### Mayor autonomía en el desarrollo
 
-Se completó una primera versión funcional del sistema de valoraciones y reseñas, permitiendo que los usuarios puedan aportar su opinión sobre las obras registradas.
+Los miembros del equipo han mostrado una mayor capacidad para resolver incidencias técnicas sin necesidad de rehacer continuamente la planificación.
 
-- Creación de las entidades necesarias.
-- Implementación de operaciones de creación y consulta.
-- Integración con el resto del modelo de datos.
+- Se han investigado soluciones de manera independiente.
+- Se ha mejorado la capacidad para depurar errores.
+- Las dificultades encontradas no han bloqueado completamente el avance del Sprint.
 
-### Mejora del trabajo colaborativo
+### Compromiso con los objetivos del Sprint
 
-El equipo consolidó el uso de Git y GitHub durante el desarrollo del Sprint.
+A pesar de las dificultades técnicas, el equipo ha mantenido el foco en completar las historias de usuario más importantes.
 
-- Mayor frecuencia de integración de cambios.
-- Resolución de conflictos en ramas compartidas.
-- Mejor coordinación entre las distintas tareas asignadas.
+- Se ha priorizado el trabajo en las funcionalidades esenciales.
+- Se han realizado esfuerzos adicionales para completar las tareas previstas.
+- La implicación general del equipo ha sido positiva.
 
 ## ¿Qué no ha ido tan bien?
 
-### Problemas derivados de modificaciones del modelo de datos
+### Estimaciones poco precisas
 
-Aunque el rediseño realizado en el Sprint anterior solucionó los problemas conceptuales iniciales, durante la implementación aparecieron nuevas modificaciones que obligaron a adaptar código ya desarrollado.
+El equipo todavía se encuentra adquiriendo experiencia para estimar correctamente la carga de trabajo.
 
 Como consecuencia:
 
-- Fue necesario actualizar repositorios, servicios y consultas existentes.
-- Parte de las pruebas realizadas anteriormente tuvieron que repetirse.
-- Algunas tareas requirieron más tiempo del estimado inicialmente.
+- Algunas tareas requirieron más tiempo del inicialmente previsto.
+- Fue necesario reorganizar prioridades durante el Sprint.
+- Quedó menos tiempo disponible para tareas secundarias y mejoras.
 
-### Dificultades de integración entre funcionalidades
-
-La integración simultánea de estados, valoraciones y reseñas generó incidencias relacionadas con las relaciones entre entidades.
-
-- Errores de mapeo y persistencia en algunas asociaciones.
-- Problemas con consultas JPA complejas.
-- Necesidad de realizar pruebas adicionales para validar el comportamiento global del sistema.
-
-### Estimaciones optimistas
-
-Algunas historias de usuario resultaron más complejas de lo previsto debido al número de componentes afectados.
-
-Esto provocó:
-
-- Incremento del tiempo dedicado a depuración.
-- Retrasos puntuales en la finalización de determinadas tareas.
-- Menor margen para realizar mejoras adicionales de interfaz.
+## Falta de pruebas unitarias.
+- Hubo fallos en el código y al no tener pruebas unitarias se tardó más en detectar esos fallos.
 
 ## ¿Qué hemos aprendido?
 
-- Las relaciones entre entidades son tan importantes como las propias entidades y deben diseñarse cuidadosamente desde el inicio.
-- Las pruebas de integración permiten detectar errores que no aparecen en pruebas unitarias aisladas.
-- Realizar integraciones frecuentes reduce el riesgo de conflictos complejos al final del Sprint.
-- Las funcionalidades centradas en el usuario suelen requerir un diseño más detallado de la persistencia de datos.
-- La validación temprana de requisitos evita rehacer código cuando aparecen nuevos casos de uso.
+- La comunicación temprana de los problemas permite encontrar soluciones más rápidas.
+- Las integraciones frecuentes facilitan el trabajo en equipo y reducen conflictos posteriores.
+- Dividir tareas grandes en actividades más pequeñas mejora el seguimiento del progreso.
+- Es importante identificar dependencias entre historias de usuario antes de comenzar el Sprint.
+- Compartir conocimientos técnicos entre los miembros del equipo aumenta la autonomía grupal.
 
 ## Acciones de mejora para el próximo Sprint
 
-### 1. Incrementar las pruebas funcionales
+### 1. Incrementar la comunicación durante el desarrollo
 
-Realizar pruebas completas de los flujos de usuario para detectar incidencias antes de la integración final.
+Realizar seguimientos más frecuentes para detectar bloqueos antes de que afecten al progreso del Sprint.
 
-### 2. Revisar conjuntamente el diseño de nuevas funcionalidades
+### 2. Revisar dependencias antes de comenzar las tareas
 
-Antes de comenzar la implementación, validar entre todos los miembros del equipo el impacto que tendrán los cambios sobre las entidades existentes.
+Identificar qué historias dependen de otras para organizar mejor la planificación.
 
-### 3. Mejorar la planificación técnica
+### 3. Mejorar las estimaciones
 
-Identificar con mayor detalle las dependencias entre historias de usuario para estimar de forma más precisa el esfuerzo necesario.
+Descomponer las tareas complejas en actividades más pequeñas para estimar el esfuerzo con mayor precisión.
 
-### 4. Continuar refinando la experiencia de usuario
+### 4. Compartir conocimiento técnico
 
-Completar la integración visual de las funcionalidades desarrolladas y mejorar la interacción con el sistema.
+Fomentar que los miembros del equipo expliquen soluciones y problemas encontrados para que el conocimiento no quede centralizado en una sola persona.
+
+### 5. Aumentar las pruebas unitarias:
+Incluir al menos un número considerable de pruebas unitarias para confirmar que el código hace lo que corresponde.
 
 ## Conclusión
 
-El Sprint 2 puede considerarse satisfactorio, ya que se han desarrollado funcionalidades clave orientadas al usuario, entre ellas la gestión de estados personalizados, las valoraciones y las reseñas de obras. Además, se han ampliado las capacidades de búsqueda y se ha consolidado el trabajo colaborativo dentro del equipo. Aunque surgieron dificultades relacionadas con la integración de las nuevas funcionalidades y con algunos cambios en el modelo de datos, estas incidencias permitieron al equipo adquirir una mejor comprensión de la arquitectura de la aplicación. El Sprint concluye con una versión más completa del sistema y una base sólida para continuar desarrollando funcionalidades avanzadas durante los siguientes incrementos.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+El Sprint 2 ha mostrado una evolución positiva en la forma de trabajar del equipo. La colaboración, la integración de código y la autonomía de los miembros han mejorado respecto al Sprint anterior, permitiendo completar la mayor parte de los objetivos previstos. Aunque todavía existen aspectos mejorables relacionados con la planificación, las dependencias entre tareas y la comunicación de bloqueos, el equipo ha demostrado una buena capacidad de adaptación y resolución de problemas. La experiencia adquirida durante este Sprint permitirá afrontar los siguientes ciclos de desarrollo con una organización más eficiente y una mejor coordinación entre sus integrantes.
 
