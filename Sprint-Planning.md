@@ -2,20 +2,48 @@
 
 ## Objetivo del Sprint
 
-Mejorar la experiencia de usuario, enriquecer la información disponible en las fichas técnicas y ampliar las funcionalidades de descubrimiento y gestión de contenido.
+Desarrollar una versión más completa de la plataforma que permita a un usuario:
 
-Al finalizar el Sprint el usuario podrá:
-
-- Buscar usuarios y listas públicas.
-- Registrar el progreso de una obra.
-- Subir obras propias a la plataforma.
-- Consultar fichas técnicas más completas.
-- Personalizar mejor su perfil.
-- Disfrutar de una interfaz más intuitiva y atractiva.
+- Consultar perfiles y listas públicas de otros usuarios.
+- Compartir listas mediante enlaces.
+- Subir nuevas obras como autor.
+- Registrar y consultar su progreso en una obra.
+- Consultar estadísticas y hábitos de consumo.
+- Acceder a fichas técnicas más completas.
+- Navegar entre creadores y sus obras relacionadas.
+- Personalizar mejor su perfil mediante foto y banner.
+- Consultar su actividad reciente.
+- Disfrutar de una experiencia de uso más rápida, intuitiva y visualmente más cuidada.
 
 ---
 
 # Historias de Usuario Incluidas
+
+## H2.6 - Listas públicas de otros usuarios
+
+**Como usuario, quiero consultar las listas públicas de otros usuarios para encontrar nuevas recomendaciones.**
+
+### Criterios de aceptación
+
+- Puedo acceder a listas públicas.
+- Puedo abrir las fichas de las obras que contienen.
+- Puedo ver quién creó la lista.
+- Las listas muestran una descripción.
+
+---
+
+## H7.5 - Compartir listas
+
+**Como usuario, quiero compartir una lista pública mediante un enlace para recomendar contenido a otras personas.**
+
+### Criterios de aceptación
+
+- Cada lista pública dispone de una URL única.
+- Puedo copiar la URL.
+- Los usuarios autorizados pueden acceder.
+- La lista mantiene su configuración de privacidad.
+
+---
 
 ## H1.3 - Subir obra
 
@@ -43,16 +71,16 @@ Al finalizar el Sprint el usuario podrá:
 
 ---
 
-## H2.6 - Consultar listas públicas de otros usuarios
+## H1.10 - Estadísticas de actividad
 
-**Como usuario, quiero consultar las listas públicas de otros usuarios para encontrar nuevas recomendaciones.**
+**Como usuario, quiero consultar estadísticas de mi actividad para conocer mis hábitos de consumo cultural.**
 
 ### Criterios de aceptación
 
-- Puedo acceder a listas públicas.
-- Puedo abrir las fichas de las obras que contienen.
-- Puedo ver quién creó la lista.
-- Las listas muestran una descripción.
+- Puedo ver el número de películas vistas.
+- Puedo ver el número de libros leídos.
+- Puedo consultar mis géneros favoritos.
+- Puedo filtrar estadísticas por periodo temporal.
 
 ---
 
@@ -66,6 +94,19 @@ Al finalizar el Sprint el usuario podrá:
 - La ficha incluye una fotografía.
 - La ficha incluye una biografía.
 - La ficha muestra sus obras relacionadas.
+
+---
+
+## H3.2 - Filmografía/Bibliografía
+
+**Como usuario, quiero consultar la trayectoria completa de un creador para explorar toda su obra.**
+
+### Criterios de aceptación
+
+- Las obras están ordenadas por año.
+- Se muestran las tres obras más relevantes.
+- Existen enlaces a las fichas de cada obra.
+- La información está agrupada por tipo de contenido.
 
 ---
 
@@ -95,226 +136,221 @@ Al finalizar el Sprint el usuario podrá:
 
 ---
 
-## H11.1 - Consistencia visual
+## H4.5 - Actividad reciente
 
-**Como usuario, quiero que la interfaz sea consistente en toda la aplicación para navegar más fácilmente.**
+**Como usuario, quiero ver un resumen de mi actividad reciente para consultar rápidamente mis últimas acciones.**
 
 ### Criterios de aceptación
 
-- Los elementos de navegación mantienen la misma disposición.
-- Los colores y estilos son consistentes.
-- Los resultados utilizan el mismo formato visual.
-- Las fichas técnicas siguen una estructura común.
+- Se muestran las últimas valoraciones.
+- Se muestran las últimas reseñas.
+- Se muestran las últimas obras completadas.
+- La información está ordenada cronológicamente.
 
 ---
 
-## Mejoras técnicas incluidas
+## Mejoras técnicas y de usabilidad
 
-### Mejora del buscador
+### Funcionalidades incluidas
 
-- Búsqueda al pulsar Enter.
-- Mostrar obras automáticamente antes de realizar una búsqueda.
-- Posibilidad de buscar usuarios y listas públicas.
-
-### Mejora de fichas técnicas
-
-- Mostrar géneros de las obras.
-- Incorporar más información obtenida automáticamente.
-- Incluir enlaces a los creadores.
-- Mostrar obras relacionadas del creador.
-
-### Mejora de valoraciones
-
-- Sustituir el sistema numérico por valoración mediante estrellas.
-
-### Mejora de navegación
-
-- Acceso rápido al perfil mediante avatar en la esquina superior derecha.
-- Inclusión de logotipo corporativo en la página principal.
-
-### Optimización
-
-- Revisar consultas y peticiones para mejorar el rendimiento general de la aplicación.
+- Buscar pulsando Intro.
+- Mostrar obras antes de realizar una búsqueda.
+- Mostrar géneros en las fichas técnicas.
+- Representar valoraciones mediante estrellas visuales.
+- Acceso rápido al perfil mediante avatar en la cabecera.
+- Creación de un logotipo para la plataforma.
+- Mejoras visuales generales.
+- Optimización de rendimiento y tiempos de carga.
+- Importación automática de obras para ampliar el catálogo y enriquecer las fichas técnicas.
 
 ---
 
 # Reparto del Trabajo
 
-## Persona 1 - Subida de obras
+## Persona 1 - Creadores y fichas técnicas
 
-### Historia asignada
+### Historias asignadas
 
-H1.3 - Subir obra
+- H3.1 Ficha de creador.
+- H3.2 Filmografía/Bibliografía.
 
 ### Tareas
 
 #### Base de datos
 
-- Crear entidad para obras enviadas por usuarios.
-- Gestionar estado de validación.
+- Crear entidad Creador.
+- Relacionar creadores con obras.
+- Almacenar fotografía y biografía.
 
 #### Backend
 
-- Endpoint para crear obra.
-- Endpoint para editar obra.
-- Endpoint para consultar estado.
+- Endpoint de ficha de creador.
+- Endpoint de obras asociadas.
+- Endpoint de creadores relacionados.
 
 #### Frontend
 
-- Formulario de creación.
-- Formulario de edición.
-- Pantalla de seguimiento.
-
-#### Testing
-
-- Creación de obras.
-- Modificación de obras.
-- Validación de permisos.
-
-### Dependencias
-
-Ninguna.
-
----
-
-## Persona 2 - Descubrimiento de contenido
-
-### Historias asignadas
-
-- H2.6 Listas públicas
-- Mejoras del buscador
-
-### Tareas
-
-#### Backend
-
-- Búsqueda de usuarios.
-- Búsqueda de listas públicas.
-- Mostrar contenido inicial.
-
-#### Frontend
-
-- Resultados de usuarios.
-- Resultados de listas.
-- Búsqueda mediante Enter.
-
-#### Testing
-
-- Búsquedas múltiples.
-- Búsquedas vacías.
-- Acceso a listas encontradas.
-
-### Dependencias
-
-Sistema de usuarios.
-
----
-
-## Persona 3 - Progreso de obras
-
-### Historia asignada
-
-H1.8 - Registrar progreso
-
-### Tareas
-
-#### Base de datos
-
-- Entidad de progreso.
-- Relación usuario-obra.
-
-#### Backend
-
-- Registrar progreso.
-- Modificar progreso.
-- Consultar progreso.
-
-#### Frontend
-
-- Componente de progreso.
-- Visualización dentro de la ficha.
-
-#### Testing
-
-- Libros.
-- Series.
-- Videojuegos.
-
-### Dependencias
-
-Sistema de estados existente.
-
----
-
-## Persona 4 - Creadores y fichas técnicas
-
-### Historias asignadas
-
-- H3.1 Ficha de creador
-- Mejora de fichas técnicas
-
-### Tareas
-
-#### Backend
-
-- Obtener información de creadores.
-- Relacionar obras y creadores.
-- Incorporar géneros.
-
-#### Frontend
-
-- Enlaces a creadores.
 - Página de creador.
-- Obras relacionadas.
-
-#### Testing
-
-- Navegación entre obras y creadores.
-- Visualización de géneros.
-- Comprobación de enlaces.
+- Enlace desde ficha técnica.
+- Visualización de obras relacionadas.
 
 ### Dependencias
 
-Datos de obras existentes.
+Necesita que las obras tengan creadores asociados.
 
 ---
 
-## Persona 5 - Perfil, UX, integración y documentación
+## Persona 2 - Perfiles y actividad
 
 ### Historias asignadas
 
 - H4.2 Foto de perfil.
 - H4.4 Banner.
-- H11.1 Consistencia visual.
+- H4.5 Actividad reciente.
 
-### Tareas de desarrollo
+### Tareas
+
+#### Base de datos
+
+- Almacenamiento de imágenes.
+- Almacenamiento de actividad reciente.
+
+#### Backend
+
+- Endpoint de subida de imagen.
+- Endpoint de banner.
+- Endpoint de actividad reciente.
 
 #### Frontend
 
-- Subida de foto de perfil.
-- Subida de banner.
-- Avatar de acceso rápido al perfil.
-- Sistema de estrellas.
-- Creación e integración del logotipo.
-- Unificación visual de la aplicación.
-
-#### Optimización
-
-- Revisión de rendimiento.
-- Detección de consultas lentas.
-- Apoyo en integración.
-
-### Tareas de documentación
-
-- Actualización del Product Backlog.
-- Actualización del Sprint Backlog.
-- Elaboración de Sprint Review.
-- Elaboración de Sprint Retrospective.
-- Preparación de la demo final.
+- Gestión de foto de perfil.
+- Gestión de banner.
+- Panel de actividad reciente.
 
 ### Dependencias
 
-Ninguna.
+Necesita usuarios autenticados.
+
+---
+
+## Persona 3 - Progreso y estadísticas
+
+### Historias asignadas
+
+- H1.8 Registrar progreso.
+- H1.10 Estadísticas.
+
+### Tareas
+
+#### Base de datos
+
+- Tabla de progreso.
+- Relación usuario-obra-progreso.
+
+#### Backend
+
+- Endpoint de progreso.
+- Endpoint de estadísticas.
+
+#### Frontend
+
+- Formulario de progreso.
+- Panel de estadísticas.
+- Visualización de hábitos de consumo.
+
+### Dependencias
+
+Necesita estados y perfiles implementados.
+
+---
+
+## Persona 4 - Contenido social y autores
+
+### Historias asignadas
+
+- H2.6 Listas públicas.
+- H7.5 Compartir listas.
+- H1.3 Subir obra.
+
+### Tareas
+
+#### Base de datos
+
+- Relaciones de listas públicas.
+- Estado de validación de obras.
+- Relación autor-obra.
+
+#### Backend
+
+- Endpoint de listas públicas.
+- Endpoint de compartir lista.
+- Endpoint de creación de obra.
+- Endpoint de edición de obra.
+- Endpoint de consulta de validación.
+
+#### Frontend
+
+- Página de listas públicas.
+- Botón de compartir lista.
+- Formulario de subida de obra.
+- Vista de estado de validación.
+
+### Dependencias
+
+Necesita autenticación de usuarios.
+
+---
+
+## Persona 5 - UX, diseño y rendimiento
+
+### Historias asignadas
+
+- Mejoras técnicas y de usabilidad.
+
+### Tareas
+
+#### Frontend
+
+- Búsqueda al pulsar Intro.
+- Mostrar obras antes de buscar.
+- Mostrar géneros en ficha técnica.
+- Sustituir valoraciones numéricas por estrellas.
+- Crear logotipo.
+- Añadir avatar de acceso rápido al perfil.
+- Mejorar navegación y diseño general.
+
+#### Optimización
+
+- Reducir consultas innecesarias.
+- Optimizar carga de datos.
+- Mejorar tiempos de respuesta.
+- Revisar rendimiento frontend/backend.
+
+#### Testing
+
+- Pruebas de rendimiento.
+- Pruebas de interfaz.
+- Compatibilidad móvil.
+
+### Dependencias
+
+Necesita integración de las funcionalidades principales.
+
+---
+
+## Trabajo conjunto
+
+### Ampliación automática del catálogo
+
+Todos los integrantes colaborarán en:
+
+- Investigar APIs externas.
+- Importar nuevas obras automáticamente.
+- Completar información de géneros.
+- Completar información de creadores.
+- Mejorar las fichas técnicas.
+- Obtener imágenes y metadatos automáticamente.
+- Ampliar el catálogo de la plataforma.
 
 ---
 
@@ -324,70 +360,19 @@ Ninguna.
 
 ### Días 1-2
 
-- Diseño de nuevas entidades.
-- Diseño de interfaz.
-- Preparación de integración.
+- Diseño de entidad Creador.
+- Diseño del sistema de progreso.
+- Diseño de estadísticas.
+- Diseño del sistema de subida de obras.
+- Diseño de almacenamiento de imágenes.
 
 ### Días 3-5
 
-- Desarrollo individual de historias.
-- Pruebas unitarias.
-- Integración progresiva.
-
-## Semana 2
-
-### Días 6-8
-
-- Integración frontend-backend.
-- Corrección de incidencias.
-- Optimización de rendimiento.
-
-### Días 9-10
-
-- Testing funcional completo.
-- Revisión visual de la plataforma.
-- Documentación.
-- Preparación de la presentación.
-
----
-
-# Definición de Hecho
-
-Una historia se considerará terminada cuando:
-
-- El código esté subido al repositorio.
-- Cumpla todos los criterios de aceptación.
-- Haya sido revisada por otro miembro del equipo.
-- No presente errores críticos.
-- Esté integrada en la rama principal.
-- Existan pruebas funcionales satisfactorias.
-- La documentación esté actualizada.
-
----
-
-# Resultado esperado al finalizar el Sprint
-
-El usuario podrá:
-
-✅ Buscar usuarios y listas públicas.
-
-✅ Registrar el progreso de una obra.
-
-✅ Subir obras a la plataforma.
-
-✅ Consultar información ampliada de obras y creadores.
-
-✅ Personalizar su perfil con imagen y banner.
-
-✅ Utilizar valoraciones mediante estrellas.
-
-✅ Acceder rápidamente a su perfil.
-
-✅ Disfrutar de una interfaz más atractiva y consistente.
-
-✅ Navegar por una aplicación más rápida y optimizada.
-
-Este Sprint se centra en enriquecer la experiencia del usuario y preparar una versión más completa y visualmente atractiva para la presentación final del proyecto.
+- Desarrollo de fichas de creadores.
+- Desarrollo de progreso.
+- Desarrollo de estadísticas.
+- Desarrollo de foto de perfil y banner.
+- Desarrollo de listas públicas.
 
 # Sprint 2 - Planificación
 
