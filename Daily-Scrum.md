@@ -1,92 +1,57 @@
-# 06/10/2026
+# 07/11/2026
 ## ¿Qué hemos hecho?
-1. Hemos presentado el proyecto en clase y hemos recibido el feedback del profesor. 
-2. Hemos creado nuevas historias de usuario para que el proyecto no se quede tan pequeño.
-3. Hemos añadido las nuevas historias de usuario en el backlog del kanban y hemos marcado como completadas las tareas que se terminaron la semana pasada.
-4. Hemos metido el proyecto en git para que todos podamos tener acceso al código.
-5. Hemos hecho el primer Sprint Planning.
+
+1. Hemos creado las pruebas unitarias de todo el código que teníamos ya al inicio del sprint.
+2. Hemos comenzado a desarrollar la historia de usuario 3.1 (Ficha del creador).
+3. Hemos revisado las historias de usuario y la gestión de riesgos, de cara a la revisión técnica.
 
 ## ¿Qué vamos a hacer?
-1. Vamos a ayudarnos de la IA para dividir las tareas en este primer Sprint.
-2. Vamos a definir mejor las tareas del Sprint Planning, poniendo dependencias y tamaños.
-3. Vamos a empezar a poner las primeras líneas de código, intentando familiarizarnos con las tecnologías.
+1. Vamos a terminar con el desarrollo de la historia de usuario 3.1.
+2. Continuar con el desarrollo del sprint 3. 
 
 
-# 07/10/2026
+# 28/10/2026
+
 ## ¿Qué hemos hecho?
-1. Hemos creado los paquetes sobre los que trabajaremos durante todo el proyecto.
-2. Hemos creado una clase para el dto.
-3. Hemos creado una clase de control para comprobar que funciona el dto.
+
+1. Hemos creado el backend del perfil de usuario, de favoritos y de listas personalizadas.
+2. Hemos creado el frontend del perfil y de las listas.
+3. Hemos ampliado el catálogo de la base de datos compartida con 24 obras nuevas.
 
 ## ¿Qué vamos a hacer?
-1. Hay que crear las entidades obra, usuario, reseña y recomendación.
-2. Conectarlo al postgre.
-3. Crear las tablas y guardar los datos.
+1. Vamos a añadir un enlace a "Mi perfil" en la navegación (`search.html` y `work.html`).
 
-# 14/10/2026
-## ¿Qué hemos hecho?
-1. Hemos desarrollado las funcionalidades de valoraciones por estrellas (H1.4) y reseñas (H1.5).
-2. Hemos creado las entidades Valoracion y Reseña y sus correspondientes repositorios, servicios y controladores.
-3. Hemos implementado los métodos para crear, consultar, editar y eliminar valoraciones y reseñas.
-4. Hemos añadido la validación de las puntuaciones y el límite de 200 palabras para las reseñas.
-5. Hemos relacionado las valoraciones y reseñas con el ID de cada obra.
-6. Hemos creado la interfaz web para valorar obras mediante estrellas y escribir reseñas.
-7. Hemos implementado la carga de valoraciones y reseñas existentes, así como su modificación y eliminación desde la interfaz.
-8. Hemos realizado pruebas manuales para comprobar que las funcionalidades funcionan correctamente.
-10. Hemos solucionado los errores encontrados durante el desarrollo.
-
-## ¿Qué vamos a hacer?
-1. Comprobar la integración de las valoraciones y reseñas con el resto de funcionalidades del proyecto.
-2. Realizar pruebas adicionales para detectar posibles errores.
-3. Corregir las incidencias que puedan aparecer durante la integración.
-
-# 17/10/2026
-## ¿Qué hemos hecho?
-1. Hemos instalado y configurado PostgreSQL para el proyecto, creando la base de datos goodreadsplus y conectándola correctamente con Spring Boot.
-2. Hemos creado el modelo de datos de las obras mediante la entidad Obra, además de los enumerados TipoObra y los géneros de las obras.
-3. Hemos creado el repositorio ObraRepository usando JPA para poder acceder a las obras almacenadas en la base de datos.
-4. Hemos migrado el servicio de obras para que deje de utilizar listas en memoria y empiece a trabajar con PostgreSQL.
-5. Hemos implementado el endpoint de búsqueda por título utilizando consultas sobre la base de datos y búsquedas parciales mediante Spring Data JPA.
-6. Hemos solucionado distintos errores de configuración y mapeo en Spring Boot, incluyendo conflictos entre controladores y rutas duplicadas.
-7. Hemos creado la página search.html con una barra de búsqueda que consulta el backend mediante peticiones HTTP.
-8. Hemos implementado la página de resultados para mostrar las obras encontradas y la información básica de cada una.
-9. Hemos añadido enlaces desde los resultados de búsqueda hacia la ficha de cada obra para facilitar la navegación dentro de la aplicación.
-10. Hemos realizado pruebas del buscador comprobando búsquedas sin resultados, coincidencias parciales y resultados múltiples.
-11. Hemos revisado el modelo de datos y detectado que los estados, valoraciones y reseñas deben estar asociados a cada usuario en lugar de a la obra, preparando el sistema para futuras funcionalidades de usuarios.
-
-
-## ¿Qué vamos a hacer?
-1. Vamos a mejorar la ficha técnica de las obras para mostrar más información y cambiar mismo estilo visual utilizado en el buscador.
-2. Vamos a seguir adaptando el modelo de datos para que los estados, valoraciones y reseñas sean personales para cada usuario que inicie sesión.
-3. Vamos a revisar los datos almacenados en PostgreSQL y completar las descripciones e información de prueba de las obras.
-4. Vamos a terminar la integración entre buscador, fichas técnicas y resto de funcionalidades de la plataforma.
-5. Vamos a realizar más pruebas de integración para validar el funcionamiento conjunto de la base de datos, backend y frontend.
-
-
-# 18/10/2026
+# 27/20/2026
 
 ## ¿Qué hemos hecho?
-1. Hemos modificado ObraService para adecuarlo a los cambios hechos en el código.
-2. Hemos implementado el endpoint para cambiar el estado de una obra.
+
+1. Hemos comprobbado el correcto arranque de la aplicación con Java y la conexión exitosa con la base de datos PostgreSQL alojada en Neon.
+2. Hemos implementado los endpoints para consultar y actualizar el estado de una obra por usuario.
+3. Hemos adaptado las entidades correspondientes (como Valoración o Resena, por ejemplo) para poder asociarlas a los usuarios.
+4. Hemos actualizado los formularios frontend de valoraciones y reseñas para incluir el identificador de usuario.
 
 ## ¿Qué vamos a hacer?
 
-1. Vamos a ampliar la información visible de cada obra.
-2. Vamos a conectar conn PostgreSQL para que los datos se mantengan al cerrar la aplicación.
+1. Vamos a probar todas las funcionalidades desde la interfaz web.
+2. Vamos a integrar el estado de cada obra en las listas y la actividad (valoraciones y reseñas).
+3. Vamos a realizar más pruebas de integración para verificar que todo funcione correctamente con la base de datos.
 
-# 23/10/2026
+# 26/10/2026
+
 ## ¿Qué hemos hecho?
-1. Hemos configurado una base de datos PostgreSQL compartida en Neon para el proyecto.
-2. Hemos conectado correctamente el proyecto de Spring Boot en Eclipse con la base de datos de Neon mediante JDBC.
-3. Hemos solucionado los problemas de conexión provocados por el bloqueo del puerto 5432 en la red Wi-Fi.
-4. Hemos configurado las credenciales mediante variables de entorno (DB_USER y DB_PASSWORD) para evitar incluirlas en el código y en GitHub.
-5. Hemos comprobado que la aplicación arranca correctamente y que Hibernate crea las tablas correspondientes en Neon.
+- Revisar la implementación actual del buscador y la estructura del backend relacionada con las obras.
+- Implementar los filtros por tipo de obra en el backend (Se modificaron ObraRepository, ObraService y ObraController).
+- Actualizar el frontend (search.html) para añadir un selector de tipo de obra.
+- Insertar obras de prueba en la base de datos para validar el funcionamiento del buscador.
+- Realizar pruebas de búsqueda por título, por tipo y combinando ambos filtros.
 
 ## ¿Qué vamos a hacer?
-1.Configurar la conexión a Neon en los Eclipse de todos los integrantes del equipo.
-2.Configurar pgAdmin 4 en cada ordenador para poder consultar y gestionar la base de datos compartida.
-3.Comprobar que todos los integrantes pueden acceder correctamente a las mismas tablas y datos.
-4.Realizar pruebas de inserción, modificación y consulta de datos desde diferentes ordenadores para verificar que la base de datos funciona de forma compartida.
+- Implementar la historia **H2.4 - Autocompletado**.
+- Crear un endpoint que devuelva sugerencias de títulos mientras el usuario escribe.
+- Modificar "search.html" para mostrar sugerencias dinámicamente bajo la barra de búsqueda.
+- Permitir acceder directamente a la ficha técnica al pulsar una sugerencia.
+- Realizar pruebas funcionales del autocompletado.
+- Integrar los cambios y subirlos al repositorio.
 
 # 25/10/2026
 ## ¿Qué hemos hecho?
@@ -112,45 +77,90 @@
 - Realizar pruebas del registro y del inicio de sesión en otros equipos.
 - Continuar con las siguientes historias de usuario.
 
-# 26/10/2026
-
+# 23/10/2026
 ## ¿Qué hemos hecho?
-- Revisar la implementación actual del buscador y la estructura del backend relacionada con las obras.
-- Implementar los filtros por tipo de obra en el backend (Se modificaron ObraRepository, ObraService y ObraController).
-- Actualizar el frontend (search.html) para añadir un selector de tipo de obra.
-- Insertar obras de prueba en la base de datos para validar el funcionamiento del buscador.
-- Realizar pruebas de búsqueda por título, por tipo y combinando ambos filtros.
+1. Hemos configurado una base de datos PostgreSQL compartida en Neon para el proyecto.
+2. Hemos conectado correctamente el proyecto de Spring Boot en Eclipse con la base de datos de Neon mediante JDBC.
+3. Hemos solucionado los problemas de conexión provocados por el bloqueo del puerto 5432 en la red Wi-Fi.
+4. Hemos configurado las credenciales mediante variables de entorno (DB_USER y DB_PASSWORD) para evitar incluirlas en el código y en GitHub.
+5. Hemos comprobado que la aplicación arranca correctamente y que Hibernate crea las tablas correspondientes en Neon.
 
 ## ¿Qué vamos a hacer?
-- Implementar la historia **H2.4 - Autocompletado**.
-- Crear un endpoint que devuelva sugerencias de títulos mientras el usuario escribe.
-- Modificar "search.html" para mostrar sugerencias dinámicamente bajo la barra de búsqueda.
-- Permitir acceder directamente a la ficha técnica al pulsar una sugerencia.
-- Realizar pruebas funcionales del autocompletado.
-- Integrar los cambios y subirlos al repositorio.
+1.Configurar la conexión a Neon en los Eclipse de todos los integrantes del equipo.
+2.Configurar pgAdmin 4 en cada ordenador para poder consultar y gestionar la base de datos compartida.
+3.Comprobar que todos los integrantes pueden acceder correctamente a las mismas tablas y datos.
+4.Realizar pruebas de inserción, modificación y consulta de datos desde diferentes ordenadores para verificar que la base de datos funciona de forma compartida.
 
-# 27/20/2026
+# 18/10/2026
 
 ## ¿Qué hemos hecho?
-
-1. Hemos comprobbado el correcto arranque de la aplicación con Java y la conexión exitosa con la base de datos PostgreSQL alojada en Neon.
-2. Hemos implementado los endpoints para consultar y actualizar el estado de una obra por usuario.
-3. Hemos adaptado las entidades correspondientes (como Valoración o Resena, por ejemplo) para poder asociarlas a los usuarios.
-4. Hemos actualizado los formularios frontend de valoraciones y reseñas para incluir el identificador de usuario.
+1. Hemos modificado ObraService para adecuarlo a los cambios hechos en el código.
+2. Hemos implementado el endpoint para cambiar el estado de una obra.
 
 ## ¿Qué vamos a hacer?
 
-1. Vamos a probar todas las funcionalidades desde la interfaz web.
-2. Vamos a integrar el estado de cada obra en las listas y la actividad (valoraciones y reseñas).
-3. Vamos a realizar más pruebas de integración para verificar que todo funcione correctamente con la base de datos.
+1. Vamos a ampliar la información visible de cada obra.
+2. Vamos a conectar conn PostgreSQL para que los datos se mantengan al cerrar la aplicación.
 
-# 28/10/2026
-
+# 17/10/2026
 ## ¿Qué hemos hecho?
+1. Hemos instalado y configurado PostgreSQL para el proyecto, creando la base de datos goodreadsplus y conectándola correctamente con Spring Boot.
+2. Hemos creado el modelo de datos de las obras mediante la entidad Obra, además de los enumerados TipoObra y los géneros de las obras.
+3. Hemos creado el repositorio ObraRepository usando JPA para poder acceder a las obras almacenadas en la base de datos.
+4. Hemos migrado el servicio de obras para que deje de utilizar listas en memoria y empiece a trabajar con PostgreSQL.
+5. Hemos implementado el endpoint de búsqueda por título utilizando consultas sobre la base de datos y búsquedas parciales mediante Spring Data JPA.
+6. Hemos solucionado distintos errores de configuración y mapeo en Spring Boot, incluyendo conflictos entre controladores y rutas duplicadas.
+7. Hemos creado la página search.html con una barra de búsqueda que consulta el backend mediante peticiones HTTP.
+8. Hemos implementado la página de resultados para mostrar las obras encontradas y la información básica de cada una.
+9. Hemos añadido enlaces desde los resultados de búsqueda hacia la ficha de cada obra para facilitar la navegación dentro de la aplicación.
+10. Hemos realizado pruebas del buscador comprobando búsquedas sin resultados, coincidencias parciales y resultados múltiples.
+11. Hemos revisado el modelo de datos y detectado que los estados, valoraciones y reseñas deben estar asociados a cada usuario en lugar de a la obra, preparando el sistema para futuras funcionalidades de usuarios.
 
-1. Hemos creado el backend del perfil de usuario, de favoritos y de listas personalizadas.
-2. Hemos creado el frontend del perfil y de las listas.
-3. Hemos ampliado el catálogo de la base de datos compartida con 24 obras nuevas.
 
 ## ¿Qué vamos a hacer?
-1. Vamos a añadir un enlace a "Mi perfil" en la navegación (`search.html` y `work.html`).
+1. Vamos a mejorar la ficha técnica de las obras para mostrar más información y cambiar mismo estilo visual utilizado en el buscador.
+2. Vamos a seguir adaptando el modelo de datos para que los estados, valoraciones y reseñas sean personales para cada usuario que inicie sesión.
+3. Vamos a revisar los datos almacenados en PostgreSQL y completar las descripciones e información de prueba de las obras.
+4. Vamos a terminar la integración entre buscador, fichas técnicas y resto de funcionalidades de la plataforma.
+5. Vamos a realizar más pruebas de integración para validar el funcionamiento conjunto de la base de datos, backend y frontend.
+
+# 14/10/2026
+## ¿Qué hemos hecho?
+1. Hemos desarrollado las funcionalidades de valoraciones por estrellas (H1.4) y reseñas (H1.5).
+2. Hemos creado las entidades Valoracion y Reseña y sus correspondientes repositorios, servicios y controladores.
+3. Hemos implementado los métodos para crear, consultar, editar y eliminar valoraciones y reseñas.
+4. Hemos añadido la validación de las puntuaciones y el límite de 200 palabras para las reseñas.
+5. Hemos relacionado las valoraciones y reseñas con el ID de cada obra.
+6. Hemos creado la interfaz web para valorar obras mediante estrellas y escribir reseñas.
+7. Hemos implementado la carga de valoraciones y reseñas existentes, así como su modificación y eliminación desde la interfaz.
+8. Hemos realizado pruebas manuales para comprobar que las funcionalidades funcionan correctamente.
+10. Hemos solucionado los errores encontrados durante el desarrollo.
+
+## ¿Qué vamos a hacer?
+1. Comprobar la integración de las valoraciones y reseñas con el resto de funcionalidades del proyecto.
+2. Realizar pruebas adicionales para detectar posibles errores.
+3. Corregir las incidencias que puedan aparecer durante la integración.
+
+# 07/10/2026
+## ¿Qué hemos hecho?
+1. Hemos creado los paquetes sobre los que trabajaremos durante todo el proyecto.
+2. Hemos creado una clase para el dto.
+3. Hemos creado una clase de control para comprobar que funciona el dto.
+
+## ¿Qué vamos a hacer?
+1. Hay que crear las entidades obra, usuario, reseña y recomendación.
+2. Conectarlo al postgre.
+3. Crear las tablas y guardar los datos.
+
+# 06/10/2026
+## ¿Qué hemos hecho?
+1. Hemos presentado el proyecto en clase y hemos recibido el feedback del profesor. 
+2. Hemos creado nuevas historias de usuario para que el proyecto no se quede tan pequeño.
+3. Hemos añadido las nuevas historias de usuario en el backlog del kanban y hemos marcado como completadas las tareas que se terminaron la semana pasada.
+4. Hemos metido el proyecto en git para que todos podamos tener acceso al código.
+5. Hemos hecho el primer Sprint Planning.
+
+## ¿Qué vamos a hacer?
+1. Vamos a ayudarnos de la IA para dividir las tareas en este primer Sprint.
+2. Vamos a definir mejor las tareas del Sprint Planning, poniendo dependencias y tamaños.
+3. Vamos a empezar a poner las primeras líneas de código, intentando familiarizarnos con las tecnologías.
