@@ -20,6 +20,13 @@
 - **S**: La historia se centra en una única funcionalidad concreta: asignar y modificar el estado de una obra. Su alcance es reducido y puede desarrollarse dentro de una iteración o sprint sin necesidad de dividirla en historias más pequeñas. Es decir, es lo suficientemente **pequeña**. 
 - **T**: Los criterios de aceptación permiten verificar objetivamente que la historia funciona correctamente, por lo que se puede **probar**. 
 
+#### Tamaño
+La historia se considera de **tamaño pequeño** porque implementa una única funcionalidad, que es permitir al usuario asignar y modificar el estado de una obra. Su desarrollo implica operaciones sencillas de almacenamiento y visualización de datos, sin lógica de negocio compleja ni dependencias significativas con otros módulos.
+
+#### Prioridad 
+La historia tiene **prioridad alta** porque constituye una funcionalidad básica y fundamental para la gestión de obras dentro de la aplicación. La capacidad de marcar contenido como pendiente o completado es la base sobre la que se apoyan otras funcionalidades, como las listas personales, el seguimiento del progreso o las estadísticas de consumo. Sin esta característica, el usuario no puede organizar eficazmente su contenido, reduciendo significativamente el valor de la plataforma. Esta historia constituye un requisito esencial para que el sistema cumpla su prop
+osito principal de organización de contenido. 
+
 ---
 
 ### Historia 1.2
