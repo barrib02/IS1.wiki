@@ -40,6 +40,20 @@ osito principal de organización de contenido.
 - La ficha muestra mi estado personal sobre la obra.
 - La ficha muestra mi valoración si existe.
 
+#### Criterio INVEST
+- **I**: Esta historia de usuario es **independiente**, ya que la consulta de la ficha técnica puede desarrollarse de forma autónoma respecto a otras funcionalidades del sistema. Aunque pueda mostrar información relacionada con el estado o la valoración del usuario, su objetivo principal es visualizar los datos de una obra.
+- **N**: La estructura y presentación de la ficha son **negociables**. Se pueden acordar con el cliente aspectos como qué metadatos mostrar, su disposición visual o la forma de destacar la información relevante según el tipo de obra.
+- **V**: Aporta **valor** al usuario porque le permite consultar de forma rápida y centralizada toda la información relevante de una obra antes de consumirla o valorarla, mejorando su experiencia dentro de la plataforma.
+- **E**: El esfuerzo puede **estimarse** con facilidad, ya que los criterios de aceptación definen claramente qué información debe mostrarse: metadatos, autores o creadores, estado personal y valoración del usuario.
+- **S**: Aunque engloba varios elementos de información, todos forman parte de una única funcionalidad: la visualización de la ficha técnica de una obra. Por tanto, es lo suficientemente **pequeña** como para implementarse como una historia de usuario única.
+- **T**: La historia puede **probarse** fácilmente verificando que la ficha muestra correctamente los metadatos correspondientes, los autores o creadores, el estado personal del usuario y su valoración cuando exista.
+
+#### Tamaño
+La historia se considera de **tamaño grande** porque requiere integrar y mostrar información procedente de múltiples fuentes de datos. Además de los metadatos específicos de cada tipo de obra, debe gestionar autores, reparto o creadores, así como información personalizada del usuario, como su estado y valoración. Esta variedad de datos implica una mayor complejidad tanto en el diseño de la interfaz como en la obtención y presentación de la información.
+
+#### Prioridad
+La historia tiene **prioridad media** porque mejora significativamente la experiencia de usuario al proporcionar información detallada sobre cada obra, pero no resulta imprescindible para el funcionamiento básico de la plataforma. Los usuarios pueden seguir organizando y gestionando sus obras sin disponer de una ficha técnica completa. Sin embargo, esta funcionalidad aporta contexto y facilita la toma de decisiones sobre qué contenido consumir, por lo que tiene una importancia relevante aunque no crítica dentro del sistema.
+
 ---
 
 ### Historia 1.3
