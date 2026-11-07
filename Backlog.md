@@ -14,11 +14,11 @@
 
 #### Criterio INVEST
 - **I**: Esta historia de usuario no depende de ninguna otra, con lo cual es **independiente**.
-- **N**: Los estados se pueden **negociar **con el cliente: su nombre, cómo se visualizan en la página web, etc. 
-- **V**: Aporta **valor **directo al usuario porque le permite organizar y gestionar el seguimiento de las obras que consume, diferenciando entre contenido pendiente y contenido ya completado, facilitando así el uso de la plataforma.
-- **E**: El alcance está claramente definido mediante los criterios de aceptación. El equipo puede **estimar **el esfuerzo necesario para implementar el almacenamiento del estado, su modificación y su visualización en el perfil y las listas.
+- **N**: Los estados se pueden **negociar** con el cliente: su nombre, cómo se visualizan en la página web, etc. 
+- **V**: Aporta **valor** directo al usuario porque le permite organizar y gestionar el seguimiento de las obras que consume, diferenciando entre contenido pendiente y contenido ya completado, facilitando así el uso de la plataforma.
+- **E**: El alcance está claramente definido mediante los criterios de aceptación. El equipo puede **estimar** el esfuerzo necesario para implementar el almacenamiento del estado, su modificación y su visualización en el perfil y las listas.
 - **S**: La historia se centra en una única funcionalidad concreta: asignar y modificar el estado de una obra. Su alcance es reducido y puede desarrollarse dentro de una iteración o sprint sin necesidad de dividirla en historias más pequeñas. Es decir, es lo suficientemente **pequeña**. 
-- **T**: Los criterios de aceptación permiten verificar objetivamente que la historia funciona correctamente, por lo que se puede **probar **. 
+- **T**: Los criterios de aceptación permiten verificar objetivamente que la historia funciona correctamente, por lo que se puede **probar**. 
 
 ---
 
