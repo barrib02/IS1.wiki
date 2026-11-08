@@ -4,6 +4,7 @@
 2. Completar historia de usuario 3.2 (Filmografía/Bibliografía)
 3. Crear pruebas unitarias relacionadas con los creadores y sus fichas técnicas. 
 4. Revisar las historias de usuario y la gestión de riesgos de cara a la revisión de calidad. 
+5. Añadir nuevos autores y obras a la base de datos para así poder mostrar desde la página web las nuevas funcionalidades añadidas al realizar las historias de usuario 3.1 y 3.2.
 
 ## ¿Qué vamos a hacer?
 1. Seguir revisando las historias de usuario y la gestión de riesgos de cara a la revisión técnica. 
