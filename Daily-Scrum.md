@@ -1,9 +1,20 @@
+# 08/11/2026
+## ¿Qué hemos hecho?
+1. Completar historia de usuario 3.1 (Ficha del creador)
+2. Completar historia de usuario 3.2 (Filmografía/Bibliografía)
+3. Crear pruebas unitarias relacionadas con los creadores y sus fichas técnicas. 
+4. Revisar las historias de usuario y la gestión de riesgos de cara a la revisión de calidad. 
+
+## ¿Qué vamos a hacer?
+1. Seguir revisando las historias de usuario y la gestión de riesgos de cara a la revisión técnica. 
+2. Continuar con el desarrollo del sprint 3. 
+
+
 # 07/11/2026
 ## ¿Qué hemos hecho?
-
 1. Hemos creado las pruebas unitarias de todo el código que teníamos ya al inicio del sprint.
 2. Hemos comenzado a desarrollar la historia de usuario 3.1 (Ficha del creador).
-3. Hemos revisado las historias de usuario y la gestión de riesgos, de cara a la revisión técnica.
+3. Hemos revisado las historias de usuario y la gestión de riesgos, de cara a la revisión de calidad.
 
 ## ¿Qué vamos a hacer?
 1. Vamos a terminar con el desarrollo de la historia de usuario 3.1.
