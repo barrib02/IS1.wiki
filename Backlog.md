@@ -67,6 +67,20 @@ La historia tiene **prioridad media** porque mejora significativamente la experi
 - Puedo editar la información enviada.
 - Puedo consultar el estado de validación.
 
+#### Criterio INVEST
+- **I**: Esta historia de usuario es **independiente**, ya que la funcionalidad de subir una obra puede desarrollarse de forma autónoma respecto a otras características del sistema. Aunque posteriormente intervenga un proceso de validación, la creación y gestión de fichas por parte de los autores constituye una funcionalidad con valor propio.
+- **N**: La historia es **negociable**, ya que aspectos como los datos requeridos para la ficha, el flujo de validación, el diseño de los formularios o la presentación del estado de validación pueden acordarse y ajustarse con el cliente.
+- **V**: Aporta **valor** directo tanto a los autores como a la plataforma, ya que permite incorporar nuevas obras al catálogo y ampliar el contenido disponible para los usuarios. Sin esta funcionalidad, el catálogo dependería exclusivamente de la administración de la plataforma.
+- **E**: El esfuerzo puede **estimarse** con claridad gracias a los criterios de aceptación, que delimitan las funcionalidades necesarias: creación de fichas, edición de la información, consulta del estado y gestión inicial del proceso de validación.
+- **S**: La historia se centra en una única funcionalidad de negocio: la publicación de una obra por parte de un autor. Aunque implica varias acciones relacionadas, todas forman parte del mismo flujo de trabajo, por lo que es lo suficientemente **pequeña** para gestionarse como una única historia de usuario.
+- **T**: La historia puede **probarse** objetivamente verificando que un autor puede crear una ficha, modificarla, consultar su estado y comprobar que queda pendiente de validación tras su envío.
+
+#### Tamaño
+La historia se considera de **tamaño grande** porque requiere implementar un flujo completo de gestión de contenido generado por usuarios. Además de la creación de nuevas fichas, es necesario almacenar la información enviada, permitir su modificación, gestionar estados de validación y ofrecer mecanismos de consulta para los autores. Todo ello implica una lógica de negocio más compleja y una interacción con distintos componentes del sistema.
+
+#### Prioridad
+La historia tiene **prioridad media** porque aporta un gran valor al crecimiento y mantenimiento del catálogo de obras, pero no es imprescindible para el funcionamiento inicial de la plataforma. Los usuarios pueden seguir consultando y gestionando obras ya existentes sin esta funcionalidad. Sin embargo, permitir que los autores incorporen contenido propio favorece la expansión continua del catálogo y aumenta el atractivo del sistema a medio y largo plazo.
+
 ---
 
 ### Historia 1.4
@@ -79,6 +93,20 @@ La historia tiene **prioridad media** porque mejora significativamente la experi
 - Puedo modificar mi valoración.
 - La valoración se guarda en mi perfil.
 - La valoración aparece en la ficha de la obra.
+
+#### Criterio INVEST
+- **I**: Esta historia de usuario es **independiente**, ya que la funcionalidad de valorar una obra puede desarrollarse de forma aislada respecto a otras características del sistema. Aunque la valoración pueda mostrarse junto a otros datos de la obra, tiene valor por sí misma.
+- **N**: La historia es **negociable**, ya que aspectos como la escala de valoración, el diseño visual de las estrellas o la forma de mostrar la puntuación pueden acordarse y ajustarse con el cliente.
+- **V**: Aporta **valor** directo al usuario, ya que le permite expresar su opinión de forma rápida y sencilla sobre una obra. Además, facilita el seguimiento de sus preferencias personales y mejora la interacción con la plataforma.
+- **E**: El esfuerzo puede **estimarse** con facilidad porque los criterios de aceptación definen claramente las funcionalidades necesarias: asignar una valoración, modificarla y mostrarla tanto en el perfil del usuario como en la ficha de la obra.
+- **S**: La historia se centra en una única funcionalidad concreta: permitir valorar una obra mediante estrellas. Su implementación requiere poca lógica de negocio y un número reducido de operaciones, por lo que es lo suficientemente **pequeña**.
+- **T**: La historia puede **probarse** verificando que el usuario puede asignar una valoración entre 0 y 5 estrellas, modificarla posteriormente y comprobar que se muestra correctamente en su perfil y en la ficha de la obra.
+
+#### Tamaño
+La historia se considera de **tamaño pequeño** porque implementa una única funcionalidad sencilla: registrar y visualizar la valoración de una obra. Su desarrollo requiere almacenar una puntuación numérica asociada al usuario y mostrarla en distintas vistas de la aplicación, sin necesidad de procesos complejos ni de una lógica de negocio elaborada.
+
+#### Prioridad
+La historia tiene **prioridad alta** porque permite a los usuarios interactuar activamente con el contenido y expresar su opinión sobre las obras consumidas. Además, las valoraciones son una información relevante dentro de una plataforma de gestión y descubrimiento de contenido, ya que enriquecen la experiencia de usuario y pueden servir de base para futuras funcionalidades, como recomendaciones o clasificaciones de obras.
 
 ---
 
