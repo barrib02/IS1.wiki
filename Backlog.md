@@ -121,6 +121,20 @@ La historia tiene **prioridad alta** porque permite a los usuarios interactuar a
 - Puedo eliminar mi reseña.
 - La reseña aparece en mi perfil.
 
+#### Criterio INVEST
+- **I**: Esta historia de usuario es **independiente**, ya que la creación y gestión de reseñas puede desarrollarse de forma autónoma respecto a otras funcionalidades del sistema. Aunque puede complementarse con valoraciones o estados de las obras, aporta valor por sí sola.
+- **N**: La historia es **negociable**, puesto que aspectos como el límite de palabras, el formato de las reseñas, su ubicación en la interfaz o las opciones de edición y eliminación pueden acordarse con el cliente.
+- **V**: Aporta **valor** directo al usuario porque le permite expresar y compartir opiniones más completas sobre las obras consumidas, enriqueciendo su experiencia dentro de la plataforma y ayudando a otros usuarios a conocer diferentes puntos de vista.
+- **E**: El esfuerzo puede **estimarse** con facilidad, ya que los criterios de aceptación definen claramente las funcionalidades necesarias: crear, editar y eliminar reseñas, además de mostrarlas en el perfil del usuario.
+- **S**: La historia se centra en una única funcionalidad de negocio, que es la gestión de reseñas personales sobre las obras. Su alcance está suficientemente delimitado y puede desarrollarse dentro de una iteración sin necesidad de dividirla en historias más pequeñas.
+- **T**: La historia puede **probarse** verificando que el usuario puede escribir una reseña de hasta 200 palabras, modificarla, eliminarla y comprobar que aparece correctamente en su perfil.
+
+#### Tamaño
+La historia se considera de **tamaño mediano** porque, aunque se centra en una única funcionalidad, requiere implementar varias operaciones sobre las reseñas (creación, edición, eliminación y visualización). Además, es necesario gestionar restricciones como el límite de palabras y garantizar el almacenamiento y actualización correctos de la información dentro del sistema.
+
+#### Prioridad
+La historia tiene **prioridad alta** porque permite a los usuarios expresar opiniones detalladas sobre las obras, incrementando la participación y la interacción dentro de la plataforma. Las reseñas enriquecen el contenido disponible, aportan información valiosa para otros usuarios y complementan funcionalidades básicas como las valoraciones, por lo que constituyen una característica importante para generar una comunidad activa y comprometida.
+
 ---
 
 ### Historia 1.6
@@ -130,9 +144,23 @@ La historia tiene **prioridad alta** porque permite a los usuarios interactuar a
 #### Criterios de aceptación
 
 - Puedo asignar un nombre a la lista.
-- Puedo seleccionar si es pública o privada.
-- Puedo acceder a ella desde mi perfil.
-- Puedo modificar sus datos posteriormente.
+- Puedo seleccionar si la lista es pública o privada.
+- Puedo acceder a la lista desde mi perfil.
+- Puedo modificar los datos de la lista posteriormente.
+
+#### Criterio INVEST
+- **I**: Esta historia de usuario es **independiente**, ya que la creación y gestión de listas personalizadas puede desarrollarse de forma autónoma respecto a otras funcionalidades de la plataforma. Aunque las listas contengan obras, su gestión constituye una funcionalidad con valor propio.
+- **N**: La historia es **negociable**, puesto que aspectos como las opciones de visibilidad, el diseño de las listas, la información mostrada o las capacidades de edición pueden ajustarse según las necesidades del cliente.
+- **V**: Aporta **valor** directo al usuario porque le permite organizar las obras según sus propios criterios e intereses, facilitando la gestión y consulta de su contenido dentro de la plataforma.
+- **E**: El esfuerzo puede **estimarse** con facilidad, ya que los criterios de aceptación delimitan claramente las funcionalidades requeridas: creación de listas, asignación de nombre, configuración de privacidad, acceso desde el perfil y modificación posterior.
+- **S**: La historia se centra en una única funcionalidad de negocio, que es la gestión de listas personalizadas. Aunque incluye varias operaciones relacionadas, todas forman parte del mismo proceso y su alcance está claramente definido, por lo que es lo suficientemente **pequeña** para abordarse como una única historia de usuario.
+- **T**: La historia puede **probarse** verificando que el usuario puede crear una lista, asignarle un nombre, establecer si es pública o privada, acceder a ella desde su perfil y modificar posteriormente su información.
+
+#### Tamaño
+La historia se considera de **tamaño mediano** porque requiere implementar la creación y gestión de listas, así como la configuración de distintos niveles de visibilidad. Además, es necesario almacenar la información asociada a cada lista y permitir su posterior modificación y consulta desde el perfil del usuario. Aunque no implica una lógica especialmente compleja, sí requiere varias operaciones relacionadas y una gestión adecuada de los datos.
+
+#### Prioridad
+La historia tiene **prioridad media** porque mejora significativamente la capacidad de organización de los usuarios, permitiéndoles agrupar obras según sus gustos o necesidades. Sin embargo, no resulta imprescindible para las funcionalidades básicas de la plataforma, como consultar obras, valorarlas o registrar su estado. Por ello, aunque aporta una mejora importante a la experiencia de usuario, no es tan crítica como otras funcionalidades esenciales del sistema.
 
 ---
 
