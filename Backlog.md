@@ -175,6 +175,20 @@ La historia tiene **prioridad media** porque mejora significativamente la capaci
 - Puedo consultar cuántas obras contiene una lista.
 - Los cambios se guardan automáticamente.
 
+#### Criterio INVEST
+- **I**: Esta historia de usuario es **independiente**, ya que la adición y eliminación de obras en listas puede implementarse de forma autónoma una vez que existen las listas y las obras en el sistema. La funcionalidad aporta valor propio al usuario al permitirle organizar su contenido.
+- **N**: La historia es **negociable**, puesto que aspectos como la forma de añadir obras, la visualización del número de elementos o el mecanismo de guardado automático pueden acordarse y ajustarse con el cliente.
+- **V**: Aporta **valor** directo al usuario porque le permite clasificar y organizar las obras según sus propios criterios, facilitando el acceso y la gestión de su contenido personal dentro de la plataforma.
+- **E**: El esfuerzo puede **estimarse** con facilidad gracias a que los criterios de aceptación describen claramente las operaciones necesarias: añadir obras, eliminarlas, consultar el número de elementos y guardar los cambios realizados.
+- **S**: La historia se centra en una única funcionalidad concreta: la gestión de obras dentro de listas personalizadas. Su implementación requiere una lógica sencilla de asociación entre listas y obras, por lo que es lo suficientemente **pequeña**.
+- **T**: La historia puede **probarse** verificando que una obra puede añadirse a varias listas, eliminarse de ellas, que el contador de obras se actualiza correctamente y que los cambios permanecen guardados.
+
+#### Tamaño
+La historia se considera de **tamaño pequeño** porque implementa una funcionalidad específica y acotada: gestionar la pertenencia de una obra a una o varias listas. Su desarrollo consiste principalmente en crear y eliminar asociaciones entre entidades ya existentes y mostrar el número de obras contenidas en cada lista, sin requerir una lógica de negocio compleja.
+
+#### Prioridad
+La historia tiene **prioridad media** porque complementa la funcionalidad de listas personalizadas y mejora la capacidad de organización del usuario. Sin embargo, no resulta tan crítica como otras funcionalidades básicas de la plataforma, ya que los usuarios pueden consultar, valorar o reseñar obras sin necesidad de organizarlas en listas. Aun así, constituye una característica importante para ofrecer una experiencia de uso más completa y personalizada.
+
 ---
 
 ### Historia 1.8
@@ -187,6 +201,20 @@ La historia tiene **prioridad media** porque mejora significativamente la capaci
 - En series puedo registrar episodios vistos.
 - En videojuegos puedo registrar porcentaje completado.
 - El progreso se muestra en mi perfil.
+
+#### Criterio INVEST
+- **I**: Esta historia de usuario es **independiente**, ya que la funcionalidad de registrar el progreso de una obra puede desarrollarse de forma autónoma respecto a otras características del sistema. Aunque puede complementarse con estados, valoraciones o listas, aporta valor por sí misma.
+- **N**: La historia es **negociable**, puesto que la forma de registrar el progreso, su presentación visual o los tipos de seguimiento admitidos para cada obra pueden ajustarse según las necesidades del cliente.
+- **V**: Aporta **valor** directo al usuario porque le permite conocer cuánto ha avanzado en el consumo de una obra y cuánto le queda para completarla, facilitando el seguimiento de su actividad dentro de la plataforma.
+- **E**: El esfuerzo puede **estimarse** con claridad gracias a los criterios de aceptación, que especifican cómo debe registrarse el progreso en cada tipo de obra y dónde debe visualizarse la información.
+- **S**: La historia se centra en una única funcionalidad de negocio, que es el seguimiento del progreso de consumo de las obras. Aunque incluye diferentes formas de registro según el tipo de contenido, todas pertenecen al mismo objetivo funcional, por lo que es lo suficientemente **pequeña** para gestionarse como una única historia de usuario.
+- **T**: La historia puede **probarse** verificando que el usuario puede registrar páginas leídas en libros, episodios vistos en series y porcentaje completado en videojuegos, así como comprobar que dicha información aparece correctamente en su perfil.
+
+#### Tamaño
+La historia se considera de **tamaño grande** porque requiere implementar distintos mecanismos de seguimiento en función del tipo de obra. Cada categoría (libros, series y videojuegos) necesita almacenar y validar datos diferentes, además de mostrar el progreso de forma coherente en el perfil del usuario. Esta adaptación a múltiples tipos de contenido incrementa la complejidad de la lógica de negocio y de la gestión de los datos.
+
+#### Prioridad
+La historia tiene **prioridad media** porque mejora significativamente la experiencia de seguimiento y organización de las obras consumidas por el usuario. Sin embargo, no resulta esencial para las funcionalidades básicas de la plataforma, como consultar obras, valorarlas o crear listas. Aunque aporta una mejora importante en la gestión personal del contenido, su ausencia no impide el uso principal del sistema.
 
 ---
 
