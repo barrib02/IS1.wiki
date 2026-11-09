@@ -176,3 +176,15 @@
 1. Vamos a ayudarnos de la IA para dividir las tareas en este primer Sprint.
 2. Vamos a definir mejor las tareas del Sprint Planning, poniendo dependencias y tamaños.
 3. Vamos a empezar a poner las primeras líneas de código, intentando familiarizarnos con las tecnologías.
+
+# 09/11/2026
+## ¿Qué hemos hecho?
+1. Hemos desarrollado las historias de usuario 4.2 (Foto de perfil), 4.4 (Banner de perfil) y 4.5 (Historial de actividad reciente).
+2. Hemos integrado el almacenamiento de imágenes para permitir la personalización del perfil.
+3. Hemos realizado las pruebas unitarias de las funcionalidades desarrolladas, obteniendo resultados satisfactorios.
+4. Hemos comprobado el funcionamiento de la foto de perfil desde la aplicación.
+
+## ¿Qué vamos a hacer?
+1. Comprobar el funcionamiento del banner y del historial de actividad desde la aplicación.
+2. Revisar la integración de las funcionalidades desarrolladas con el trabajo del resto del equipo.
+3. Continuar con la revisión y cierre del Sprint 3.
