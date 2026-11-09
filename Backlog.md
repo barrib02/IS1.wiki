@@ -471,17 +471,33 @@ La historia tiene **prioridad baja** porque proporciona información complementa
 - Puedo sustituirlas por otras.
 
 ---
-
 ### Historia 4.2
 
-**Como usuario, quiero personalizar mi foto de perfil para identificar visualmente mi cuenta.**
+**Como usuario, quiero añadir una foto de perfil para personalizar mi cuenta y facilitar que otros usuarios me identifiquen.**
 
 #### Criterios de aceptación
 
-- Puedo subir una imagen.
-- Puedo cambiarla posteriormente.
-- La imagen aparece en mi perfil.
-- La imagen aparece junto a mis publicaciones.
+- Puedo subir una imagen como foto de perfil.
+- La foto de perfil se muestra correctamente en mi perfil.
+- Puedo cambiar mi foto de perfil por otra imagen.
+- La foto de perfil permanece guardada y se muestra al volver a acceder a mi cuenta.
+
+#### Criterio INVEST
+
+- **I**: Esta historia de usuario es **independiente**, ya que la incorporación de una foto de perfil puede desarrollarse sin depender de otras funcionalidades de personalización, como el banner o el historial de actividad.
+- **N**: La historia es **negociable**, puesto que aspectos como el tamaño de la imagen, los formatos permitidos y su presentación visual pueden acordarse con el cliente.
+- **V**: Aporta **valor** directo al usuario porque le permite personalizar su cuenta, expresar su identidad y facilitar su reconocimiento dentro de la plataforma.
+- **E**: El esfuerzo puede **estimarse**, ya que los criterios de aceptación delimitan las tareas necesarias: permitir la subida de imágenes, almacenarlas, asociarlas al usuario y mostrarlas en su perfil.
+- **S**: La historia se centra en una única funcionalidad concreta: añadir y gestionar una foto de perfil. Su alcance es limitado y no requiere modificar el funcionamiento principal de la plataforma, por lo que es lo suficientemente **pequeña**.
+- **T**: La historia puede **probarse** verificando que el usuario puede subir una foto, visualizarla en su perfil, sustituirla por otra y comprobar que permanece guardada después de volver a acceder.
+
+#### Tamaño
+
+La historia se considera de **tamaño pequeño** porque incorpora una funcionalidad específica de personalización del perfil. Aunque requiere gestionar la subida y el almacenamiento de imágenes, no implica desarrollar procesos complejos ni modificar las principales funcionalidades de la plataforma.
+
+#### Prioridad
+
+La historia tiene **prioridad media** porque mejora la personalización de las cuentas y la identificación de los usuarios. Sin embargo, no es imprescindible para el funcionamiento básico de la plataforma, ya que los usuarios pueden seguir consultando, organizando y valorando obras sin disponer de una foto de perfil.
 
 ---
 
@@ -500,27 +516,61 @@ La historia tiene **prioridad baja** porque proporciona información complementa
 
 ### Historia 4.4
 
-**Como usuario, quiero establecer una imagen de banner para personalizar la cabecera de mi perfil.**
+**Como usuario, quiero añadir un banner a mi perfil para personalizar su apariencia y expresar mis preferencias.**
 
 #### Criterios de aceptación
 
-- Puedo subir una imagen de banner.
-- Puedo cambiarla cuando quiera.
-- Se muestra en la parte superior del perfil.
-- Cumple las restricciones de tamaño definidas.
+- Puedo subir una imagen para utilizarla como banner de mi perfil.
+- El banner se muestra correctamente en la parte superior de mi perfil.
+- Puedo cambiar el banner por otra imagen.
+- El banner permanece guardado y se muestra al volver a acceder a mi perfil.
+
+#### Criterio INVEST
+
+- **I**: Esta historia de usuario es **independiente**, ya que la incorporación de un banner puede implementarse como una funcionalidad de personalización del perfil sin depender de la foto de perfil ni del historial de actividad.
+- **N**: La historia es **negociable**, puesto que aspectos como las dimensiones del banner, los formatos de imagen admitidos, su posición o su adaptación al diseño del perfil pueden acordarse con el cliente.
+- **V**: Aporta **valor** directo al usuario porque le permite personalizar visualmente su perfil, expresar sus gustos y conseguir que su espacio dentro de la plataforma sea más representativo.
+- **E**: El esfuerzo puede **estimarse** fácilmente, ya que los criterios de aceptación establecen las funcionalidades necesarias: subir una imagen, almacenarla, asociarla al perfil y permitir su visualización y modificación.
+- **S**: La historia se centra en una funcionalidad concreta: añadir y gestionar un banner de perfil. Su alcance es reducido y puede aprovechar la infraestructura de almacenamiento de imágenes existente, por lo que es lo suficientemente **pequeña**.
+- **T**: La historia puede **probarse** verificando que el usuario puede subir un banner, visualizarlo correctamente, sustituirlo por otra imagen y comprobar que permanece guardado al volver a acceder.
+
+#### Tamaño
+
+La historia se considera de **tamaño pequeño** porque añade una opción de personalización visual al perfil. Aunque requiere gestionar imágenes y adaptar su presentación, puede reutilizar mecanismos de almacenamiento existentes y no necesita nuevas estructuras complejas.
+
+#### Prioridad
+
+La historia tiene **prioridad baja** porque mejora la apariencia y personalización de los perfiles, pero no afecta directamente a las funcionalidades principales de la plataforma. Los usuarios pueden utilizar el sistema, gestionar sus obras e interactuar con otros usuarios sin disponer de un banner personalizado.
 
 ---
-
 ### Historia 4.5
 
-**Como usuario, quiero ver un resumen de mi actividad reciente para consultar rápidamente mis últimas acciones.**
+**Como usuario, quiero consultar mi historial de actividad reciente para recordar las acciones que he realizado dentro de la plataforma.**
 
 #### Criterios de aceptación
 
-- Se muestran las últimas valoraciones.
-- Se muestran las últimas reseñas.
-- Se muestran las últimas obras completadas.
-- La información está ordenada cronológicamente.
+- Puedo consultar mi actividad reciente desde mi perfil.
+- Se muestran las acciones realizadas sobre las obras, como cambios de estado, valoraciones o reseñas, cuando corresponda.
+- Las actividades aparecen ordenadas cronológicamente, mostrando primero las más recientes.
+- Cada actividad muestra información suficiente para identificar la acción realizada y la obra relacionada.
+- El historial permanece registrado y puedo consultarlo posteriormente.
+
+#### Criterio INVEST
+
+- **I**: Esta historia de usuario es **independiente**, ya que la visualización del historial puede desarrollarse como una funcionalidad específica del perfil, aunque utilice información generada por otras acciones del sistema.
+- **N**: La historia es **negociable**, puesto que aspectos como el número de actividades mostradas, los tipos de acciones registradas, el formato de las fechas o la presentación visual del historial pueden acordarse con el cliente.
+- **V**: Aporta **valor** directo al usuario porque le permite consultar sus acciones recientes, recordar las obras con las que ha interactuado y realizar un seguimiento de su actividad dentro de la plataforma.
+- **E**: El esfuerzo puede **estimarse**, ya que los criterios de aceptación permiten identificar las tareas necesarias: registrar actividades, relacionarlas con los usuarios y las obras, recuperarlas y mostrarlas ordenadas cronológicamente.
+- **S**: La historia se centra en una funcionalidad concreta: consultar el historial de actividad reciente. Aunque requiere integrar información de distintas acciones, su objetivo está claramente delimitado, por lo que es lo suficientemente **pequeña** para desarrollarse dentro de un sprint.
+- **T**: La historia puede **probarse** realizando distintas acciones sobre obras y verificando que se registran, aparecen en el perfil del usuario, se muestran en el orden correcto y permanecen disponibles para futuras consultas.
+
+#### Tamaño
+
+La historia se considera de **tamaño mediano** porque requiere registrar y recuperar información de distintas acciones realizadas por los usuarios. A diferencia de las funcionalidades de personalización visual, necesita gestionar registros de actividad, relacionarlos con usuarios y obras y presentarlos cronológicamente.
+
+#### Prioridad
+
+La historia tiene **prioridad media** porque mejora el seguimiento personal de las obras y permite al usuario recordar sus interacciones recientes. Sin embargo, no es esencial para las funcionalidades básicas de búsqueda, valoración y organización de obras, que pueden utilizarse sin consultar un historial de actividad.
 
 ---
 
