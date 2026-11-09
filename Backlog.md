@@ -229,6 +229,20 @@ La historia tiene **prioridad media** porque mejora significativamente la experi
 - Puedo cambiar posteriormente a otro estado.
 - La obra permanece registrada en mi historial.
 
+#### Criterio INVEST
+- **I**: Esta historia de usuario es **independiente**, ya que añadir el estado "Abandonado" puede implementarse como una extensión de la gestión de estados de las obras sin afectar a otras funcionalidades del sistema.
+- **N**: La historia es **negociable**, puesto que aspectos como el nombre del estado, su representación visual o la forma en que aparece en el perfil e historial pueden acordarse con el cliente.
+- **V**: Aporta **valor** directo al usuario porque le permite reflejar con mayor precisión su relación con una obra, distinguiendo aquellas que ha decidido no continuar de aquellas que todavía tiene pendientes o completadas.
+- **E**: El esfuerzo puede **estimarse** fácilmente, ya que los criterios de aceptación determinan claramente las funcionalidades necesarias: añadir un nuevo estado, mostrarlo en el perfil, permitir su modificación y conservar la obra en el historial.
+- **S**: La historia se centra en una única funcionalidad muy concreta: incorporar y gestionar el estado "Abandonado" para una obra. Su alcance es reducido y requiere pocos cambios en la lógica existente, por lo que es lo suficientemente **pequeña**.
+- **T**: La historia puede **probarse** verificando que el usuario puede marcar una obra como abandonada, que el estado aparece correctamente en su perfil, que puede cambiarse posteriormente y que la obra sigue figurando en su historial.
+
+#### Tamaño
+La historia se considera de **tamaño muy pequeño** porque únicamente añade un nuevo estado dentro de una funcionalidad ya existente de gestión de estados. No requiere nuevas estructuras complejas ni procesos adicionales, sino pequeñas modificaciones en el almacenamiento y visualización de la información.
+
+#### Prioridad
+La historia tiene **prioridad media** porque mejora la capacidad de seguimiento personal del usuario y le permite representar situaciones habituales de consumo de contenido. Sin embargo, no es una funcionalidad esencial para el funcionamiento básico de la plataforma, ya que los usuarios pueden seguir organizando, valorando y consultando obras sin disponer específicamente de este estado.
+
 ---
 
 ### Historia 1.10
@@ -241,6 +255,20 @@ La historia tiene **prioridad media** porque mejora significativamente la experi
 - Puedo ver el número de libros leídos.
 - Puedo consultar mis géneros favoritos.
 - Puedo filtrar estadísticas por periodo temporal.
+
+#### Criterio INVEST
+- **I**: Esta historia de usuario es **independiente**, ya que la consulta de estadísticas puede desarrollarse de forma autónoma utilizando información ya registrada por el usuario en la plataforma, sin depender directamente de otras funcionalidades concretas para aportar valor.
+- **N**: La historia es **negociable**, puesto que los indicadores mostrados, el formato de presentación, los gráficos utilizados o los filtros temporales disponibles pueden ajustarse según las necesidades del cliente.
+- **V**: Aporta **valor** al usuario porque le permite conocer y analizar sus hábitos de consumo cultural, obteniendo información resumida sobre su actividad y sus preferencias dentro de la plataforma.
+- **E**: El esfuerzo puede **estimarse** con claridad gracias a los criterios de aceptación, que especifican las estadísticas mínimas que deben mostrarse y la posibilidad de filtrarlas por diferentes periodos temporales.
+- **S**: La historia se centra en una única funcionalidad de negocio, que es la visualización de estadísticas personales. Aunque requiere procesar distintos tipos de datos, todos ellos persiguen el mismo objetivo funcional, por lo que es lo suficientemente **pequeña** como para tratarse como una única historia de usuario.
+- **T**: La historia puede **probarse** verificando que el usuario puede consultar el número de películas vistas, el número de libros leídos, sus géneros favoritos y que las estadísticas pueden filtrarse correctamente por periodos temporales.
+
+#### Tamaño
+La historia se considera de **tamaño grande** porque requiere recopilar, procesar y agregar información procedente de diferentes áreas de la plataforma. Además, es necesario calcular métricas, identificar preferencias del usuario y aplicar filtros temporales sobre grandes conjuntos de datos. Esta lógica de análisis y presentación implica una complejidad superior a la de las operaciones básicas de consulta o modificación de información.
+
+#### Prioridad
+La historia tiene **prioridad baja** porque proporciona información complementaria sobre la actividad del usuario, pero no resulta necesaria para el funcionamiento principal de la plataforma. Los usuarios pueden gestionar obras, valorarlas, realizar reseñas y organizar contenido sin necesidad de consultar estadísticas. Aunque esta funcionalidad mejora la experiencia de uso y aporta información interesante sobre los hábitos culturales del usuario, su ausencia no afecta a las operaciones esenciales del sistema.
 
 ---
 
