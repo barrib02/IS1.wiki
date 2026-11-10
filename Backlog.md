@@ -285,29 +285,22 @@ La historia tiene **prioridad baja** porque proporciona información complementa
 
 #### Criterio INVEST
 
-- **I:** Esta historia de usuario es independiente, ya que la exportación de datos puede desarrollarse como una funcionalidad autónoma utilizando la información previamente almacenada en la plataforma. Aunque necesita acceder a los datos del usuario, no depende directamente de otras funcionalidades para aportar valor.
-
-- **N:** La historia es negociable, puesto que el formato del archivo exportado, la organización de la información, la posibilidad de seleccionar qué datos descargar o el procedimiento de exportación pueden ajustarse según las necesidades del cliente.
-
-- **V:** Aporta valor al usuario porque le permite conservar una copia de su actividad en la plataforma, incluyendo sus listas, valoraciones y reseñas. Además, facilita la consulta de esta información fuera del sistema y proporciona un mayor control sobre sus datos personales.
-
-- **E:** El esfuerzo puede estimarse con claridad gracias a los criterios de aceptación, que especifican los tipos de información que deben exportarse y la necesidad de generar un archivo descargable. Esto permite identificar las tareas necesarias para recuperar, organizar y preparar los datos para su descarga.
-
-- **S:** La historia se centra en una única funcionalidad de negocio, que es la exportación de los datos personales del usuario. Aunque incluye diferentes tipos de información, todos forman parte de un mismo proceso de generación y descarga de archivos, por lo que puede abordarse como una única historia de usuario.
-
-- **T:** La historia puede probarse verificando que el usuario puede exportar correctamente sus listas, valoraciones y reseñas, que el archivo generado contiene la información correspondiente y que la descarga se completa sin errores.
+- **I**: Esta historia de usuario es **independiente**, ya que la exportación de datos puede desarrollarse como una funcionalidad autónoma utilizando la información previamente almacenada en la plataforma. Aunque necesita acceder a los datos del usuario, no depende directamente de otras funcionalidades para aportar valor.
+- **N**: La historia es **negociable**, puesto que el formato del archivo exportado, la organización de la información, la posibilidad de seleccionar qué datos descargar o el procedimiento de exportación pueden ajustarse según las necesidades del cliente.
+- **V**: Aporta **valor** al usuario porque le permite conservar una copia de su actividad en la plataforma, incluyendo sus listas, valoraciones y reseñas. Además, facilita la consulta de esta información fuera del sistema y proporciona un mayor control sobre sus datos personales.
+- **E**: El esfuerzo puede **estimarse** con claridad gracias a los criterios de aceptación, que especifican los tipos de información que deben exportarse y la necesidad de generar un archivo descargable. Esto permite identificar las tareas necesarias para recuperar, organizar y preparar los datos para su descarga.
+- **S**: La historia se centra en una única funcionalidad de negocio, que es la exportación de los datos personales del usuario. Aunque incluye diferentes tipos de información, todos forman parte de un mismo proceso de generación y descarga de archivos, por lo que es lo suficientemente **pequeña** como para abordarse como una única historia de usuario.
+- **T**: La historia puede **probarse** verificando que el usuario puede exportar correctamente sus listas, valoraciones y reseñas, que el archivo generado contiene la información correspondiente y que la descarga se completa sin errores.
 
 #### Tamaño
 
-La historia se considera de tamaño mediano porque requiere recuperar y organizar diferentes tipos de información almacenada en la plataforma, generar un archivo con una estructura adecuada y permitir su descarga. Además, es necesario garantizar que los datos exportados pertenecen al usuario correspondiente y que el archivo contiene la información completa. Aunque implica trabajar con varias entidades y desarrollar un mecanismo de exportación, su complejidad es moderada porque no requiere implementar nuevas operaciones de gestión de contenido ni realizar cálculos avanzados.
+La historia se considera de **tamaño mediano** porque requiere recuperar y organizar diferentes tipos de información almacenada en la plataforma, generar un archivo con una estructura adecuada y permitir su descarga. Además, es necesario garantizar que los datos exportados pertenecen al usuario correspondiente y que el archivo contiene la información completa. Aunque implica trabajar con varias entidades y desarrollar un mecanismo de exportación, su complejidad es moderada porque no requiere implementar nuevas operaciones de gestión de contenido ni realizar cálculos avanzados.
 
 #### Prioridad
 
-La historia tiene prioridad baja porque ofrece una funcionalidad complementaria que permite al usuario conservar una copia de su información, pero no resulta imprescindible para el funcionamiento principal de la plataforma. Los usuarios pueden consultar y gestionar sus listas, valoraciones y reseñas directamente desde el sistema sin necesidad de exportarlas. Aunque esta funcionalidad mejora el control sobre los datos personales y facilita su conservación fuera de la plataforma, su ausencia no impide realizar las operaciones esenciales del sistema. Esta prioridad se refiere a su planificación dentro del producto y no elimina las posibles obligaciones legales relacionadas con el acceso y la portabilidad de los datos personales.
-
+La historia tiene **prioridad baja** porque ofrece una funcionalidad complementaria que permite al usuario conservar una copia de su información, pero no resulta imprescindible para el funcionamiento principal de la plataforma. Los usuarios pueden consultar y gestionar sus listas, valoraciones y reseñas directamente desde el sistema sin necesidad de exportarlas. Aunque esta funcionalidad mejora el control sobre los datos personales y facilita su conservación fuera de la plataforma, su ausencia no impide realizar las operaciones esenciales del sistema. Esta prioridad se refiere a su planificación dentro del producto y no elimina las posibles obligaciones legales relacionadas con el acceso y la portabilidad de los datos personales.
 
 ---
-
 
 ### Historia 1.12
 
@@ -322,28 +315,22 @@ La historia tiene prioridad baja porque ofrece una funcionalidad complementaria 
 
 #### Criterio INVEST
 
-**I:** Esta historia de usuario es independiente, ya que la asociación de valoraciones a las cuentas de usuario puede desarrollarse como una funcionalidad específica dentro del sistema de valoraciones. Aunque requiere que existan usuarios y obras registrados en la plataforma, no depende directamente de otras funcionalidades para aportar valor.
-
-**N:** La historia es negociable, puesto que la forma de mostrar las valoraciones en el perfil y en las fichas de las obras, así como los mecanismos utilizados para identificar al usuario propietario, pueden ajustarse según las necesidades del cliente.
-
-**V:** Aporta valor al usuario porque permite identificar sus valoraciones como propias, consultar su actividad desde el perfil y garantizar que otros usuarios no puedan modificar sus opiniones. Además, facilita la identificación de las valoraciones dentro de las fichas de las obras y mejora la organización de la información en la plataforma.
-
-**E:** El esfuerzo puede estimarse con claridad gracias a los criterios de aceptación, que especifican la necesidad de asociar cada valoración a un usuario, restringir su modificación al propietario y mostrarla tanto en el perfil como en la ficha de la obra correspondiente. Esto permite identificar las tareas necesarias para implementar y verificar la funcionalidad.
-
-**S:** La historia se centra en una única funcionalidad de negocio, que es la asociación de las valoraciones a las cuentas de usuario. Aunque incluye aspectos relacionados con la identificación, los permisos de modificación y la visualización de las valoraciones, todos ellos forman parte del mismo objetivo funcional, por lo que es lo suficientemente pequeña como para tratarse como una única historia de usuario.
-
-**T:** La historia puede probarse verificando que cada valoración queda asociada correctamente al usuario que la realiza, que únicamente su propietario puede modificarla y que aparece tanto en su perfil como en la ficha de la obra correspondiente.
+- **I**: Esta historia de usuario es **independiente**, ya que la asociación de valoraciones a las cuentas de usuario puede desarrollarse como una funcionalidad específica dentro del sistema de valoraciones. Aunque requiere que existan usuarios y obras registrados en la plataforma, no depende directamente de otras funcionalidades para aportar valor.
+- **N**: La historia es **negociable**, puesto que la forma de mostrar las valoraciones en el perfil y en las fichas de las obras, así como los mecanismos utilizados para identificar al usuario propietario, pueden ajustarse según las necesidades del cliente.
+- **V**: Aporta **valor** al usuario porque permite identificar sus valoraciones como propias, consultar su actividad desde el perfil y garantizar que otros usuarios no puedan modificar sus opiniones. Además, facilita la identificación de las valoraciones dentro de las fichas de las obras y mejora la organización de la información en la plataforma.
+- **E**: El esfuerzo puede **estimarse** con claridad gracias a los criterios de aceptación, que especifican la necesidad de asociar cada valoración a un usuario, restringir su modificación al propietario y mostrarla tanto en el perfil como en la ficha de la obra correspondiente. Esto permite identificar las tareas necesarias para implementar y verificar la funcionalidad.
+- **S**: La historia se centra en una única funcionalidad de negocio, que es la asociación de las valoraciones a las cuentas de usuario. Aunque incluye aspectos relacionados con la identificación, los permisos de modificación y la visualización de las valoraciones, todos ellos forman parte del mismo objetivo funcional, por lo que es lo suficientemente **pequeña** como para tratarse como una única historia de usuario.
+- **T**: La historia puede **probarse** verificando que cada valoración queda asociada correctamente al usuario que la realiza, que únicamente su propietario puede modificarla y que aparece tanto en su perfil como en la ficha de la obra correspondiente.
 
 #### Tamaño
 
-La historia se considera de tamaño mediano porque requiere establecer y gestionar la relación entre las valoraciones y las cuentas de usuario, implementar comprobaciones de permisos para impedir modificaciones no autorizadas y garantizar que las valoraciones se muestran correctamente en diferentes secciones de la plataforma. Aunque implica trabajar con varias entidades y adaptar los mecanismos de consulta y modificación de valoraciones, su complejidad es moderada porque aprovecha funcionalidades de autenticación y gestión de valoraciones ya existentes.
+La historia se considera de **tamaño mediano** porque requiere establecer y gestionar la relación entre las valoraciones y las cuentas de usuario, implementar comprobaciones de permisos para impedir modificaciones no autorizadas y garantizar que las valoraciones se muestran correctamente en diferentes secciones de la plataforma. Aunque implica trabajar con varias entidades y adaptar los mecanismos de consulta y modificación de valoraciones, su complejidad es moderada porque aprovecha funcionalidades de autenticación y gestión de valoraciones ya existentes.
 
 #### Prioridad
 
-La historia tiene prioridad alta porque garantiza la correcta identificación y protección de las valoraciones realizadas por los usuarios. Asociar cada valoración a una cuenta concreta resulta fundamental para mantener la integridad de la información, impedir que otros usuarios modifiquen opiniones ajenas y permitir que cada persona consulte sus propias valoraciones. Además, esta asociación facilita el funcionamiento de otras funcionalidades relacionadas con los perfiles y la actividad personal. Su ausencia afectaría directamente a la seguridad, la organización y la fiabilidad del sistema de valoraciones.
+La historia tiene **prioridad alta** porque garantiza la correcta identificación y protección de las valoraciones realizadas por los usuarios. Asociar cada valoración a una cuenta concreta resulta fundamental para mantener la integridad de la información, impedir que otros usuarios modifiquen opiniones ajenas y permitir que cada persona consulte sus propias valoraciones. Además, esta asociación facilita el funcionamiento de otras funcionalidades relacionadas con los perfiles y la actividad personal. Su ausencia afectaría directamente a la seguridad, la organización y la fiabilidad del sistema de valoraciones.
 
 ---
-
 
 ### Historia 1.13
 
@@ -358,27 +345,21 @@ La historia tiene prioridad alta porque garantiza la correcta identificación y 
 
 #### Criterio INVEST
 
-**I:** Esta historia de usuario es independiente, ya que la asociación de reseñas a las cuentas de usuario puede desarrollarse como una funcionalidad específica dentro del sistema de reseñas. Aunque requiere que existan usuarios y obras registrados en la plataforma, no depende directamente de otras funcionalidades para aportar valor.
-
-**N:** La historia es negociable, puesto que la forma de mostrar las reseñas en el perfil y en las fichas de las obras, así como los mecanismos utilizados para identificar al usuario propietario, pueden ajustarse según las necesidades del cliente.
-
-**V:** Aporta valor al usuario porque permite identificar sus reseñas como propias, consultar sus opiniones desde el perfil y garantizar que otros usuarios no puedan modificar su contenido. Además, facilita la identificación de los autores de las reseñas dentro de las fichas de las obras y contribuye a mejorar la confianza y la transparencia de la información compartida en la plataforma.
-
-**E:** El esfuerzo puede estimarse con claridad gracias a los criterios de aceptación, que especifican la necesidad de asociar cada reseña a un usuario, restringir su modificación al propietario y mostrarla tanto en el perfil como en la ficha de la obra correspondiente. Esto permite identificar las tareas necesarias para implementar y verificar la funcionalidad.
-
-**S:** La historia se centra en una única funcionalidad de negocio, que es la asociación de las reseñas a las cuentas de usuario. Aunque incluye aspectos relacionados con la identificación, los permisos de modificación y la visualización de las reseñas, todos ellos forman parte del mismo objetivo funcional, por lo que es lo suficientemente pequeña como para tratarse como una única historia de usuario.
-
-**T:** La historia puede probarse verificando que cada reseña queda asociada correctamente al usuario que la publica, que únicamente su propietario puede modificarla y que aparece tanto en su perfil como en la ficha de la obra correspondiente.
+- **I**: Esta historia de usuario es **independiente**, ya que la asociación de reseñas a las cuentas de usuario puede desarrollarse como una funcionalidad específica dentro del sistema de reseñas. Aunque requiere que existan usuarios y obras registrados en la plataforma, no depende directamente de otras funcionalidades para aportar valor.
+- **N**: La historia es **negociable**, puesto que la forma de mostrar las reseñas en el perfil y en las fichas de las obras, así como los mecanismos utilizados para identificar al usuario propietario, pueden ajustarse según las necesidades del cliente.
+- **V**: Aporta **valor** al usuario porque permite identificar sus reseñas como propias, consultar sus opiniones desde el perfil y garantizar que otros usuarios no puedan modificar su contenido. Además, facilita la identificación de los autores de las reseñas dentro de las fichas de las obras y contribuye a mejorar la confianza y la transparencia de la información compartida en la plataforma.
+- **E**: El esfuerzo puede **estimarse** con claridad gracias a los criterios de aceptación, que especifican la necesidad de asociar cada reseña a un usuario, restringir su modificación al propietario y mostrarla tanto en el perfil como en la ficha de la obra correspondiente. Esto permite identificar las tareas necesarias para implementar y verificar la funcionalidad.
+- **S**: La historia se centra en una única funcionalidad de negocio, que es la asociación de las reseñas a las cuentas de usuario. Aunque incluye aspectos relacionados con la identificación, los permisos de modificación y la visualización de las reseñas, todos ellos forman parte del mismo objetivo funcional, por lo que es lo suficientemente **pequeña** como para tratarse como una única historia de usuario.
+- **T**: La historia puede **probarse** verificando que cada reseña queda asociada correctamente al usuario que la publica, que únicamente su propietario puede modificarla y que aparece tanto en su perfil como en la ficha de la obra correspondiente.
 
 #### Tamaño
 
-La historia se considera de tamaño mediano porque requiere establecer y gestionar la relación entre las reseñas y las cuentas de usuario, implementar comprobaciones de permisos para impedir modificaciones no autorizadas y garantizar que las reseñas se muestran correctamente en diferentes secciones de la plataforma. Aunque implica trabajar con varias entidades y adaptar los mecanismos de consulta y modificación de reseñas, su complejidad es moderada porque aprovecha funcionalidades de autenticación y gestión de reseñas ya existentes.
+La historia se considera de **tamaño mediano** porque requiere establecer y gestionar la relación entre las reseñas y las cuentas de usuario, implementar comprobaciones de permisos para impedir modificaciones no autorizadas y garantizar que las reseñas se muestran correctamente en diferentes secciones de la plataforma. Aunque implica trabajar con varias entidades y adaptar los mecanismos de consulta y modificación de reseñas, su complejidad es moderada porque aprovecha funcionalidades de autenticación y gestión de reseñas ya existentes.
 
 #### Prioridad
 
-La historia tiene prioridad alta porque garantiza la correcta identificación y protección de las reseñas publicadas por los usuarios. Asociar cada reseña a una cuenta concreta resulta fundamental para mantener la integridad de la información, impedir que otros usuarios modifiquen opiniones ajenas y permitir que cada persona consulte sus propias reseñas. Además, esta asociación facilita el funcionamiento de otras funcionalidades relacionadas con los perfiles y la actividad personal. Su ausencia afectaría directamente a la seguridad, la organización y la fiabilidad del sistema de reseñas.
+La historia tiene **prioridad alta** porque garantiza la correcta identificación y protección de las reseñas publicadas por los usuarios. Asociar cada reseña a una cuenta concreta resulta fundamental para mantener la integridad de la información, impedir que otros usuarios modifiquen opiniones ajenas y permitir que cada persona consulte sus propias reseñas. Además, esta asociación facilita el funcionamiento de otras funcionalidades relacionadas con los perfiles y la actividad personal. Su ausencia afectaría directamente a la seguridad, la organización y la fiabilidad del sistema de reseñas.
 
----
 
 ## 2. Descubrir contenido
 
