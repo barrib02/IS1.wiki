@@ -285,17 +285,17 @@ La historia tiene **prioridad baja** porque proporciona información complementa
 
 #### Criterio INVEST
 
--**I:** Esta historia de usuario es independiente, ya que la exportación de datos puede desarrollarse como una funcionalidad autónoma utilizando la información previamente almacenada en la plataforma. Aunque necesita acceder a los datos del usuario, no depende directamente de otras funcionalidades para aportar valor.
+- **I:** Esta historia de usuario es independiente, ya que la exportación de datos puede desarrollarse como una funcionalidad autónoma utilizando la información previamente almacenada en la plataforma. Aunque necesita acceder a los datos del usuario, no depende directamente de otras funcionalidades para aportar valor.
 
--**N:** La historia es negociable, puesto que el formato del archivo exportado, la organización de la información, la posibilidad de seleccionar qué datos descargar o el procedimiento de exportación pueden ajustarse según las necesidades del cliente.
+- **N:** La historia es negociable, puesto que el formato del archivo exportado, la organización de la información, la posibilidad de seleccionar qué datos descargar o el procedimiento de exportación pueden ajustarse según las necesidades del cliente.
 
--**V:** Aporta valor al usuario porque le permite conservar una copia de su actividad en la plataforma, incluyendo sus listas, valoraciones y reseñas. Además, facilita la consulta de esta información fuera del sistema y proporciona un mayor control sobre sus datos personales.
+- **V:** Aporta valor al usuario porque le permite conservar una copia de su actividad en la plataforma, incluyendo sus listas, valoraciones y reseñas. Además, facilita la consulta de esta información fuera del sistema y proporciona un mayor control sobre sus datos personales.
 
--**E:** El esfuerzo puede estimarse con claridad gracias a los criterios de aceptación, que especifican los tipos de información que deben exportarse y la necesidad de generar un archivo descargable. Esto permite identificar las tareas necesarias para recuperar, organizar y preparar los datos para su descarga.
+- **E:** El esfuerzo puede estimarse con claridad gracias a los criterios de aceptación, que especifican los tipos de información que deben exportarse y la necesidad de generar un archivo descargable. Esto permite identificar las tareas necesarias para recuperar, organizar y preparar los datos para su descarga.
 
--**S:** La historia se centra en una única funcionalidad de negocio, que es la exportación de los datos personales del usuario. Aunque incluye diferentes tipos de información, todos forman parte de un mismo proceso de generación y descarga de archivos, por lo que puede abordarse como una única historia de usuario.
+- **S:** La historia se centra en una única funcionalidad de negocio, que es la exportación de los datos personales del usuario. Aunque incluye diferentes tipos de información, todos forman parte de un mismo proceso de generación y descarga de archivos, por lo que puede abordarse como una única historia de usuario.
 
--**T:** La historia puede probarse verificando que el usuario puede exportar correctamente sus listas, valoraciones y reseñas, que el archivo generado contiene la información correspondiente y que la descarga se completa sin errores.
+- **T:** La historia puede probarse verificando que el usuario puede exportar correctamente sus listas, valoraciones y reseñas, que el archivo generado contiene la información correspondiente y que la descarga se completa sin errores.
 
 #### Tamaño
 
