@@ -959,8 +959,10 @@ La historia tiene **prioridad media** porque mejora el seguimiento personal de l
 ## 11. Aspecto y utilización de la plataforma
 
 ### Historia 11.1
+<br>
 
 **Como usuario, quiero que la interfaz sea consistente en toda la aplicación para navegar más fácilmente.**
+<br>
 
 #### Criterios de aceptación
 
@@ -969,6 +971,27 @@ La historia tiene **prioridad media** porque mejora el seguimiento personal de l
 - Los resultados de búsqueda utilizan el mismo formato de presentación.
 - Las fichas técnicas siguen una estructura común para mostrar la información.
 
+#### Criterio INVEST
+
+- **I**: Esta historia de usuario es **independiente**, ya que se centra en la coherencia visual y estructural de la aplicación, pudiendo desarrollarse sin depender directamente de otras funcionalidades específicas del sistema.
+
+- **N**: La organización de los elementos visuales, la elección de colores, estilos gráficos y distribución de componentes pueden ser **negociados** con el cliente para adaptarse a criterios de diseño, accesibilidad o experiencia de usuario.
+
+- **V**: Aporta **valor** al usuario porque una interfaz consistente facilita la navegación, reduce la curva de aprendizaje y permite interactuar con la aplicación de forma más intuitiva y eficiente.
+
+- **E**: El alcance de la historia está claramente definido mediante los criterios de aceptación, lo que permite al equipo **estimar** el trabajo necesario para unificar la apariencia, los estilos y las estructuras de navegación en toda la plataforma.
+
+- **S**: La historia se enfoca en una única funcionalidad concreta: garantizar la consistencia visual y estructural de la aplicación. Su alcance es reducido y puede implementarse dentro de una iteración o sprint, por lo que es lo suficientemente **pequeña**.
+
+- **T**: Los criterios de aceptación permiten verificar objetivamente si los elementos de navegación, colores, estilos, formatos de búsqueda y estructuras de las fichas técnicas mantienen uniformidad en toda la aplicación. Por tanto, la historia es **testeable**.
+
+#### Tamaño
+
+La historia se considera de **tamaño pequeño** porque se centra en la estandarización de la interfaz y de los elementos visuales ya existentes. Su implementación consiste principalmente en ajustes de diseño y alineación de componentes, sin requerir lógica de negocio compleja ni nuevas funcionalidades.
+
+#### Prioridad
+
+La historia tiene **prioridad alta** porque la consistencia de la interfaz es fundamental para ofrecer una buena experiencia de usuario. Mantener una apariencia homogénea en toda la aplicación facilita la navegación, mejora la usabilidad, reduce posibles confusiones y transmite una sensación de calidad y profesionalidad, influyendo directamente en la satisfacción de los usuarios.
 ---
 
 ### Historia 11.2
@@ -981,6 +1004,28 @@ La historia tiene **prioridad media** porque mejora el seguimiento personal de l
 - La información está agrupada en secciones claramente diferenciadas.
 - Los enlaces relacionados son fácilmente identificables.
 - La ficha mantiene una estructura uniforme para todos los tipos de obra.
+
+#### Criterio INVEST
+
+- **I**: Esta historia de usuario es **independiente**, ya que la organización visual de la información dentro de las fichas técnicas puede implementarse sin depender de otras funcionalidades. Su desarrollo se centra en la estructura y presentación de los datos de una obra.
+
+- **N**: La disposición de los elementos, el diseño de las secciones, la jerarquía visual de los datos o la forma de destacar los enlaces relacionados pueden ser **negociados** con el cliente y ajustados según las necesidades de usabilidad y diseño de la plataforma.
+
+- **V**: Aporta **valor** directo al usuario porque facilita la consulta de información relevante sobre las obras, permitiendo localizar rápidamente los datos más importantes y mejorando la experiencia de navegación dentro de la aplicación.
+
+- **E**: El alcance está claramente definido mediante los criterios de aceptación. El equipo puede **estimar** con precisión el esfuerzo necesario para organizar la información, establecer una estructura uniforme y mejorar la presentación visual de las fichas técnicas.
+
+- **S**: La historia se centra en una única funcionalidad concreta: mejorar la presentación y organización de la información en las fichas técnicas. Su alcance es reducido y puede desarrollarse dentro de una iteración o sprint, por lo que es lo suficientemente **pequeña**.
+
+- **T**: Los criterios de aceptación permiten comprobar objetivamente si los datos principales aparecen destacados, si la información está agrupada correctamente, si los enlaces relacionados son visibles y si existe uniformidad entre las fichas. Por tanto, la historia es **probable** y fácilmente verificable.
+
+#### Tamaño
+
+La historia se considera de **tamaño pequeño** porque se centra exclusivamente en la mejora de la estructura visual y organizativa de las fichas técnicas. Su implementación implica ajustes de diseño y presentación de la información, sin requerir lógica de negocio compleja ni desarrollos funcionales extensos.
+
+#### Prioridad
+
+La historia tiene **prioridad alta** porque las fichas técnicas constituyen uno de los principales puntos de consulta de información dentro de la aplicación. Una presentación clara, organizada y homogénea permite a los usuarios acceder rápidamente a los datos relevantes de las obras, mejorando significativamente la experiencia de uso, la navegación y la percepción de calidad de la plataforma. Además, una estructura uniforme facilita la comprensión de la información independientemente del tipo de obra consultada.
 
 # Tamaño y prioridad de las HU
 ## 1. Gestión de las obras
