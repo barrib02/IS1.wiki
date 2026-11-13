@@ -223,3 +223,5 @@
 5. Revisar la interfaz de usuario para detectar posibles mejoras de usabilidad y presentación.
 6. Resolver errores o incidencias que puedan detectarse durante las pruebas finales.
 7. Preparar la demostración y documentación de las funcionalidades implementadas para la Sprint Review.
+8. Queda acabar el criterio de aceptación de la historia 1.3, "Puedo editar información enviada".
+9. Queda acabar el criterio de aceptación de la historia 8.1, "Puedo escribir una justificación" y "El autor recibe una notificación".
