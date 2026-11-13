@@ -188,3 +188,38 @@
 1. Comprobar el funcionamiento del banner y del historial de actividad desde la aplicación.
 2. Revisar la integración de las funcionalidades desarrolladas con el trabajo del resto del equipo.
 3. Continuar con la revisión y cierre del Sprint 3.
+
+# 13/11/2026
+
+## ¿Qué hemos hecho?
+
+1. Hemos completado la funcionalidad de listas públicas de usuarios.
+2. Hemos añadido la visualización de listas públicas accesibles para cualquier usuario autenticado.
+3. Hemos incorporado la información del creador y la descripción de cada lista pública.
+4. Hemos implementado la búsqueda de listas públicas desde el buscador principal mediante un sistema de pestañas (Obras / Listas).
+5. Hemos añadido autocompletado para la búsqueda de listas públicas.
+6. Hemos implementado la posibilidad de compartir listas mediante URL y mediante las opciones nativas del navegador (WhatsApp, correo electrónico, Telegram, etc.).
+7. Hemos desarrollado la funcionalidad de subida de obras por parte de los usuarios.
+8. Hemos añadido los campos de autor y estado de validación a las obras.
+9. Hemos implementado los endpoints para crear, editar y consultar el estado de validación de una obra.
+10. Hemos creado la interfaz para subir nuevas obras desde la aplicación.
+11. Hemos añadido acceso directo a la subida de obras desde el perfil del usuario.
+12. Hemos implementado un sistema de validación de obras mediante moderadores.
+13. Hemos creado los roles de usuario y moderador.
+14. Hemos desarrollado la pantalla de revisión de obras pendientes de validación.
+15. Hemos implementado las acciones de validar y rechazar obras.
+16. Hemos añadido la visualización de los estados PENDIENTE, VALIDADA y RECHAZADA.
+17. Hemos incorporado la descripción de las listas en el proceso de creación y edición.
+18. Hemos mejorado la gestión y visualización de listas dentro del perfil de usuario.
+19. Hemos realizado pruebas funcionales de todas las funcionalidades desarrolladas durante el sprint.
+20. Hemos corregido incidencias relacionadas con la base de datos, la validación de obras y la gestión de listas.
+
+## ¿Qué vamos a hacer?
+
+1. Realizar una revisión completa de integración de todas las funcionalidades desarrolladas durante el sprint.
+2. Comprobar el comportamiento de los permisos de usuario y moderador en diferentes escenarios.
+3. Ejecutar pruebas manuales sobre las historias de usuario implementadas.
+4. Verificar el correcto funcionamiento de las búsquedas y del autocompletado de listas y obras.
+5. Revisar la interfaz de usuario para detectar posibles mejoras de usabilidad y presentación.
+6. Resolver errores o incidencias que puedan detectarse durante las pruebas finales.
+7. Preparar la demostración y documentación de las funcionalidades implementadas para la Sprint Review.
