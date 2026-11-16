@@ -164,64 +164,168 @@ El Sprint 2 ha permitido completar funcionalidades fundamentales para el Product
 
 # Sprint 3
 
-## Objetivo del Sprint
+## Objetivo del sprint
 
-El objetivo de este sprint era conseguir una versión más completa de la plataforma, con una parte social (listas públicas y compartir), la posibilidad de que los autores suban sus obras, el seguimiento del progreso, las fichas de creadores y un perfil más personalizable.
+Desarrollar una versión más completa de la plataforma, incorporando una parte social (listas públicas y compartir), la subida de obras por parte de los autores, el seguimiento del progreso, las fichas de creadores y un perfil más personalizable.
 
-De las 10 historias de usuario planificadas, hemos completado 7 (todos sus criterios de aceptación se cumplen), 2 han quedado parcialmente hechas y 1 no se ha podido terminar. Además, hemos avanzado en la H8.1, que no estaba planificada para este sprint pero era necesaria para la H1.3.
-
----
+De las 10 historias planificadas, 7 se han completado con todos sus criterios de aceptación, 2 han quedado parcialmente hechas y 1 no se ha podido terminar. Además, se ha avanzado en la H8.1, que no estaba planificada pero era necesaria para la H1.3.
 
 ## Funcionalidades completadas
 
-**H2.6 - Listas públicas.** Los usuarios ya pueden consultar las listas públicas de otras personas desde el buscador principal, que ahora tiene pestañas para alternar entre Obras y Listas. Cada lista muestra quién la creó y su descripción, permite abrir las fichas de las obras que contiene e incluye autocompletado en la búsqueda.
+### H2.6 - Listas públicas
 
-**H7.5 - Compartir listas.** Cada lista pública tiene una URL única que se puede copiar, y también se puede compartir con las opciones nativas del navegador (WhatsApp, correo, Telegram, etc.). La lista conserva su configuración de privacidad al compartirse.
+Los usuarios ya pueden consultar las listas públicas de otras personas desde el buscador principal.
 
-**H3.1 - Ficha de creador.** Desde la ficha de una obra, el nombre del creador es un enlace que lleva a su página, donde se muestran su fotografía, su biografía y sus obras relacionadas.
+La funcionalidad permite:
 
-**H3.2 - Filmografía/Bibliografía.** La ficha del creador recoge su trayectoria ordenada por año y agrupada por tipo de contenido, destaca sus tres obras más relevantes y enlaza con la ficha de cada una.
+- Alternar entre las pestañas Obras y Listas en el buscador.
+- Ver quién creó cada lista y su descripción.
+- Abrir las fichas de las obras que contiene la lista.
+- Usar el autocompletado al buscar listas públicas.
 
-**H4.2 - Foto de perfil.** Los usuarios pueden subir una imagen, cambiarla más adelante y verla en su perfil. Para ello hemos integrado el almacenamiento de imágenes.
+### H7.5 - Compartir listas
 
-**H4.4 - Banner de perfil.** Se puede subir una imagen de banner, sustituirla cuando se quiera y verla en la cabecera del perfil.
+Se puede compartir cualquier lista pública con otras personas.
 
-**H4.5 - Actividad reciente.** El perfil muestra un resumen de las últimas valoraciones, reseñas y obras completadas, ordenado cronológicamente.
+La funcionalidad permite:
 
----
+- Acceder a cada lista mediante una URL única que se puede copiar.
+- Compartirla con las opciones nativas del navegador (WhatsApp, correo electrónico, Telegram, etc.).
+- Mantener la configuración de privacidad de la lista al compartirla.
 
-## Funcionalidades parcialmente completadas
+### H3.1 - Ficha de creador
 
-**H1.3 - Subir obra (Grande / Media).** Un autor ya puede crear una ficha nueva, que queda en estado PENDIENTE de validación, y consultar en cualquier momento si está pendiente, validada o rechazada. Además, hemos añadido un acceso directo desde el perfil. Lo que falta es el criterio "Puedo editar la información enviada".
+Desde la ficha de una obra se puede acceder a la página de su creador.
 
-**H1.8 - Registrar progreso (Grande / Media).** El registro de progreso funciona para libros (páginas leídas), series (episodios vistos) y videojuegos (porcentaje completado), y además lo hemos extendido a películas (porcentaje visto), algo que no estaba en los criterios. Los datos se guardan en PostgreSQL, el progreso se carga automáticamente al abrir una obra y las etiquetas y los placeholders se adaptan al tipo de contenido. También están hechos los endpoints para actualizar y consultar el progreso, incluido uno que devuelve todos los progresos de un usuario. Lo que falta es el criterio "El progreso se muestra en mi perfil".
+La funcionalidad permite:
 
-**H8.1 - Validación de obras (Grande / Baja, no planificada).** Hemos creado los roles de usuario y moderador, la pantalla de revisión de obras pendientes y las acciones de aprobar y rechazar. Faltan los criterios "Puedo escribir una justificación" y "El autor recibe una notificación".
+- Pulsar el nombre del creador, que ahora es un enlace.
+- Ver su fotografía y su biografía.
+- Consultar sus obras relacionadas.
 
----
+### H3.2 - Filmografía/Bibliografía
+
+La ficha del creador recoge toda su trayectoria.
+
+La funcionalidad permite:
+
+- Ver sus obras ordenadas por año y agrupadas por tipo de contenido.
+- Destacar las tres obras más relevantes.
+- Acceder a la ficha de cada obra mediante enlaces.
+
+### H4.2 - Foto de perfil
+
+Los usuarios pueden personalizar su imagen de perfil. Para ello se ha integrado el almacenamiento de imágenes.
+
+La funcionalidad permite:
+
+- Subir una imagen y cambiarla más adelante.
+- Ver la imagen en el perfil.
+
+### H4.4 - Banner de perfil
+
+Se ha añadido la posibilidad de personalizar la cabecera del perfil.
+
+La funcionalidad permite:
+
+- Subir una imagen de banner y sustituirla cuando se quiera.
+- Verla en la parte superior del perfil.
+
+### H4.5 - Actividad reciente
+
+El perfil muestra un resumen de las últimas acciones del usuario.
+
+La funcionalidad permite:
+
+- Consultar las últimas valoraciones, reseñas y obras completadas.
+- Ver la información ordenada cronológicamente.
+
+### Mejoras adicionales
+
+Además de lo planificado, se ha añadido la descripción de las listas en su creación y edición, y se ha mejorado la gestión y visualización de las listas dentro del perfil. También se han escrito pruebas unitarias de todo el código existente al inicio del sprint y de las nuevas funcionalidades, y se han realizado pruebas funcionales de todo lo desarrollado.
 
 ## Funcionalidades no completadas
 
-**H1.10 - Estadísticas de actividad (Grande / Baja).** Todavía no se cumple ninguno de sus criterios. Lo único que existe es la base de datos de progreso y el endpoint que recupera todos los progresos de un usuario, que servirán de base para los cálculos. Quedan por hacer el número de películas vistas y de libros leídos, los de series y videojuegos completados, los géneros favoritos, el filtro por periodo temporal y el panel visual.
+### H1.3 - Subir obra (parcialmente completada)
 
-**Mejoras técnicas y de usabilidad.** No se ha podido avanzar en la búsqueda al pulsar Intro, en mostrar obras antes de buscar, en los géneros dentro de las fichas, en las valoraciones con estrellas visuales, en el avatar de acceso rápido, en el logotipo ni en la optimización de rendimiento y la compatibilidad móvil.
+Se ha desarrollado el sistema para que los autores suban sus obras, pero no se ha cerrado por completo.
 
-**Ampliación automática del catálogo.** No hemos llegado a implementar la importación desde APIs externas. El catálogo solo ha crecido de forma manual, con nuevos autores y obras para poder mostrar las funcionalidades nuevas.
+Lo que ya funciona:
 
----
+- Crear una ficha nueva, que queda en estado PENDIENTE de validación.
+- Consultar el estado de validación (PENDIENTE, VALIDADA o RECHAZADA).
+- Acceder a la subida de obras directamente desde el perfil.
 
-## Mejoras adicionales
+Lo que falta:
 
-Además de lo planificado, hemos añadido la descripción de las listas al crearlas y editarlas, y hemos mejorado cómo se gestionan y se ven las listas dentro del perfil. También hemos escrito pruebas unitarias de todo el código existente al empezar el sprint y de cada funcionalidad nueva, y hemos hecho pruebas funcionales de todo lo desarrollado.
+- El criterio "Puedo editar la información enviada".
 
----
+### H1.8 - Registrar progreso (parcialmente completada)
+
+El registro de progreso funciona, pero todavía no se muestra en el perfil del usuario.
+
+Lo que ya funciona:
+
+- Registrar páginas leídas en libros, episodios vistos en series y porcentaje completado en videojuegos. También se ha extendido a películas (porcentaje visto), algo que no figuraba en los criterios.
+- Guardar el progreso en PostgreSQL y cargarlo automáticamente al abrir la obra.
+- Adaptar las etiquetas y los placeholders al tipo de contenido.
+- Actualizar y consultar el progreso mediante endpoints REST, incluido uno que devuelve todos los progresos de un usuario.
+
+Lo que falta:
+
+- El criterio "El progreso se muestra en mi perfil".
+
+### H8.1 - Validación de obras (parcialmente completada, no planificada)
+
+Esta historia no estaba prevista para el sprint, pero la H1.3 la necesita para que las obras puedan validarse.
+
+Lo que ya funciona:
+
+- Los roles de usuario y moderador.
+- La pantalla de revisión de obras pendientes.
+- Las acciones de aprobar y rechazar obras.
+
+Lo que falta:
+
+- El criterio "Puedo escribir una justificación".
+- El criterio "El autor recibe una notificación".
+
+### H1.10 - Estadísticas de actividad
+
+Todavía no se cumple ninguno de sus criterios. Lo único disponible es la estructura de progreso y el endpoint que recupera todos los progresos de un usuario, que servirán de base para los cálculos.
+
+Queda pendiente:
+
+- Calcular el número de películas vistas y de libros leídos.
+- Calcular las series y los videojuegos completados.
+- Obtener los géneros favoritos.
+- Filtrar las estadísticas por periodo temporal.
+- Diseñar el panel visual de estadísticas.
+
+### Mejoras técnicas y de usabilidad
+
+No se ha podido avanzar en la búsqueda al pulsar Intro, en mostrar obras antes de buscar, en los géneros dentro de las fichas, en las valoraciones con estrellas visuales, en el avatar de acceso rápido, en el logotipo ni en la optimización de rendimiento y la compatibilidad móvil.
+
+### Ampliación automática del catálogo
+
+No se ha implementado la importación desde APIs externas. El catálogo solo ha crecido de forma manual, con nuevos autores y obras para poder mostrar las funcionalidades desarrolladas.
 
 ## Incidencias encontradas
 
-Las incidencias más relevantes fueron errores en los constructores de las entidades al ampliar el modelo, ajustes en la persistencia de PostgreSQL al añadir la columna de progreso y problemas de sincronización entre frontend y backend al guardar y cargar el progreso. También hubo fallos puntuales en la base de datos, en la validación de obras y en la gestión de listas. Todas se corrigieron durante el sprint.
+### Errores en las entidades y la persistencia
 
----
+Al ampliar el modelo aparecieron errores en los constructores de las entidades y fue necesario ajustar la persistencia en PostgreSQL al añadir la nueva columna de progreso.
 
-## Conclusión de la Sprint Review
+### Sincronización entre frontend y backend
 
-El Sprint 3 deja el producto con una capa social (listas públicas y compartir), perfiles personalizables, fichas de creador completas y un seguimiento de progreso que ya funciona. Todas las historias que hemos cerrado por completo son de tamaño Pequeño o Mediano, mientras que las Grandes (H1.3, H1.8 y H1.10) han quedado incompletas o parciales. Para el Sprint 4 queda cerrar la edición de obras, mostrar el progreso en el perfil, completar el flujo de validación de la H8.1 y desarrollar las estadísticas de la H1.10.
+Hubo problemas de sincronización al guardar y cargar el progreso de una obra.
+
+### Otras incidencias
+
+También se corrigieron fallos puntuales en la base de datos, en la validación de obras y en la gestión de listas.
+
+Todas las incidencias se resolvieron dentro del sprint.
+
+## Conclusión
+
+El Sprint 3 deja el producto con una capa social (listas públicas y compartir), perfiles personalizables, fichas de creador completas y un seguimiento de progreso que ya funciona. Todas las historias cerradas por completo son de tamaño Pequeño o Mediano, mientras que las Grandes (H1.3, H1.8 y H1.10) han quedado parciales o sin terminar. Para el Sprint 4 queda cerrar la edición de obras, mostrar el progreso en el perfil, completar el flujo de validación de la H8.1 y desarrollar las estadísticas de la H1.10.
