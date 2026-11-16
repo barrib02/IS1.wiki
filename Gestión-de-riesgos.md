@@ -1,14 +1,151 @@
-## Gestión de Riesgos
+# Gestión de Riesgos
 
-| ID | Riesgo | Probabilidad | Impacto | Medidas Preventivas | Plan de Contingencia |
-|----|---------|--------------|----------|---------------------|----------------------|
-| R1 | Retrasos en el desarrollo de funcionalidades asignadas | Media | Alta | Planificación detallada del sprint y seguimiento continuo | Reasignar tareas entre los miembros del equipo |
-| R2 | Problemas de integración entre frontend y backend | Media | Alta | Definir claramente los endpoints y probar la API periódicamente | Realizar sesiones de integración y corrección conjunta |
-| R3 | Pérdida de código o conflictos en Git | Media | Alta | Uso correcto de ramas, commits frecuentes y repositorio remoto | Restaurar versiones estables desde GitHub |
-| R4 | Fallos en la conexión con PostgreSQL | Alta | Alta | Validar la configuración y realizar pruebas tempranas de persistencia | Restaurar configuración previa o utilizar una base de datos temporal |
-| R5 | Errores en el modelo de datos | Baja | Alta | Revisar el diseño de entidades antes de implementarlas | Realizar migraciones y correcciones de la base de datos |
-| R6 | Baja cobertura de pruebas | Media | Media | Desarrollar casos de prueba para funcionalidades críticas | Corregir incidencias detectadas antes de la entrega |
-| R7 | Ausencia temporal de algún miembro del equipo | Baja | Alta | Compartir documentación y avances de forma continua | Redistribuir las tareas pendientes |
-| R8 | Rendimiento insuficiente en las búsquedas | Baja | Media | Optimizar consultas y utilizar índices en PostgreSQL | Revisar y mejorar las consultas más costosas |
-| R9 | Errores en la gestión de estados, valoraciones o reseñas | Media | Media | Validar datos y controlar permisos de acceso | Corregir inconsistencias detectadas en los registros |
-| R10 | Incumplimiento de requisitos funcionales | Baja | Alta | Revisiones periódicas de los requisitos del proyecto | Priorizar la implementación de requisitos obligatorios |
+## 1. Introducción
+
+En cualquier proyecto pueden surgir imprevistos que compliquen el trabajo: retrasos, fallos técnicos, compañeros que no pueden trabajar con normalidad, etc. La gestión de riesgos consiste en pensar en ellos antes de que ocurran, decidir cuáles son los más importantes y tener claro qué hacer para evitarlos o, si pasan igualmente, para que afecten lo menos posible. Nuestro enfoque es preventivo: no esperamos a que algo falle para reaccionar.
+
+Este documento sigue la estructura de un plan de Reducción, Supervisión y Gestión del Riesgo (RSGR). Para cada riesgo explicamos tres cosas:
+
+- **Reducción:** qué hacemos para que el riesgo no llegue a ocurrir y qué alternativas dejamos preparadas.
+- **Supervisión:** cómo comprobamos si el riesgo se está haciendo realidad y si las medidas de reducción se están aplicando y funcionan.
+- **Gestión:** qué hacemos si el riesgo ocurre finalmente.
+
+Al ser un proyecto académico, nos centramos en dos tipos de riesgos:
+
+- **Del proyecto:** planificación, reparto de tareas, disponibilidad del equipo y cumplimiento de requisitos.
+- **Técnicos:** diseño de los datos, base de datos, comunicación entre las partes de la aplicación y pruebas.
+
+No hemos tenido en cuenta los riesgos de negocio, como la competencia o las ventas, porque no encajan con el contexto del proyecto.
+
+La lista empezó con 10 riesgos. Tras tres sprints la hemos revisado con lo que nos ha pasado de verdad: hemos subido la probabilidad de los riesgos que se han repetido, hemos bajado la de los que hemos controlado y hemos añadido dos nuevos que no habíamos previsto.
+
+## 2. Priorización de riesgos del proyecto
+
+Para cada riesgo estimamos la **probabilidad** de que ocurra y el **impacto** que tendría, en tres niveles: baja (1), media (2) y alta (3). Multiplicando ambos valores obtenemos la **gravedad**: 9 es crítica, 6 es alta, 3 o 4 es media y 1 o 2 es baja. No podemos vigilar todo con la misma intensidad, así que concentramos el esfuerzo en los más graves, que además son los que más han afectado a nuestros sprints.
+
+| ID | Riesgo | Tipo | Probabilidad | Impacto | Gravedad |
+|----|--------|------|--------------|---------|----------|
+| R1 | Retrasos y sobrecarga del sprint | Proyecto | Alta | Alta | 9 (Crítica) |
+| R4 | Fallos en la base de datos | Técnico | Alta | Alta | 9 (Crítica) |
+| R7 | Un miembro no puede trabajar con normalidad | Proyecto | Alta | Alta | 9 (Crítica) |
+| R2 | Problemas al unir la parte visual con el servidor | Técnico | Media | Alta | 6 (Alta) |
+| R5 | Errores en el diseño de los datos | Técnico | Media | Alta | 6 (Alta) |
+| R10 | Criterios de aceptación sin cumplir | Proyecto | Media | Alta | 6 (Alta) |
+| R11 | Dependencias entre historias sin detectar | Proyecto | Alta | Media | 6 (Alta) |
+| R6 | Pocas pruebas | Técnico | Media | Media | 4 (Media) |
+| R8 | Rendimiento insuficiente | Técnico | Media | Media | 4 (Media) |
+| R9 | Errores en estados, valoraciones, reseñas y progreso | Técnico | Media | Media | 4 (Media) |
+| R12 | Errores en permisos y privacidad | Técnico | Baja | Alta | 3 (Media) |
+| R3 | Pérdida de código o conflictos al compartirlo | Proyecto | Baja | Alta | 3 (Media) |
+
+## 3. Reducción, supervisión y gestión del riesgo
+
+Los riesgos aparecen ordenados de mayor a menor gravedad.
+
+### 3.1. R1 - Retrasos y sobrecarga del sprint
+
+Es el riesgo que más se ha repetido. En el Sprint 1 no terminamos la gestión de estados, en el Sprint 2 quedaron sin hacer varias mejoras de interfaz y en el Sprint 3 las tres historias más grandes (H1.3, H1.8 y H1.10) quedaron incompletas, después de comprometernos con mucho más trabajo del que el equipo podía asumir.
+
+- **Reducción.** Ajustar la carga a la capacidad real del equipo, dividir las historias grandes en partes más pequeñas que se puedan cerrar por separado, planificar el sprint entero con hitos intermedios y dar prioridad a las historias más importantes.
+- **Supervisión.** En cada daily comparamos el avance con lo planificado, y a mitad de sprint hacemos una revisión más completa.
+- **Gestión.** Repartir de nuevo las tareas entre los miembros y dejar para el siguiente sprint las historias menos prioritarias.
+
+### 3.2. R4 - Fallos en la base de datos
+
+En el Sprint 1, configurarla y conectarla con el resto de la aplicación llevó más tiempo del previsto. En el Sprint 3 volvimos a tener que ajustar cómo se guardaban los datos al añadir el progreso.
+
+- **Reducción.** Probar que los datos se guardan bien cada vez que cambia su estructura, comprobar la configuración y dejar anotados los cambios.
+- **Supervisión.** Tras cada cambio, comprobar que la aplicación arranca y que se pueden guardar y consultar datos.
+- **Gestión.** Volver a la configuración anterior o trabajar temporalmente con una base de datos local con datos de prueba.
+
+### 3.3. R7 - Un miembro no puede trabajar con normalidad
+
+Lo hemos subido de probabilidad baja a alta. En los sprints 2 y 3 un compañero se quedó sin ordenador operativo, y su trabajo (interfaz, rendimiento y diseño) quedó sin hacer y sin reasignar.
+
+- **Reducción.** Acordar de antemano una alternativa (equipo compartido, ordenadores de la universidad o un entorno en la nube), mantener la documentación al día y compartir el conocimiento técnico para que nadie sea imprescindible.
+- **Supervisión.** Preguntar en cada daily si alguien tiene problemas de recursos.
+- **Gestión.** Reasignar sus tareas desde el primer día, trabajar en pareja y, si no puede programar, darle tareas alternativas como documentación, pruebas o diseño.
+
+### 3.4. R2 - Problemas al unir la parte visual con el servidor
+
+Ocurrió en el Sprint 2 al conectar estados, valoraciones y reseñas, y en el Sprint 3 con el progreso, que a veces no se guardaba o no se cargaba bien. Se agravó porque cada persona trabajó por su cuenta varios días antes de juntar su parte.
+
+- **Reducción.** Acordar cómo se van a comunicar ambas partes antes de programar, probar esa comunicación con frecuencia y juntar el trabajo poco a poco durante todo el sprint.
+- **Supervisión.** Sesión de integración a mitad de sprint y pruebas manuales.
+- **Gestión.** Sentarse juntos quien ha hecho la parte del servidor y quien ha hecho la parte visual para encontrar y corregir el fallo.
+
+### 3.5. R5 - Errores en el diseño de los datos
+
+Lo hemos subido de baja a media. En el Sprint 1 vimos que el estado de una obra (por ejemplo, "visto" o "quiero ver") no podía ser único, sino distinto para cada usuario, y hubo que rehacer parte del trabajo. En el Sprint 3, el progreso y la validación de obras también obligaron a modificar el diseño.
+
+- **Reducción.** Revisar entre todos cómo se van a organizar los datos antes de programar, tener en cuenta que la información personal depende de la relación entre cada usuario y cada obra, y pensar en posibles ampliaciones.
+- **Supervisión.** Revisar el diseño de los datos en la planificación de cada sprint.
+- **Gestión.** Corregir el diseño y adaptar los datos existentes, limitando el cambio a lo afectado.
+
+### 3.6. R10 - Criterios de aceptación sin cumplir
+
+En el Sprint 3 detectamos tarde que faltaban criterios en las historias H1.3, H1.8 y H8.1, cuando ya quedaba poco margen.
+
+- **Reducción.** Tener una lista de comprobación por historia con todos sus criterios.
+- **Supervisión.** Revisar esos criterios en cada daily, no solo al final.
+- **Gestión.** Terminar los criterios pendientes antes de empezar historias nuevas.
+
+### 3.7. R11 - Dependencias entre historias sin detectar
+
+Es un riesgo nuevo. Subir una obra (H1.3) necesita la validación por parte de un moderador (H8.1), que no estaba planificada, y las estadísticas (H1.10) dependen de que el registro de progreso (H1.8) esté terminado.
+
+- **Reducción.** Anotar al planificar qué historias necesita cada una y ordenar el trabajo en consecuencia.
+- **Supervisión.** Revisar las dependencias a mitad de sprint.
+- **Gestión.** Replanificar y hacer hueco para el trabajo no previsto.
+
+### 3.8. R6 - Pocas pruebas
+
+En el Sprint 2 no reservamos tiempo para pruebas y la cobertura quedó baja. En el Sprint 3 lo corregimos probando el código existente y las funcionalidades nuevas, aunque las pruebas que comprueban que todas las partes funcionan juntas siguen siendo escasas.
+
+- **Reducción.** Incluir las pruebas como parte del trabajo de cada historia y no darla por terminada sin ellas.
+- **Supervisión.** Comprobar que cada historia tiene pruebas antes de cerrarla.
+- **Gestión.** Reservar tiempo antes de la entrega para completarlas y corregir los fallos que aparezcan.
+
+### 3.9. R8 - Rendimiento insuficiente
+
+En el Sprint 2 mejoramos las consultas del buscador, pero la optimización prevista para el Sprint 3 no se hizo. Además, el catálogo crecerá con la importación automática de obras y la aplicación puede volverse lenta.
+
+- **Reducción.** Optimizar las consultas, evitar las innecesarias y probar con un catálogo más grande.
+- **Supervisión.** Medir cuánto tardan en cargar las búsquedas.
+- **Gestión.** Revisar las consultas más lentas y mostrar los resultados por páginas.
+
+### 3.10. R9 - Errores en estados, valoraciones, reseñas y progreso
+
+Estas funcionalidades han dado varios problemas al relacionarse con otras partes de la aplicación y al sincronizar los datos.
+
+- **Reducción.** Validar los datos que introduce el usuario y controlar los permisos para que cada persona solo pueda modificar lo suyo (H1.12 y H1.13).
+- **Supervisión.** Pruebas funcionales de cada una de ellas.
+- **Gestión.** Corregir los datos erróneos directamente en los registros afectados.
+
+### 3.11. R12 - Errores en permisos y privacidad
+
+Es un riesgo nuevo. En el Sprint 3 hubo incidencias con los roles de usuario y moderador, y la plataforma maneja listas públicas y privadas (H7.5 y H5.4) y perfiles con distintos niveles de privacidad (H5.3). Un fallo podría mostrar contenido a quien no debe verlo.
+
+- **Reducción.** Probar los permisos en distintas situaciones, comprobando que quien no está autorizado no accede a contenido restringido.
+- **Supervisión.** Incluir pruebas de permisos en las pruebas funcionales.
+- **Gestión.** Bloquear el acceso a la funcionalidad afectada hasta corregirla.
+
+### 3.12. R3 - Pérdida de código o conflictos al compartirlo
+
+Cuando varias personas modifican el mismo código pueden aparecer conflictos o perderse cambios. En el Sprint 2 se resolvieron sin problemas y desde entonces trabajamos mejor, por eso hemos bajado su probabilidad.
+
+- **Reducción.** Trabajar cada funcionalidad en su propia rama, guardar cambios con frecuencia y subirlos al repositorio compartido.
+- **Supervisión.** Revisar el estado de las ramas en los daily.
+- **Gestión.** Recuperar la última versión estable del repositorio y resolver los conflictos entre dos personas.
+
+## 4. Planificación temporal
+
+La supervisión es continua:
+
+- **En cada daily:** repasamos los riesgos más graves (R1, R4, R7 y R10).
+- **A mitad de sprint:** hacemos una sesión de integración y revisamos las dependencias entre historias y los criterios de aceptación.
+- **Al cerrar el sprint:** en la review y la retrospectiva volvemos a valorar la probabilidad y el impacto de cada riesgo.
+
+## 5. Resumen
+
+Los riesgos que más han afectado al proyecto son la sobrecarga de los sprints, los problemas con la base de datos y la falta de disponibilidad de algún miembro. Las medidas que más nos ayudarán son dividir las historias grandes, juntar el trabajo pronto y tener acordado un plan para cuando alguien no pueda trabajar.
