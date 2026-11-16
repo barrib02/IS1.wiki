@@ -225,3 +225,43 @@
 7. Preparar la demostración y documentación de las funcionalidades implementadas para la Sprint Review.
 8. Queda acabar el criterio de aceptación de la historia 1.3, "Puedo editar información enviada".
 9. Queda acabar el criterio de aceptación de la historia 8.1, "Puedo escribir una justificación" y "El autor recibe una notificación".
+
+# 14/11/2026
+
+## ¿Qué hemos hecho?
+
+1. Hemos completado la funcionalidad de registro de progreso de usuario sobre las obras.
+2. Hemos ampliado la entidad de relación usuario\-obra para almacenar información de progreso.
+3. Hemos añadido persistencia del progreso en la base de datos mediante una nueva columna específica.
+4. Hemos implementado los métodos de servicio necesarios para guardar y consultar el progreso de una obra.
+5. Hemos desarrollado endpoints REST para actualizar y recuperar el progreso asociado a un usuario y una obra.
+6. Hemos integrado la funcionalidad de progreso dentro de la ficha individual de cada obra.
+7. Hemos añadido un campo específico para introducir el progreso desde la interfaz de usuario.
+8. Hemos implementado la carga automática del progreso previamente guardado al acceder a una obra.
+9. Hemos desarrollado la actualización dinámica de las etiquetas de progreso según el tipo de contenido.
+10. Hemos añadido textos específicos para libros (páginas leídas), series (episodios vistos), videojuegos (porcentaje completado) y películas (porcentaje visto).
+11. Hemos incorporado placeholders adaptados a cada tipo de obra para mejorar la experiencia de usuario.
+12. Hemos implementado la recuperación de todos los progresos asociados a un usuario.
+13. Hemos desarrollado un endpoint para consultar el conjunto de progresos de un usuario.
+14. Hemos realizado pruebas funcionales completas del sistema de progreso.
+15. Hemos validado el correcto almacenamiento y recuperación de datos desde PostgreSQL.
+16. Hemos corregido incidencias relacionadas con constructores, persistencia y sincronización entre frontend y backend.
+
+## ¿Qué vamos a hacer?
+
+1. Mostrar el progreso de las obras dentro del perfil de usuario.
+2. Desarrollar la visualización agregada de los progresos registrados.
+3. Implementar la historia de usuario H1.10 \- Estadísticas de actividad.
+4. Calcular el número de libros completados por usuario.
+5. Calcular el número de películas vistas por usuario.
+6. Calcular el número de series completadas por usuario.
+7. Calcular el número de videojuegos completados por usuario.
+8. Implementar la obtención de géneros favoritos en función de la actividad registrada.
+9. Crear los endpoints necesarios para consultar estadísticas personalizadas.
+10. Diseñar el panel visual de estadísticas dentro del perfil de usuario.
+11. Realizar pruebas funcionales y de integración sobre las estadísticas generadas.
+12. Revisar posibles mejoras de usabilidad en la interfaz de perfil y seguimiento de progreso.
+13. Resolver incidencias detectadas durante la implementación de progreso y estadísticas.
+14. Preparar la demostración de las nuevas funcionalidades para la Sprint Review.
+
+
