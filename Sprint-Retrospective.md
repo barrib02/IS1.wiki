@@ -60,7 +60,7 @@ Realizar pruebas más frecuentes entre backend y base de datos para detectar inc
 
 ## Conclusión
 El Sprint puede considerarse positivo, ya que se han completado los elementos fundamentales de la infraestructura técnica y se dispone de una base estable sobre la que seguir construyendo la aplicación. La principal incidencia detectada fue el diseño inicial del sistema de estados, que obligó a replantear parte del trabajo realizado. Sin embargo, se identificó una solución adecuada mediante la creación de la entidad EstadoObraUsuario, cuya implementación se continuará durante el próximo Sprint. El equipo finaliza el Sprint con una mejor comprensión del dominio del problema y con una arquitectura más preparada para soportar las funcionalidades futuras.
-# Sprint 2 - Retrospectiva del equipo
+# Sprint 2
 
 ## ¿Qué ha ido bien?
 
@@ -139,4 +139,109 @@ Fomentar que los miembros del equipo expliquen soluciones y problemas encontrado
 ## Conclusión
 
 El Sprint 2 ha mostrado una evolución positiva en la forma de trabajar del equipo. La colaboración, la integración de código y la autonomía de los miembros han mejorado respecto al Sprint anterior, permitiendo completar la mayor parte de los objetivos previstos. Aunque todavía existen aspectos mejorables relacionados con la planificación, las dependencias entre tareas y la comunicación de bloqueos, el equipo ha demostrado una buena capacidad de adaptación y resolución de problemas. La experiencia adquirida durante este Sprint permitirá afrontar los siguientes ciclos de desarrollo con una organización más eficiente y una mejor coordinación entre sus integrantes.
+
+# Sprint 3 - Retrospectiva del equipo
+
+## ¿Qué ha ido bien?
+
+**Seguimiento de las acciones del Sprint 2**
+
+Pusimos en práctica lo que nos habíamos propuesto en la retrospectiva anterior.
+
+- Al empezar el sprint creamos las pruebas unitarias de todo el código existente, corrigiendo la carencia que detectamos en el Sprint 2.
+- Después fuimos probando cada funcionalidad nueva antes de darla por terminada.
+- Revisamos las historias de usuario y la gestión de riesgos de cara a la revisión de calidad.
+
+**Cierre ordenado del sprint**
+
+Los últimos días los dedicamos a cerrar el trabajo en lugar de abrir cosas nuevas.
+
+- Nos centramos en la integración, las pruebas manuales y la preparación de la demo.
+- Las personas 1 y 2 terminaron todas las historias que tenían asignadas.
+
+**Apoyo dentro del equipo**
+
+Aun con las dificultades, el equipo se apoyó para sacar el sprint adelante.
+
+- La Persona 5 no pudo programar, pero se encargó de la documentación y ayudó a sus compañeros en varias sesiones de trabajo.
+- El resto del equipo mantuvo el ritmo y se repartió la carga para compensar.
+
+**Daily scrum útiles**
+
+- Los daily recogen con claridad lo que hicimos y lo que íbamos a hacer.
+- Nos han servido de base para preparar este cierre.
+
+## ¿Qué no ha ido tan bien?
+
+**Un equipo no disponible, otra vez**
+
+Es el segundo sprint seguido en el que un miembro se queda sin portátil operativo.
+
+- Seguimos sin un plan de contingencia para estos casos.
+- Todo el trabajo de la Persona 5 (UX, rendimiento y diseño) se quedó sin hacer y no lo reasignamos a nadie.
+
+**Historias grandes sin dividir**
+
+Las tres historias de tamaño Grande que planificamos (H1.3, H1.8 y H1.10) no se cerraron por completo.
+
+- Las personas 3 y 4 acabaron cargando con las historias más pesadas.
+- Las únicas historias que cerramos del todo fueron Pequeñas o Medianas.
+
+**Dependencias no identificadas**
+
+La H1.3 necesita que exista la validación de obras, así que tuvimos que empezar la H8.1, que no estaba planificada.
+
+- Esto consumió tiempo de la Persona 4.
+- Es justo el tipo de fallo que queríamos evitar con la revisión de dependencias que nos marcamos en el Sprint 2.
+
+**Sprint sobredimensionado y con poca planificación**
+
+Nos comprometimos con más trabajo del que el equipo podía asumir.
+
+- Planificamos 10 historias, 8 mejoras técnicas y la importación del catálogo, con una persona que no podía desarrollar.
+- El cronograma solo cubría la primera semana, sin hitos de integración ni de revisión de criterios de aceptación.
+- La H1.10 dependía de la H1.8 y quedó para los últimos días.
+
+**Seguimiento irregular**
+
+- Los criterios pendientes de la H1.3 y la H8.1 los detectamos tarde, casi al final del sprint.
+- No hay registro de daily entre el 9 y el 13 de noviembre.
+
+## ¿Qué hemos aprendido?
+
+- Una historia Grande tiene que dividirse en entregables más pequeños para poder cerrarla dentro del sprint.
+- Antes de comprometer una historia hay que revisar de cuáles depende, como nos ha pasado con la subida de obras y la validación.
+- Un problema que se repite necesita un plan concreto, no basta con anotarlo en la retrospectiva.
+- Es mucho más barato detectar un criterio de aceptación pendiente cada pocos días que descubrirlo el último día.
+- Si el trabajo de una persona depende de que los demás terminen la integración, se queda bloqueado casi por completo.
+
+## Acciones de mejora para el próximo Sprint
+
+**1. Plan de contingencia de equipos**
+
+Acordar una alternativa por si alguien se queda sin portátil (equipo compartido, ordenadores de la universidad o un entorno en la nube) y reasignar sus tareas desde el primer día.
+
+**2. Dividir las historias Grandes**
+
+Separar las historias grandes en entregables más pequeños. Por ejemplo, la H1.10 puede dividirse en contadores, géneros favoritos, filtro temporal y panel visual.
+
+**3. Revisar las dependencias al planificar**
+
+Anotar en cada historia cuáles necesita para poder hacerse y reservar tiempo para el trabajo pendiente de la H8.1.
+
+**4. Cronograma completo con hitos**
+
+Planificar todo el sprint, no solo la primera semana, con un punto de integración a mitad y una revisión de los criterios de aceptación en cada daily.
+
+**5. Cerrar primero lo pendiente**
+
+Terminar la edición de la H1.3, el progreso en el perfil de la H1.8 y la justificación y la notificación de la H8.1 antes de empezar historias nuevas.
+
+**6. Ajustar el compromiso**
+
+Adaptar la carga del sprint a la capacidad real del equipo y repartir mejor las historias Grandes.
+
+## Conclusión
+
+Como equipo hemos mejorado en pruebas, en el cierre del sprint y en el apoyo mutuo, y hemos entregado la mayoría de las historias planificadas. Lo que más nos toca trabajar es la contingencia ante imprevistos personales, que ya se repite desde el Sprint 2, la división de historias grandes y la identificación de dependencias antes de comprometer el sprint. Con estas acciones afrontamos el Sprint 4 con una planificación más realista.
 
