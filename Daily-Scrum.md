@@ -120,7 +120,7 @@
 ## ¿Qué vamos a hacer?
 1. Vamos a añadir un enlace a "Mi perfil" en la navegación (`search.html` y `work.html`).
 
-# 27/20/2026
+# 27/10/2026
 
 ## ¿Qué hemos hecho?
 
