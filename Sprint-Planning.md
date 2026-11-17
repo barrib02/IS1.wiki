@@ -1,11 +1,6 @@
 # Sprint 4 - Planificación
 
-<br>
-
 ## Objetivo del Sprint
-
-<br>
-
 Completar las funcionalidades clave pendientes de la plataforma para llegar a la entrega final con una aplicación sólida, social y bien integrada, permitiendo a los usuarios:
 
 - Completar la gestión de estados y estadísticas personales.
@@ -16,149 +11,58 @@ Completar las funcionalidades clave pendientes de la plataforma para llegar a la
 - Disponer de herramientas básicas de moderación y gestión de comunidad.
 - Mejorar la experiencia global de uso y preparación para la defensa del proyecto.
 
-<br>
-
----
-
-<br>
-
 # Historias de Usuario Incluidas
 
-<br>
-
 ## H1.1 - Estados de las obras
-
-<br>
-
 **Como usuario, quiero marcar una obra con un estado básico (quiero ver o leer / visto o leído) para organizar el contenido.**
-
-<br>
-
 ### Criterios de aceptación
-
-<br>
-
 - Puedo cambiar el estado del contenido en cualquier momento.
 - El estado del contenido se refleja en mi perfil y en mis listas.
 - El estado es diferente según el tipo de obra.
 
-<br>
-
----
-
-<br>
-
 ## H1.3 - Editar obra enviada
-
-<br>
-
 **Como autor, quiero poder modificar una obra enviada para corregir o ampliar su información.**
 
-<br>
-
 ### Criterios de aceptación
-
-<br>
-
 - Puedo editar la información enviada.
 - Los cambios se guardan correctamente.
 - La obra vuelve a estado pendiente si ha sido modificada.
 - Puedo consultar nuevamente el estado de validación.
-
-<br>
-
 ---
-
-<br>
-
 ## H1.10 - Estadísticas de actividad
-
-<br>
-
 **Como usuario, quiero consultar estadísticas de mi actividad para conocer mis hábitos de consumo cultural.**
 
-<br>
-
 ### Criterios de aceptación
-
-<br>
-
 - Puedo ver el número de películas vistas.
 - Puedo ver el número de libros leídos.
 - Puedo consultar mis géneros favoritos.
 - Puedo filtrar estadísticas por periodo temporal.
-
-<br>
-
 ---
-
-<br>
-
 ## H1.11 - Exportación de datos
-
-<br>
-
 **Como usuario, quiero exportar mis datos personales para conservar una copia de mi actividad.**
-
-<br>
-
 ### Criterios de aceptación
-
-<br>
-
 - Puedo exportar listas.
 - Puedo exportar valoraciones.
 - Puedo exportar reseñas.
 - El archivo se descarga correctamente.
-
-<br>
-
 ---
-
-<br>
-
 ## H2.4 - Obras similares
-
-<br>
-
 **Como usuario, quiero descubrir obras similares a una que me gusta para ampliar mis opciones de consumo.**
 
-<br>
-
 ### Criterios de aceptación
-
-<br>
-
 - La ficha muestra obras relacionadas.
 - Las recomendaciones siguen criterios de similitud.
 - Puedo acceder a las fichas de las obras sugeridas.
 - Se muestran al menos cinco recomendaciones.
-
-<br>
-
 ---
-
-<br>
-
 ## H3.3 - Creadores relacionados
-
-<br>
-
 **Como usuario, quiero navegar entre creadores relacionados para descubrir colaboraciones y conexiones.**
 
-<br>
-
 ### Criterios de aceptación
-
-<br>
-
 - Las fichas muestran colaboradores frecuentes.
 - Puedo acceder a sus perfiles mediante enlaces.
 - Se indican los proyectos compartidos.
 - Los enlaces funcionan correctamente.
-
-<br>
-
 ---
 
 <br>
