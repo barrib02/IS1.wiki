@@ -1,3 +1,32 @@
+# 18/11/2026
+
+## ¿Qué hemos hecho?
+
+- Hemos creado una hoja de estilos común (`shelfie.css`) y un script compartido (`shelfie.js`) para unificar el diseño de la aplicación.
+- Hemos diseñado el logotipo de Shelfie y lo hemos añadido a la barra de navegación y como icono de la pestaña.
+- Hemos creado una barra de navegación común con enlaces al buscador y a las listas públicas.
+- Hemos añadido un avatar de acceso rápido al perfil, con la foto del usuario o su inicial, y un botón de iniciar sesión cuando no hay sesión.
+- Hemos mejorado el buscador: ahora busca al pulsar Intro, filtra al cambiar el tipo de obra y muestra las obras más recientes antes de buscar.
+- Hemos corregido el buscador, que usaba una variable sin declarar y daba error al pedir sugerencias.
+- Hemos añadido el endpoint `/explorar` para mostrar obras antes de buscar.
+- Hemos mostrado los géneros y el año de la obra en la ficha técnica.
+- Hemos sustituido el campo numérico de la valoración por 5 estrellas clicables.
+- Hemos corregido que al guardar la valoración y la reseña se creaban registros duplicados: ahora se editan los existentes.
+- Hemos escapado los textos que se muestran en el HTML para evitar la inyección de código.
+- Hemos reducido consultas y datos: la obra y sus géneros se cargan en una sola consulta, las búsquedas se limitan a 50 resultados y las sugerencias esperan 250 ms antes de pedirse.
+- Hemos hecho que la ficha de obra cargue estado, valoración, reseña, favoritos y listas en paralelo, y que el perfil se pida una sola vez.
+- Hemos adaptado el diseño a móvil con una rejilla de una columna y estrellas más grandes.
+- Hemos creado pruebas unitarias para `ObraService`.
+
+## ¿Qué vamos a hacer?
+
+- Vamos a probar todo desde la aplicación: búsqueda con Intro, obras recientes, géneros, estrellas, avatar y logo.
+- Vamos a añadir la barra común y el estilo a `lista.html`, `creador.html`, `publicas.html` y `perfil.html`.
+- Vamos a ejecutar las pruebas de rendimiento con Lighthouse y las herramientas de red del navegador.
+- Vamos a probar la compatibilidad móvil y comprobar la interfaz con y sin sesión.
+- Vamos a actualizar `SecurityConfig` para que `/sugerencias` y `/explorar` sean públicos.
+- Vamos a revisar que las obras pendientes o rechazadas no aparezcan en el buscador.
+- Vamos a preparar la demostración de las mejoras para la Sprint Review.
 # 14/11/2026
 
 ## ¿Qué hemos hecho?
