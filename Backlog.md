@@ -24,8 +24,7 @@
 La historia se considera de **tamaño pequeño** porque implementa una única funcionalidad, que es permitir al usuario asignar y modificar el estado de una obra. Su desarrollo implica operaciones sencillas de almacenamiento y visualización de datos, sin lógica de negocio compleja ni dependencias significativas con otros módulos.
 
 #### Prioridad 
-La historia tiene **prioridad alta** porque constituye una funcionalidad básica y fundamental para la gestión de obras dentro de la aplicación. La capacidad de marcar contenido como pendiente o completado es la base sobre la que se apoyan otras funcionalidades, como las listas personales, el seguimiento del progreso o las estadísticas de consumo. Sin esta característica, el usuario no puede organizar eficazmente su contenido, reduciendo significativamente el valor de la plataforma. Esta historia constituye un requisito esencial para que el sistema cumpla su prop
-osito principal de organización de contenido. 
+La historia tiene **prioridad alta** porque constituye una funcionalidad básica y fundamental para la gestión de obras dentro de la aplicación. La capacidad de marcar contenido como pendiente o completado es la base sobre la que se apoyan otras funcionalidades, como las listas personales, el seguimiento del progreso o las estadísticas de consumo. Sin esta característica, el usuario no puede organizar eficazmente su contenido, reduciendo significativamente el valor de la plataforma. Esta historia constituye un requisito esencial para que el sistema cumpla su propósito principal de organización de contenido. 
 
 ---
 
@@ -846,6 +845,35 @@ La historia se considera de **tamaño mediano** porque requiere registrar y recu
 
 La historia tiene **prioridad media** porque mejora el seguimiento personal de las obras y permite al usuario recordar sus interacciones recientes. Sin embargo, no es esencial para las funcionalidades básicas de búsqueda, valoración y organización de obras, que pueden utilizarse sin consultar un historial de actividad.
 
+### Historia 4.6
+
+**Como usuario, quiero elegir un nombre de usuario al crear mi perfil y poder modificarlo posteriormente para personalizar mi identidad dentro de la plataforma.**
+
+#### Criterios de aceptación
+
+- Puedo establecer un nombre de usuario durante el registro o la creación de mi perfil.
+- El sistema no permite nombres de usuario vacíos.
+- Cada nombre de usuario debe ser único dentro de la plataforma.
+- Puedo cambiar mi nombre de usuario desde la sección de perfil en cualquier momento.
+- El nuevo nombre de usuario se actualiza automáticamente en toda la aplicación.
+- Si el nombre de usuario elegido ya existe, el sistema muestra un mensaje de error indicando que no está disponible.
+
+#### Criterio INVEST
+
+- **I**: Esta historia es **independiente**, ya que la funcionalidad de asignar y modificar un nombre de usuario puede desarrollarse sin depender de otras historias de usuario.
+- **N**: El formato, longitud máxima, restricciones y visualización del nombre de usuario son aspectos **negociables** con el cliente y pueden ajustarse según sus necesidades.
+- **V**: Aporta **valor** al usuario porque le permite personalizar su perfil y ser identificado de forma única dentro de la comunidad, favoreciendo la interacción con otros usuarios.
+- **E**: La funcionalidad está claramente delimitada y puede **estimarse** con facilidad, ya que implica operaciones de almacenamiento, validación de unicidad y edición de datos de perfil.
+- **S**: Es una historia lo suficientemente **pequeña**, ya que se centra exclusivamente en la gestión del nombre de usuario sin incorporar funcionalidades adicionales complejas.
+- **T**: Puede **probarse** de forma objetiva verificando la creación, modificación, persistencia y validación de los nombres de usuario.
+
+#### Tamaño
+
+La historia se considera de **tamaño pequeño** porque implementa una funcionalidad concreta y acotada relacionada con los datos del perfil del usuario. Requiere almacenar un nuevo atributo, validar su unicidad y permitir su modificación posterior, sin necesidad de desarrollar lógica de negocio compleja.
+
+#### Prioridad
+
+La historia tiene **prioridad media-alta** porque mejora la experiencia de usuario y la personalización de la plataforma. Disponer de un identificador único facilita la participación en la comunidad, la creación de listas y la interacción entre usuarios, además de aportar una identidad propia dentro del sistema. Aunque la aplicación puede funcionar sin esta característica, su incorporación incrementa significativamente la usabilidad y la sensación de pertenencia de los usuarios.
 ---
 
 
