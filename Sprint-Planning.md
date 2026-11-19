@@ -1,6 +1,11 @@
 # Sprint 4 - Planificación
 
+<br>
+
 ## Objetivo del Sprint
+
+<br>
+
 Completar las funcionalidades clave pendientes de la plataforma para llegar a la entrega final con una aplicación sólida, social y bien integrada, permitiendo a los usuarios:
 
 - Completar la gestión de estados y estadísticas personales.
@@ -11,232 +16,553 @@ Completar las funcionalidades clave pendientes de la plataforma para llegar a la
 - Disponer de herramientas básicas de moderación y gestión de comunidad.
 - Mejorar la experiencia global de uso y preparación para la defensa del proyecto.
 
+<br>
+
+---
+
+<br>
+
 # Historias de Usuario Incluidas
 
+<br>
+
 ## H1.1 - Estados de las obras
+
+<br>
+
 **Como usuario, quiero marcar una obra con un estado básico (quiero ver o leer / visto o leído) para organizar el contenido.**
+
+<br>
+
 ### Criterios de aceptación
+
+<br>
+
 - Puedo cambiar el estado del contenido en cualquier momento.
 - El estado del contenido se refleja en mi perfil y en mis listas.
 - El estado es diferente según el tipo de obra.
 
+<br>
+
+---
+
+<br>
+
 ## H1.3 - Editar obra enviada
+
+<br>
+
 **Como autor, quiero poder modificar una obra enviada para corregir o ampliar su información.**
 
+<br>
+
 ### Criterios de aceptación
+
+<br>
+
 - Puedo editar la información enviada.
 - Los cambios se guardan correctamente.
 - La obra vuelve a estado pendiente si ha sido modificada.
 - Puedo consultar nuevamente el estado de validación.
+
+<br>
+
 ---
+
+<br>
+
 ## H1.10 - Estadísticas de actividad
+
+<br>
+
 **Como usuario, quiero consultar estadísticas de mi actividad para conocer mis hábitos de consumo cultural.**
 
+<br>
+
 ### Criterios de aceptación
+
+<br>
+
 - Puedo ver el número de películas vistas.
 - Puedo ver el número de libros leídos.
 - Puedo consultar mis géneros favoritos.
 - Puedo filtrar estadísticas por periodo temporal.
+
+<br>
+
 ---
+
+<br>
+
 ## H1.11 - Exportación de datos
+
+<br>
+
 **Como usuario, quiero exportar mis datos personales para conservar una copia de mi actividad.**
+
+<br>
+
 ### Criterios de aceptación
+
+<br>
+
 - Puedo exportar listas.
 - Puedo exportar valoraciones.
 - Puedo exportar reseñas.
 - El archivo se descarga correctamente.
+
+<br>
+
 ---
+
+<br>
+
 ## H2.4 - Obras similares
+
+<br>
+
 **Como usuario, quiero descubrir obras similares a una que me gusta para ampliar mis opciones de consumo.**
 
+<br>
+
 ### Criterios de aceptación
+
+<br>
+
 - La ficha muestra obras relacionadas.
 - Las recomendaciones siguen criterios de similitud.
 - Puedo acceder a las fichas de las obras sugeridas.
 - Se muestran al menos cinco recomendaciones.
+
+<br>
+
 ---
+
+<br>
+
 ## H3.3 - Creadores relacionados
+
+<br>
+
 **Como usuario, quiero navegar entre creadores relacionados para descubrir colaboraciones y conexiones.**
 
+<br>
+
 ### Criterios de aceptación
+
+<br>
+
 - Las fichas muestran colaboradores frecuentes.
 - Puedo acceder a sus perfiles mediante enlaces.
 - Se indican los proyectos compartidos.
 - Los enlaces funcionan correctamente.
+
+<br>
+
 ---
+
+<br>
+
 ## H4.5 - Historial de actividad
+
+<br>
+
 **Como usuario, quiero consultar mi historial de actividad reciente para recordar las acciones realizadas dentro de la plataforma.**
 
+<br>
+
 ### Criterios de aceptación
+
+<br>
+
 - Puedo consultar mi actividad reciente desde mi perfil.
 - Se muestran acciones sobre obras, valoraciones y reseñas.
 - Las actividades aparecen ordenadas cronológicamente.
 - Cada actividad indica la acción y la obra relacionada.
 - El historial permanece guardado.
+
+<br>
+
 ---
+
+<br>
+
 ## H7.1 - Seguir usuarios
+
+<br>
+
 **Como usuario, quiero seguir a otros usuarios para conocer su actividad.**
 
+<br>
+
 ### Criterios de aceptación
+
+<br>
+
 - Puedo seguir usuarios.
 - Puedo dejar de seguir usuarios.
 - Puedo consultar seguidores y seguidos.
 - El perfil muestra estas cifras.
+
+<br>
+
 ---
 
+<br>
+
 ## H7.3 - Comentarios en reseñas
+
+<br>
+
 **Como usuario, quiero comentar las reseñas de otros usuarios para intercambiar opiniones.**
 
+<br>
+
 ### Criterios de aceptación
+
+<br>
+
 - Puedo crear comentarios.
 - Puedo editarlos.
 - Puedo eliminarlos.
 - El autor recibe una notificación.
+
+<br>
+
 ---
+
+<br>
+
 ## H7.4 - Me gusta en reseñas
+
+<br>
+
 **Como usuario, quiero indicar que una reseña me ha gustado para reconocer el contenido útil.**
 
+<br>
+
 ### Criterios de aceptación
+
+<br>
+
 - Puedo dar un "me gusta".
 - Puedo retirarlo.
 - El contador se actualiza.
 - El autor recibe una notificación.
+
+<br>
+
 ---
 
+<br>
+
 ## H8.1 - Moderación de obras
+
+<br>
+
 **Como moderador, quiero revisar las obras enviadas por autores para garantizar la calidad del catálogo.**
 
+<br>
+
 ### Criterios de aceptación
+
+<br>
+
 - Puedo aprobar obras.
 - Puedo rechazar obras.
 - Puedo escribir una justificación.
 - El autor recibe una notificación.
+
+<br>
+
 ---
 
+<br>
+
 ## H8.2 - Reportar contenido
+
+<br>
+
 **Como usuario, quiero reportar contenido inapropiado para contribuir a una comunidad segura.**
 
+<br>
+
 ### Criterios de aceptación
+
+<br>
+
 - Puedo seleccionar un motivo.
 - El reporte queda registrado.
 - Los moderadores pueden revisarlo.
 - El sistema almacena su estado.
+
+<br>
+
 ---
 
+<br>
+
 ## H8.3 - Suspensión de usuarios
+
+<br>
+
 **Como administrador, quiero suspender usuarios que incumplen las normas para proteger la comunidad.**
 
+<br>
+
 ### Criterios de aceptación
+
+<br>
+
 - Puedo suspender una cuenta.
 - Puedo restaurarla.
 - Existe un historial de sanciones.
 - Las cuentas suspendidas no pueden iniciar sesión.
+
+<br>
+
 ---
 
+<br>
+
 # Reparto del Trabajo
+
+<br>
+
 ## Persona 1 - Estadísticas y exportación
 
+<br>
+
 ### Historias asignadas
+
+<br>
+
 - H1.10 Estadísticas.
 - H1.11 Exportar datos.
 
+<br>
+
 ### Tareas
+
+<br>
+
 #### Backend
+
+<br>
+
 - Endpoint de estadísticas.
 - Cálculo de géneros favoritos.
 - Filtro temporal.
 - Generación de archivo de exportación.
 
+<br>
+
 #### Frontend
+
+<br>
+
 - Panel de estadísticas.
 - Selector de periodo.
 - Botón de exportación.
 - Descarga de archivos.
+
+<br>
+
 ---
 
+<br>
+
 ## Persona 2 - Estados y actividad
+
+<br>
+
 ### Historias asignadas
+
+<br>
+
 - H1.1 Estados.
 - H4.5 Historial de actividad.
 
+<br>
+
 ### Tareas
 
+<br>
+
 #### Backend
+
+<br>
+
 - Persistencia de historial.
 - Registro automático de acciones.
 - Reflejar estado en listas y perfil.
 
+<br>
+
 #### Frontend
+
+<br>
+
 - Visualización de estados.
 - Historial cronológico.
 - Adaptación de textos según tipo de obra.
+
+<br>
+
 ---
+
+<br>
 
 ## Persona 3 - Contenido relacionado
 
+<br>
+
 ### Historias asignadas
+
+<br>
+
 - H2.4 Obras similares.
 - H3.3 Creadores relacionados.
 
+<br>
+
 ### Tareas
+
+<br>
+
 #### Backend
+
+<br>
+
 - Búsqueda de obras relacionadas.
 - Relaciones entre creadores.
 - Identificación de colaboraciones.
 
+<br>
+
 #### Frontend
+
+<br>
+
 - Carrusel de recomendaciones.
 - Apartado de colaboradores.
 - Enlaces entre creadores.
+
+<br>
+
 ---
 
+<br>
+
 ## Persona 4 - Funcionalidades sociales
+
+<br>
+
 ### Historias asignadas
+
+<br>
+
 - H7.1 Seguir usuarios.
 - H7.3 Comentarios.
 - H7.4 Me gusta en reseñas.
 
+<br>
+
 ### Tareas
 
+<br>
+
 #### Base de datos
+
+<br>
+
 - Seguimientos.
 - Comentarios.
 - Likes.
 
+<br>
+
 #### Backend
+
+<br>
+
 - Endpoints de seguimiento.
 - CRUD de comentarios.
 - Gestión de likes.
 
+<br>
+
 #### Frontend
+
+<br>
+
 - Botón seguir/dejar de seguir.
 - Sistema de comentarios.
 - Botón de me gusta.
+
+<br>
+
 ---
+
+<br>
+
 ## Persona 5 - Moderación y validación
+
+<br>
+
 ### Historias asignadas
+
+<br>
+
 - H1.3 Editar obra.
 - H8.1 Moderación.
 - H8.2 Reportes.
 - H8.3 Suspensión de usuarios.
 
+<br>
+
 ### Tareas
+
+<br>
+
 #### Backend
+
+<br>
+
 - Modificación de obras.
 - Justificación de validaciones.
 - Registro de reportes.
 - Gestión de sanciones.
 
+<br>
+
 #### Frontend
+
+<br>
+
 - Formulario de edición.
 - Panel de moderación.
 - Gestión de reportes.
 - Vista de sanciones.
+
+<br>
+
 ---
+
+<br>
+
 # Trabajo conjunto
 
+<br>
+
 ### Testing e integración
+
+<br>
+
 Todos los integrantes colaborarán en:
+
+<br>
+
 - Pruebas unitarias.
 - Pruebas de integración.
 - Corrección de errores.
@@ -245,31 +571,67 @@ Todos los integrantes colaborarán en:
 - Optimización de consultas.
 - Corrección de diseño responsive.
 - Preparación de la demo final.
+
+<br>
+
 ---
+
+<br>
+
 # Cronograma sugerido
+
+<br>
+
 ## Semana 1
+
+<br>
+
 ### Días 1-2
+
+<br>
+
 - Diseño de estadísticas.
 - Diseño del sistema de exportación.
 - Diseño de historial de actividad.
 - Diseño de seguimiento y comentarios.
 - Diseño de reportes y sanciones.
 
+<br>
+
 ### Días 3-5
+
+<br>
+
 - Desarrollo backend principal.
 - Desarrollo de entidades y repositorios.
 - Desarrollo de endpoints.
 - Pruebas iniciales.
+
+<br>
+
 ---
 
+<br>
+
 ## Semana 2
+
+<br>
+
 ### Días 6-8
+
+<br>
+
 - Desarrollo frontend.
 - Integración completa.
 - Ajustes de permisos.
 - Corrección de errores.
 
+<br>
+
 ### Días 9-10
+
+<br>
+
 - Testing completo.
 - Optimización de rendimiento.
 - Revisión de historias de usuario.
