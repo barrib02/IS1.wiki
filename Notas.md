@@ -1,3 +1,12 @@
+Sprint 4:
+- cambiar la foto de perfil y el banner a uno por defecto
+- poner los generos
+- comprobar los favoritos de libros del perfil (no funciona intercambiarlos de orden y empiez en el 2)
+- cambiar ala interfaz del perfil
+- poner foto en obras
+- para el momento en el que hagamos seguir a usuarios hay que poner nombre de usuario
+
+
 - Hay que marcar en el kanban las historias de este sprint en "en progreso"/"ready".
 - Hay que hacer pruebas unitarias al menos, pero también de caja blanca/negra (es un requisito de cara al proyecto).
 - Hay que buscar la API de obras para no meterlas manualmente todas. 
