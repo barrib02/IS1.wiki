@@ -199,7 +199,7 @@ Completar las funcionalidades más importantes pendientes relacionadas con estad
 - H3.3 Creadores relacionados.
 
 ### Tareas
-
+- Meter los géneros en la ficha técnica de la obra.
 #### Obras similares
 
 - Recomendaciones por género.
