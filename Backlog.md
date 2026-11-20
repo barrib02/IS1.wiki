@@ -874,6 +874,30 @@ La historia se considera de **tamaño pequeño** porque implementa una funcional
 #### Prioridad
 
 La historia tiene **prioridad media-alta** porque mejora la experiencia de usuario y la personalización de la plataforma. Disponer de un identificador único facilita la participación en la comunidad, la creación de listas y la interacción entre usuarios, además de aportar una identidad propia dentro del sistema. Aunque la aplicación puede funcionar sin esta característica, su incorporación incrementa significativamente la usabilidad y la sensación de pertenencia de los usuarios.
+
+### Historia 4.7
+**Como usuario, quiero poder eliminar mi perfil para que mis datos y mi cuenta desaparezcan de la plataforma cuando ya no quiera seguir utilizándola.**
+
+#### Criterios de aceptación
+- Puedo eliminar mi perfil desde la configuración de mi cuenta.
+- Antes de eliminar el perfil, el sistema me solicita una confirmación para evitar eliminaciones accidentales.
+- Al confirmar la eliminación, todos los datos asociados a mi perfil dejan de estar disponibles en la plataforma.
+- Una vez eliminado el perfil, no puedo iniciar sesión con esa cuenta.
+- El sistema informa correctamente de que la eliminación se ha realizado con éxito.
+
+#### Criterio INVEST
+- **I**: Esta historia es **independiente**, ya que puede desarrollarse sin depender de otras funcionalidades específicas del sistema.
+- **N**: Los detalles de la eliminación son **negociables**, por ejemplo, si la eliminación es inmediata o si existe un periodo de recuperación antes de borrar definitivamente la cuenta.
+- **V**: Aporta **valor** al usuario porque le permite mantener el control sobre sus datos personales y decidir cuándo dejar de utilizar la plataforma.
+- **E**: El alcance está claramente definido mediante los criterios de aceptación, por lo que el equipo puede **estimar** el esfuerzo requerido para su implementación.
+- **S**: Se centra en una única funcionalidad concreta: eliminar un perfil de usuario, por lo que es lo suficientemente **pequeña** para desarrollarse dentro de un sprint.
+- **T**: Los criterios de aceptación permiten comprobar de forma objetiva que la funcionalidad funciona correctamente, por lo que puede **probarse** fácilmente.
+
+#### Tamaño
+La historia se considera de **tamaño pequeño** porque implementa una única funcionalidad relacionada con la gestión de cuentas de usuario. Su desarrollo implica añadir una acción de eliminación, una confirmación de seguridad y la eliminación de los datos asociados al perfil.
+
+#### Prioridad
+La historia tiene **prioridad media-alta** porque permite al usuario ejercer control sobre su cuenta y sus datos personales, mejorando la confianza en la plataforma y facilitando el cumplimiento de buenas prácticas de gestión de datos. Aunque no es una funcionalidad esencial para el uso diario de la aplicación, resulta importante desde el punto de vista de la privacidad y la autonomía del usuario.
 ---
 
 
