@@ -1,3 +1,30 @@
+# 22/11/2026
+
+## ¿Qué hemos hecho?
+1. Hemos corregido la navegación desde los favoritos hacia las fichas de TMDB.
+2. Hemos adaptado la información devuelta por el sistema de favoritos para identificar las obras externas.
+3. Hemos comprobado que las películas de TMDB se abren correctamente desde las listas y los favoritos.
+4. Hemos revisado y corregido un error introducido en el código del perfil.
+5. Hemos verificado el funcionamiento de la integración con TMDB.
+
+## ¿Qué vamos a hacer?
+1. Comenzar con la integración de la siguiente API externa.
+2. Continuar con las tareas asignadas a la Persona 2.
+3. Realizar las pruebas necesarias para comprobar el funcionamiento de la nueva integración.
+
+# 21/11/2026
+
+## ¿Qué hemos hecho?
+1. Hemos continuado con la integración de TMDB para películas y series.
+2. Hemos revisado cómo se almacenan las obras externas en Neon, evitando guardar información innecesaria.
+3. Hemos corregido la identificación de las obras procedentes de TMDB.
+4. Hemos adaptado las listas para que las obras externas abran sus fichas completas.
+
+## ¿Qué vamos a hacer?
+1. Comprobar el funcionamiento de las obras externas desde los favoritos.
+2. Corregir los posibles problemas de navegación entre las distintas páginas.
+3. Continuar con las tareas de integración de APIs.
+
 # 18/11/2026
 
 ## ¿Qué hemos hecho?
