@@ -13,6 +13,10 @@ Sprint 4:
 https://developers.google.com/books/docs/v1/using?hl=es-419 
 (he encontrado esto)
 
+INFORME:
+- Ver si cambiaríamos el tamaño y el tiempo estimado de las historias de usuario despues de haberlas hecho (si)
+- Cuantas lineas de codigo tiene cada HU
+
 
 CLASE TEORÍA 27/10
 - Hay que hacer pruebas unitarias de todo el proyecto.
