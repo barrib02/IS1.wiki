@@ -1,3 +1,39 @@
+# 25/11/2026
+
+## ¿Qué hemos hecho?
+1. Hemos finalizado la integración de las APIs de TMDB, Google Books y RAWG.
+2. Hemos mejorado la búsqueda de obras y comprobado las posibles coincidencias antes de registrar nuevas obras.
+3. Hemos adaptado los estados de las obras según su tipo y su visualización en perfiles y listas.
+4. Hemos completado la historia de usuario 4.5 (Historial de actividad).
+5. Hemos implementado la historia de usuario 5.3 (Privacidad del perfil), dejando preparada la integración con el sistema de amigos.
+6. Hemos completado la historia de usuario 6.3 (Recuperación de contraseña).
+7. Hemos incorporado la validación de temporadas y episodios reales de las series.
+8. Hemos desarrollado y superado las pruebas unitarias y funcionales correspondientes.
+9. Hemos realizado una copia de seguridad de la base de datos principal y eliminado las obras manuales utilizadas durante las pruebas.
+10. Hemos actualizado y verificado el funcionamiento de la aplicación con la base de datos principal.
+
+## ¿Qué vamos a hacer?
+1. Continuar con el desarrollo de las tareas restantes del Sprint 4 por parte del resto del equipo.
+2. Integrar las funcionalidades sociales con las opciones de privacidad del perfil.
+3. Implementar la parte social de la aplicación para poder integrar el perfil público o exclusivo de amigos.
+3. Realizar la revisión conjunta de la aplicación cuando finalice el desarrollo del sprint.
+
+# 23/11/2026
+
+## ¿Qué hemos hecho?
+1. Hemos avanzado en la integración de las APIs de TMDB y Google Books para incorporar películas, series y libros a la aplicación.
+2. Hemos mejorado las fichas de las obras, incluyendo sus imágenes, información y plataformas disponibles.
+3. Hemos adaptado el almacenamiento de las obras externas para optimizar el espacio utilizado en la base de datos.
+4. Hemos creado una rama de pruebas en Neon para trabajar sin afectar a la base de datos principal.
+5. Hemos realizado pruebas de integración de las APIs con las funcionalidades existentes.
+
+## ¿Qué vamos a hacer?
+1. Finalizar la integración de las APIs, incluyendo RAWG para los videojuegos.
+2. Mejorar la búsqueda de obras y los estantes de recomendaciones.
+3. Revisar y limpiar las obras introducidas manualmente durante las pruebas.
+4. Continuar con el desarrollo de las historias de usuario asignadas al Sprint 4.
+
+
 # 22/11/2026
 
 ## ¿Qué hemos hecho?
