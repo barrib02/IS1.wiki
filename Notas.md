@@ -1,3 +1,6 @@
+- Las reseñas de otros usuarios no se pueden ver
+- quitar la pestaña de usuarios en el buscador de peliculas, series...
+
 Sprint 4:
 - cambiar la foto de perfil y el banner a uno por defecto
 - poner los generos
