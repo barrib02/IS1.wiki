@@ -245,3 +245,43 @@ Adaptar la carga del sprint a la capacidad real del equipo y repartir mejor las 
 
 Como equipo hemos mejorado en pruebas, en el cierre del sprint y en el apoyo mutuo, y hemos entregado la mayoría de las historias planificadas. Lo que más nos toca trabajar es la contingencia ante imprevistos personales, que ya se repite desde el Sprint 2, la división de historias grandes y la identificación de dependencias antes de comprometer el sprint. Con estas acciones afrontamos el Sprint 4 con una planificación más realista.
 
+
+# Sprint 4 - Retrospectiva del equipo
+
+## ¿Qué ha funcionado bien?
+
+1. Hemos conseguido integrar correctamente las tres APIs externas.
+2. Hemos avanzado en el desarrollo de las historias de usuario.
+3. Hemos mejorado la organización y reutilización del código.
+4. Hemos utilizado una rama de pruebas y copias de seguridad para evitar comprometer la base de datos principal.
+5. Hemos realizado pruebas durante el desarrollo, permitiendo detectar y corregir errores.
+6. Hemos mejorado el diseño y la experiencia de usuario de Shelfie.
+7. Hemos conseguido adaptar las funcionalidades existentes a las nuevas incorporaciones.
+
+## ¿Qué podemos mejorar?
+
+1. La planificación del tiempo destinado a las tareas de mayor complejidad.
+2. La coordinación entre los integrantes del equipo cuando existen funcionalidades dependientes entre sí.
+3. La realización de pruebas de integración durante todo el sprint.
+4. La organización de los cambios en archivos y funcionalidades compartidas.
+5. La distribución del tiempo destinado a la revisión general de la aplicación.
+
+## ¿Qué acciones tomaremos para mejorar?
+
+1. Identificar las dependencias entre tareas antes de comenzar su desarrollo.
+2. Realizar pruebas de integración de forma progresiva.
+3. Mejorar la comunicación entre los integrantes del equipo.
+4. Continuar utilizando entornos de prueba y copias de seguridad.
+5. Reservar tiempo suficiente para la revisión y corrección de errores antes de la entrega.
+6. Mantener actualizados los Daily Scrum y el tablero Kanban.
+7. Reconsiderar el tamaño de las tareas para saber cuánto nos van a tomar y si son más grandes de lo que pensamos.
+
+## Conclusión
+
+## Conclusión
+
+El Sprint 4 ha supuesto un avance importante en el desarrollo de Shelfie, tanto por las funcionalidades implementadas como por la complejidad de las tareas realizadas.
+
+Una de las principales dificultades ha sido la integración de las APIs externas, debido a la gran cantidad de información que necesitábamos obtener y adaptar a nuestra aplicación. Además, ha sido necesario modificar diferentes funcionalidades para garantizar que las obras externas pudieran enlazarse correctamente con sus fichas desde cualquier apartado de la web, como los perfiles, las listas, los favoritos, el buscador y las recomendaciones.
+
+Como principal aprendizaje, destacamos la importancia de la coordinación del equipo, las pruebas continuas y la planificación de las integraciones entre funcionalidades, especialmente cuando se trabaja con servicios externos que afectan a gran parte de la aplicación.
