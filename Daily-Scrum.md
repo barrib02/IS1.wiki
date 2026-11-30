@@ -17,6 +17,17 @@
 2. Realizar la revisión conjunta de la aplicación cuando finalice el desarrollo del sprint.
 3. Corregir los errores que surjan en las pruebas de integración con el resto de funcionalidades del Sprint 4.
 4. Revisar la consistencia visual de los nuevos desplegables con el resto de la interfaz.
+
+# 28/11/2026
+
+## ¿Qué hemos hecho?
+1. Hemos acabado las historias 7.3 y 7.4. 
+2. Hemos hecho la historia 7.1
+
+## ¿Qué vamos a hacer?
+1. Revisar el seguimiento de los usuarios. 
+2. Eliminar los datos de ejemplo de la base de datos antes de la entrega.
+
 # 25/11/2026
 
 ## ¿Qué hemos hecho?
