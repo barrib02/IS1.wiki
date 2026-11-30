@@ -1,5 +1,22 @@
 - Las reseñas de otros usuarios no se pueden ver, y los perfiles tampoco
-- quitar la pestaña de usuarios en el buscador de peliculas, series...
+- quitar la pestaña de usuarios en el buscador de películas, series...
+- Cambiar H1.1: los estados no son distintos según el tipo de obra. 
+- H1.3: puedo editar la info enviada???
+- Hay que meter una foto de perfil por defecto si no se ha metido ninguna. 
+- Cambiar H1.8, en videojuegos no vamos a registrar el porcentaje completado.
+- Puedo consultar mis géneros favoritos??? (H1.10)
+- Hemos hecho la exportación de datos??? (H1.11) 
+- Meter en H2.2 y 2.3: se pueden buscar usuarios también (o crear historia de usuario nueva).
+- La 2.4 está hecha??? Se muestran recomendaciones en la ficha técnica de las obras???
+- La 2.6 está hecha??? Puedo ver las listas públicas de otros usuarios? Las listas tienen una descripción?
+- La 3.3 está hecha??? Puedo navegar entre creadores relacionados??? 
+- Hay que hacer que si no se puede mandar el correo de verificación, tu correo no se guarde en la base de datos (si da tiempo) 
+- La 7.5 está hecha?? Puedo mandar un enlace a una lista pública para compartirla???
+- 
+
+INFORME:
+- Ver si cambiaríamos el tamaño y el tiempo estimado de las historias de usuario después de haberlas hecho (si)
+- Cuántas líneas de código tiene cada HU
 
 
 Sprint 4:
@@ -17,9 +34,6 @@ Sprint 4:
 https://developers.google.com/books/docs/v1/using?hl=es-419 
 (he encontrado esto)
 
-INFORME:
-- Ver si cambiaríamos el tamaño y el tiempo estimado de las historias de usuario despues de haberlas hecho (si)
-- Cuantas lineas de codigo tiene cada HU
 
 
 CLASE TEORÍA 27/10
