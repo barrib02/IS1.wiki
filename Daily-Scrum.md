@@ -1,3 +1,22 @@
+# 30/11/2026
+
+## ¿Qué hemos hecho?
+1. Hemos completado la historia de usuario 2.4 (Obras similares): las fichas de las obras muestran recomendaciones en un desplegable, calculadas por géneros compartidos.
+2. Hemos indicado en cada recomendación los géneros en común con la obra original y hemos enlazado cada una con su ficha.
+3. Hemos garantizado un mínimo de cinco recomendaciones, tanto en las obras del catálogo de Shelfie como en las externas (TMDB, Google Books y RAWG).
+4. Hemos completado la historia de usuario 3.3 (Creadores relacionados): las fichas muestran el director, autor o desarrollador de la obra con enlace a su página.
+5. Hemos creado la página de creador, que muestra sus obras y un desplegable de creadores relacionados por géneros, con los géneros en común y los proyectos compartidos.
+6. Hemos añadido un buscador de creadores en la sección de búsqueda, que consulta el catálogo de Shelfie, TMDB, Google Books y RAWG.
+7. Hemos hecho públicos los endpoints de recomendaciones y creadores para que puedan consultarse sin iniciar sesión.
+8. Hemos mostrado los géneros en la ficha técnica de los libros de Google Books.
+9. Hemos añadido un selector de géneros (hasta cinco) al formulario de subida y edición de obras, de modo que las obras de la comunidad también aparecen en las recomendaciones.
+10. Hemos comprobado el funcionamiento de las recomendaciones, los creadores relacionados y el buscador directamente con la API.
+
+## ¿Qué vamos a hacer?
+1. Eliminar los datos de ejemplo de la base de datos antes de la entrega.
+2. Realizar la revisión conjunta de la aplicación cuando finalice el desarrollo del sprint.
+3. Corregir los errores que surjan en las pruebas de integración con el resto de funcionalidades del Sprint 4.
+4. Revisar la consistencia visual de los nuevos desplegables con el resto de la interfaz.
 # 25/11/2026
 
 ## ¿Qué hemos hecho?
