@@ -338,9 +338,53 @@ Completar las funcionalidades pendientes relacionadas con las estadísticas, los
 
 Además, se ha trabajado en la ampliación automática del catálogo mediante la integración de APIs externas, la mejora del diseño de la aplicación y el desarrollo de recomendaciones de obras y creadores.
 
-Durante el sprint se han completado las historias H2.4 y H3.3, que inicialmente solo estaba previsto dejar avanzadas, junto con otras historias relacionadas con los perfiles, la actividad y las funcionalidades sociales.
+Se han completado las 14 historias de usuario incluidas en el reparto de trabajo, entre ellas la H2.4 y la H3.3, que inicialmente solo estaba previsto dejar avanzadas. También se han recuperado numerosas mejoras técnicas y visuales que quedaron pendientes durante el Sprint 3.
 
 ## Funcionalidades completadas
+
+### H1.3 - Editar obra enviada
+
+Se ha completado la funcionalidad de subida de obras iniciada durante el Sprint 3, permitiendo a los autores modificar la información de sus obras.
+
+La funcionalidad permite:
+
+- Editar la información de las obras enviadas.
+- Modificar los géneros asociados a una obra.
+- Enviar nuevamente las obras modificadas al proceso de validación.
+
+### H1.8 - Registrar progreso
+
+Se ha completado el sistema de seguimiento del progreso de los usuarios en las diferentes obras.
+
+La funcionalidad permite:
+
+- Registrar las páginas leídas de un libro.
+- Registrar la temporada actual de una serie.
+- Registrar el capítulo actual de una serie.
+- Validar las temporadas y los episodios reales mediante la API de TMDB.
+- Consultar el progreso de las obras desde el perfil del usuario.
+
+### H1.10 - Estadísticas de actividad
+
+Se ha incorporado un apartado de estadísticas que permite a los usuarios consultar información sobre su actividad en Shelfie.
+
+La funcionalidad permite:
+
+- Consultar el número de películas vistas.
+- Consultar el número de libros leídos.
+- Identificar los géneros favoritos del usuario.
+- Filtrar las estadísticas por periodo temporal.
+
+### H1.11 - Exportar datos
+
+Los usuarios pueden exportar la información asociada a su actividad en la plataforma.
+
+La funcionalidad permite:
+
+- Exportar las listas del usuario.
+- Exportar las valoraciones realizadas.
+- Exportar las reseñas publicadas.
+- Descargar un archivo con los datos exportados.
 
 ### H2.4 - Obras similares
 
@@ -349,7 +393,7 @@ Las fichas de las obras incorporan un apartado de recomendaciones que permite de
 La funcionalidad permite:
 
 - Consultar obras similares mediante un desplegable.
-- Obtener recomendaciones basadas en géneros compartidos.
+- Obtener recomendaciones basadas en géneros y creadores.
 - Consultar los géneros que tienen en común las obras recomendadas.
 - Acceder directamente a la ficha de cada recomendación.
 - Mostrar un mínimo de cinco recomendaciones.
@@ -364,7 +408,7 @@ La funcionalidad permite:
 
 - Consultar los creadores relacionados mediante un desplegable.
 - Mostrar los géneros que tienen en común.
-- Consultar los proyectos compartidos.
+- Consultar los proyectos compartidos y los colaboradores frecuentes.
 - Acceder directamente a las fichas de otros creadores.
 - Buscar creadores desde el buscador principal.
 - Obtener resultados del catálogo de Shelfie y de las APIs externas.
@@ -381,6 +425,17 @@ La funcionalidad permite:
 - Consultar las reseñas publicadas.
 - Mostrar las actividades ordenadas cronológicamente.
 
+### H4.6 - Nombre de usuario
+
+Se ha incorporado la posibilidad de gestionar el nombre de usuario dentro de Shelfie.
+
+La funcionalidad permite:
+
+- Disponer de un nombre de usuario único.
+- Modificar el nombre de usuario.
+- Validar su disponibilidad.
+- Actualizar el nombre de usuario en toda la aplicación.
+
 ### H5.3 - Privacidad del perfil
 
 Los usuarios pueden configurar la visibilidad de su perfil.
@@ -391,8 +446,6 @@ La funcionalidad permite:
 - Configurar el perfil como privado.
 - Configurar el perfil para que sea visible únicamente para amigos.
 - Mantener la configuración de privacidad entre sesiones.
-
-Queda pendiente comprobar su integración definitiva con las funcionalidades sociales.
 
 ### H6.3 - Recuperar contraseña
 
@@ -420,7 +473,7 @@ La funcionalidad permite:
 
 Los usuarios pueden interactuar con las reseñas publicadas por otras personas.
 
-La funcionalidad contempla:
+La funcionalidad permite:
 
 - Publicar comentarios en las reseñas.
 - Editar los comentarios propios.
@@ -431,12 +484,24 @@ La funcionalidad contempla:
 
 Se ha incorporado un sistema de interacción con las reseñas mediante me gusta.
 
-La funcionalidad contempla:
+La funcionalidad permite:
 
 - Dar me gusta a una reseña.
 - Retirar un me gusta.
 - Actualizar el contador de me gusta.
 - Notificar al autor de la reseña.
+
+### H8.1 - Moderación de obras
+
+Se ha completado el sistema de moderación de obras iniciado durante el Sprint 3.
+
+La funcionalidad permite:
+
+- Consultar las obras pendientes de validación.
+- Aprobar o rechazar las obras enviadas por los autores.
+- Escribir una justificación de la decisión tomada.
+- Notificar al autor el resultado de la validación.
+- Revisar las obras modificadas que necesitan una nueva validación.
 
 ### Ampliación automática del catálogo
 
@@ -451,7 +516,7 @@ La integración permite:
 - Buscar obras externas desde el buscador principal.
 - Consultar sus fichas con imágenes, descripciones, géneros y demás información disponible.
 - Consultar las plataformas de disponibilidad de películas y series.
-- Acceder a las fichas de las obras externas desde los diferentes apartados de la aplicación.
+- Acceder a las fichas de las obras externas desde cualquier apartado de la aplicación.
 - Utilizar las obras externas en las listas, los favoritos, las valoraciones, las reseñas y los perfiles.
 - Obtener recomendaciones de obras y creadores.
 - Comprobar posibles coincidencias antes de registrar nuevas obras.
@@ -461,7 +526,7 @@ También se ha optimizado el almacenamiento de las obras externas en Neon, evita
 
 ### Mejoras técnicas y de usabilidad
 
-Se han recuperado varias de las mejoras que quedaron pendientes en el Sprint 3:
+Se han recuperado las mejoras que quedaron pendientes en el Sprint 3 y se han incorporado otras nuevas:
 
 - Creación de una hoja de estilos y un script compartidos.
 - Diseño e incorporación del logotipo de Shelfie.
@@ -472,11 +537,13 @@ Se han recuperado varias de las mejoras que quedaron pendientes en el Sprint 3:
 - Visualización de obras recientes antes de realizar una búsqueda.
 - Incorporación de los géneros y el año en las fichas técnicas.
 - Sustitución de las valoraciones numéricas por estrellas interactivas.
+- Incorporación de colores diferenciados en las etiquetas según el tipo de obra.
 - Corrección de registros duplicados en valoraciones y reseñas.
 - Optimización de las consultas a la base de datos.
 - Mejora del rendimiento y de los tiempos de carga.
 - Adaptación de la interfaz a dispositivos móviles.
 - Mejora de la seguridad en la visualización de textos.
+- Unificación del diseño de los diferentes apartados de la aplicación.
 
 ### Mejoras adicionales
 
@@ -486,75 +553,20 @@ También se ha incorporado un selector de hasta cinco géneros en los formulario
 
 Se ha creado una rama de pruebas en Neon y se han realizado copias de seguridad para evitar comprometer la base de datos principal durante la integración de las APIs.
 
-Asimismo, se han desarrollado pruebas unitarias y funcionales para comprobar las nuevas funcionalidades.
+Asimismo, se han desarrollado pruebas unitarias y funcionales para comprobar las nuevas funcionalidades y su compatibilidad con las desarrolladas en sprints anteriores.
 
-## Funcionalidades pendientes de confirmar
+## Funcionalidades no completadas
 
-### H1.8 - Registrar progreso
+Se han completado todas las historias de usuario asignadas durante la planificación del Sprint 4.
 
-Se ha avanzado en la adaptación del progreso de las obras, incorporando la validación de temporadas y episodios reales de las series.
-
-Queda pendiente confirmar:
-
-- El registro de páginas leídas en libros.
-- El registro de la temporada actual.
-- El registro del capítulo actual.
-- La visualización del progreso en el perfil.
-
-### H1.10 - Estadísticas de actividad
-
-Queda pendiente confirmar el cumplimiento de los siguientes criterios:
-
-- Calcular el número de películas vistas.
-- Calcular el número de libros leídos.
-- Obtener los géneros favoritos.
-- Filtrar las estadísticas por periodo temporal.
-
-### H1.11 - Exportar datos
-
-Queda pendiente confirmar el funcionamiento de:
-
-- La exportación de listas.
-- La exportación de valoraciones.
-- La exportación de reseñas.
-- La descarga del archivo con los datos del usuario.
-
-### H4.6 - Nombre de usuario
-
-Queda pendiente confirmar el cumplimiento de los siguientes criterios:
-
-- Disponer de un nombre de usuario único.
-- Permitir modificar el nombre de usuario.
-- Validar su disponibilidad.
-- Actualizar el nombre de usuario en toda la aplicación.
-
-### H1.3 - Editar obra enviada
-
-Se ha incorporado un selector de géneros en los formularios de subida y edición de obras.
-
-Queda pendiente confirmar:
-
-- La edición completa de la información de las obras enviadas.
-- La revalidación automática de las obras modificadas.
-
-### H8.1 - Moderación de obras
-
-Queda pendiente confirmar el desarrollo de los criterios que no se completaron durante el Sprint 3:
-
-- Escribir una justificación al aprobar o rechazar una obra.
-- Notificar al autor la decisión del moderador.
-- Mejorar el panel de moderación.
-
-### Revisión final de la aplicación
-
-Antes de la entrega queda pendiente:
+De cara al último sprint, quedan pendientes principalmente tareas de revisión y preparación de la entrega:
 
 - Eliminar los datos de ejemplo restantes de la base de datos.
 - Realizar una revisión conjunta de todas las funcionalidades.
-- Comprobar la integración de las funcionalidades sociales con la privacidad del perfil.
-- Corregir los posibles errores detectados durante las pruebas de integración.
-- Revisar la consistencia visual de los nuevos componentes.
-- Comprobar la incorporación de colores diferenciados en las etiquetas según el tipo de obra.
+- Realizar las pruebas de integración finales.
+- Corregir los posibles errores detectados durante las pruebas.
+- Revisar la consistencia visual de toda la aplicación.
+- Preparar la aplicación para su entrega definitiva.
 
 ## Incidencias encontradas
 
@@ -584,14 +596,16 @@ La incorporación de las APIs externas y de las nuevas historias de usuario ha r
 
 También se han corregido errores relacionados con los perfiles, el buscador, las valoraciones y las reseñas.
 
-Las incidencias identificadas durante el desarrollo se han ido resolviendo mediante pruebas y correcciones, quedando pendiente la revisión conjunta de la aplicación.
+Las incidencias identificadas durante el desarrollo se han ido resolviendo mediante pruebas y correcciones.
 
 ## Conclusión
 
-El Sprint 4 ha supuesto un avance considerable en el desarrollo de Shelfie, ampliando el catálogo, las funcionalidades sociales, los perfiles, las recomendaciones y la experiencia de usuario.
+El Sprint 4 ha supuesto un avance considerable en el desarrollo de Shelfie, completando las historias de usuario planificadas y ampliando el catálogo, las funcionalidades sociales, los perfiles, las estadísticas, las recomendaciones y la experiencia de usuario.
 
 Uno de los mayores retos del sprint ha sido la integración de las APIs externas, debido a la gran cantidad de información que necesitábamos obtener y adaptar, así como a la necesidad de modificar las funcionalidades existentes para garantizar que las obras externas pudieran enlazarse correctamente con sus fichas desde cualquier apartado de la aplicación.
 
-Además, se han completado las historias H2.4 y H3.3, que inicialmente solo estaba previsto dejar avanzadas, y se han recuperado numerosas mejoras técnicas y visuales que quedaron pendientes durante el Sprint 3.
+Además, se han completado las historias H2.4 y H3.3, que inicialmente solo estaba previsto dejar avanzadas, y se han recuperado las funcionalidades y mejoras técnicas que quedaron pendientes durante el Sprint 3.
 
-De cara al Sprint 5, será necesario cerrar las funcionalidades restantes, comprobar el cumplimiento de todos los criterios de aceptación, realizar las pruebas de integración finales y corregir los posibles errores antes de la entrega definitiva de Shelfie.
+A pesar de la complejidad de las tareas realizadas, se han alcanzado los objetivos establecidos en la planificación del sprint, dejando Shelfie prácticamente terminada.
+
+De cara al Sprint 5, el trabajo se centrará principalmente en la revisión general de la aplicación, las pruebas de integración, la corrección de posibles errores, las últimas mejoras visuales y la preparación de la entrega definitiva.
