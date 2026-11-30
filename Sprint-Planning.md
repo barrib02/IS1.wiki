@@ -1,3 +1,491 @@
+# Sprint Final - Planificación
+
+## Objetivo del Sprint
+
+Completar todas las historias de usuario pendientes para finalizar Shelfie, incorporando funcionalidades de descubrimiento, recomendación, notificaciones, amistad, moderación, gamificación y asistente inteligente, de forma que la plataforma quede lista para la entrega final.
+
+---
+
+# H2.1 - Disponibilidad de obras
+
+## Pendiente
+
+- Mostrar plataformas disponibles en la ficha técnica.
+- Adaptar la disponibilidad al país configurado.
+- Mostrar servicios de streaming.
+- Mostrar tiendas digitales.
+- Actualización periódica de la información.
+
+---
+
+# H2.5 - Recomendaciones basadas en valoraciones
+
+## Pendiente
+
+- Analizar valoraciones del usuario.
+- Tener en cuenta géneros favoritos.
+- Actualizar recomendaciones tras nueva actividad.
+- Mostrar recomendaciones en la página principal.
+
+---
+
+# H2.7 - Tendencias
+
+## Pendiente
+
+- Crear sección de tendencias.
+- Separar tendencias por tipo de obra.
+- Acceso a la ficha técnica.
+- Actualización automática cada 24 horas.
+
+---
+
+# H5.1 - Configuración de notificaciones
+
+## Pendiente
+
+- Activar o desactivar notificaciones.
+- Categorías configurables.
+- Guardado automático.
+- Persistencia entre sesiones.
+
+---
+
+# H5.2 - Notificaciones de interacción
+
+## Pendiente
+
+- Notificaciones por comentarios.
+- Notificaciones por seguidores.
+- Notificaciones por valoraciones.
+- Acceso al contenido relacionado.
+
+---
+
+# H7.2 - Solicitudes de amistad
+
+## Pendiente
+
+- Enviar solicitudes.
+- Aceptar solicitudes.
+- Rechazar solicitudes.
+- Eliminar solicitudes.
+- Acceso a contenido privado para amigos.
+
+---
+
+# H8.2 - Reportar contenido
+
+## Pendiente
+
+- Selección de motivo.
+- Registro del reporte.
+- Revisión por moderadores.
+- Seguimiento del estado del reporte.
+
+---
+
+# H8.3 - Suspensión de usuarios
+
+## Pendiente
+
+- Suspender cuentas.
+- Restaurar cuentas.
+- Historial de sanciones.
+- Impedir el acceso a usuarios suspendidos.
+
+---
+
+# H9.1 - Insignias
+
+## Pendiente
+
+- Crear insignias predefinidas.
+- Asignación automática.
+- Mostrar en perfil.
+- Notificar al usuario.
+
+---
+
+# H9.2 - Sistema de experiencia
+
+## Pendiente
+
+- Asignación de puntos.
+- Cálculo de niveles.
+- Mostrar progreso.
+- Visibilidad pública.
+
+---
+
+# H9.3 - Logros
+
+## Pendiente
+
+- Sección de logros.
+- Fecha de obtención.
+- Diferenciar logrados y bloqueados.
+- Mostrar requisitos.
+
+---
+
+# H10.1 - Recomendaciones personalizadas
+
+## Pendiente
+
+- Consultas en lenguaje natural.
+- Uso de valoraciones y listas.
+- Mostrar recomendaciones personalizadas.
+- Acceso a fichas técnicas.
+
+---
+
+# H10.2 - Recomendaciones desde una obra
+
+## Pendiente
+
+- Consulta desde una obra concreta.
+- Generar obras similares.
+- Explicar las recomendaciones.
+- Acceso a fichas técnicas.
+
+---
+
+# H10.3 - Recomendaciones por situación
+
+## Pendiente
+
+- Interpretar peticiones libres.
+- Recomendar contenido adaptado.
+- Mostrar justificaciones.
+- Utilizar contenido existente en la plataforma.
+
+---
+
+# H10.4 - Generación automática de listas
+
+## Pendiente
+
+- Crear listas mediante texto libre.
+- Generar propuestas automáticas.
+- Permitir edición.
+- Guardar listas generadas.
+
+---
+
+# H10.5 - Análisis de gustos
+
+## Pendiente
+
+- Analizar actividad del usuario.
+- Detectar géneros favoritos.
+- Detectar hábitos de consumo.
+- Generar resumen comprensible.
+
+---
+
+# H10.6 - Descubrimiento fuera de preferencias
+
+## Pendiente
+
+- Analizar gustos habituales.
+- Recomendar contenido diferente.
+- Explicar recomendaciones.
+- Limitar resultados al catálogo.
+
+---
+
+# H10.7 - Comparación entre obras
+
+## Pendiente
+
+- Comparar varias obras.
+- Recomendar alternativas.
+- Justificar la decisión.
+- Mostrar información relevante.
+
+---
+
+# H10.8 - Resumen mensual
+
+## Pendiente
+
+- Analizar actividad mensual.
+- Mostrar estadísticas.
+- Detectar géneros predominantes.
+- Acceso desde perfil.
+
+---
+
+# H10.9 - Recomendaciones basadas en amigos
+
+## Pendiente
+
+- Analizar valoraciones de amigos.
+- Detectar afinidad entre usuarios.
+- Recomendar contenido popular entre amigos.
+- Explicar resultados.
+
+---
+
+# H10.10 - Consultas sobre creadores
+
+## Pendiente
+
+- Consultas desde la ficha del creador.
+- Resúmenes automáticos.
+- Mostrar obras relacionadas.
+- Acceso a fichas técnicas.
+
+---
+
+# Reparto del Trabajo
+
+## Persona 1 - Descubrimiento y Recomendaciones
+
+### Historias asignadas
+
+- H2.1 Disponibilidad de obras.
+- H2.5 Recomendaciones basadas en valoraciones.
+- H10.2 Recomendaciones desde una obra.
+- H10.6 Descubrimiento fuera de preferencias.
+
+### Tareas
+
+#### Disponibilidad
+
+- Integrar proveedor de disponibilidad.
+- Adaptar resultados según país.
+- Mostrar plataformas y tiendas.
+- Actualización automática de datos.
+
+#### Motor de recomendaciones
+
+- Analizar géneros favoritos.
+- Analizar valoraciones.
+- Generar recomendaciones personalizadas.
+- Actualización automática.
+
+#### Asistente
+
+- Recomendaciones similares a una obra.
+- Descubrimiento de contenido diferente.
+- Explicación de recomendaciones.
+
+---
+
+## Persona 2 - Funcionalidades Sociales y Notificaciones
+
+### Historias asignadas
+
+- H5.1 Configuración de notificaciones.
+- H5.2 Notificaciones de interacción.
+- H7.2 Solicitudes de amistad.
+- H10.9 Recomendaciones basadas en amigos.
+
+### Tareas
+
+#### Notificaciones
+
+- Preferencias de notificación.
+- Categorías configurables.
+- Persistencia entre sesiones.
+- Sistema de avisos.
+
+#### Interacciones
+
+- Comentarios.
+- Seguidores.
+- Valoraciones.
+- Enlaces al contenido relacionado.
+
+#### Amistades
+
+- Enviar solicitudes.
+- Aceptar solicitudes.
+- Rechazar solicitudes.
+- Eliminar solicitudes.
+- Control de acceso a contenido privado.
+
+#### Asistente
+
+- Detección de usuarios afines.
+- Recomendaciones basadas en amigos.
+- Justificación de coincidencias.
+
+---
+
+## Persona 3 - Moderación y Consultas Inteligentes
+
+### Historias asignadas
+
+- H8.2 Reportar contenido.
+- H8.3 Suspensión de usuarios.
+- H10.3 Recomendaciones por situación.
+- H10.7 Comparación entre obras.
+- H10.10 Consultas sobre creadores.
+
+### Tareas
+
+#### Moderación
+
+- Sistema de reportes.
+- Gestión de estados.
+- Motivos de reporte.
+- Panel para moderadores.
+
+#### Administración
+
+- Suspensión de cuentas.
+- Restauración de cuentas.
+- Historial de sanciones.
+- Restricción de acceso.
+
+#### Asistente
+
+- Recomendaciones según contexto.
+- Comparación de obras.
+- Consultas sobre creadores.
+- Mostrar información relacionada.
+
+---
+
+## Persona 4 - Gamificación
+
+### Historias asignadas
+
+- H9.1 Insignias.
+- H9.2 Sistema de experiencia.
+- H9.3 Logros.
+- H10.8 Resumen mensual.
+
+### Tareas
+
+#### Insignias
+
+- Definición de insignias.
+- Asignación automática.
+- Visualización en perfil.
+- Notificaciones.
+
+#### Experiencia
+
+- Sistema de puntos.
+- Cálculo de niveles.
+- Barra de progreso.
+- Visibilidad pública.
+
+#### Logros
+
+- Sección de logros.
+- Requisitos.
+- Fechas de obtención.
+- Distinción visual.
+
+#### Resumen mensual
+
+- Estadísticas mensuales.
+- Géneros predominantes.
+- Actividad del usuario.
+
+---
+
+## Persona 5 - Tendencias y Asistente IA
+
+### Historias asignadas
+
+- H2.7 Tendencias.
+- H10.1 Recomendaciones personalizadas.
+- H10.4 Generación automática de listas.
+- H10.5 Análisis de gustos.
+
+### Tareas
+
+#### Tendencias
+
+- Crear apartado de tendencias.
+- Clasificación por tipo.
+- Actualización automática.
+- Acceso a fichas técnicas.
+
+#### Asistente
+
+- Consultas en lenguaje natural.
+- Generación automática de listas.
+- Análisis de gustos.
+- Resúmenes personalizados.
+- Integración frontend y backend del asistente.
+
+---
+
+# Cronograma
+
+## Semana 1
+
+### Días 1-2
+
+- Diseño técnico.
+- Nuevas entidades.
+- Adaptación de base de datos.
+- Definición de endpoints.
+- Diseño de interfaces.
+
+### Días 3-5
+
+- Implementación backend.
+- Persistencia de datos.
+- Servicios principales.
+- Pruebas unitarias iniciales.
+
+---
+
+## Semana 2
+
+### Días 6-8
+
+- Desarrollo frontend.
+- Integración backend-frontend.
+- Validaciones.
+- Pruebas funcionales.
+
+### Días 9-10
+
+- Testing completo.
+- Corrección de errores.
+- Validación de criterios de aceptación.
+- Revisión cruzada entre compañeros.
+- Preparación de la entrega y demostración.
+
+---
+
+# Resultado Esperado
+
+Al finalizar el Sprint deberán quedar terminadas las siguientes historias:
+
+- H2.1
+- H2.5
+- H2.7
+- H5.1
+- H5.2
+- H7.2
+- H8.2
+- H8.3
+- H9.1
+- H9.2
+- H9.3
+- H10.1
+- H10.2
+- H10.3
+- H10.4
+- H10.5
+- H10.6
+- H10.7
+- H10.8
+- H10.9
+- H10.10
+
+Con ello la plataforma Shelfie quedará completamente finalizada y preparada para la entrega del proyecto.
+
 # Sprint 4 - Planificación
 
 ## Objetivo del Sprint
