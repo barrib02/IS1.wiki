@@ -14,6 +14,8 @@
 - Al buscar te salen las obras con el título más parecido o las más populares con ese título.
 - Añadir modo oscuro (si da tiempo)
 - Mejorar el visual de la web, en cuanto a espacios. Actividad reciente ponerlo en formato pestaña.
+- Se puede añadir una foto al subir una obra.
+
 
 
 
