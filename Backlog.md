@@ -10,7 +10,6 @@
 
 - Puedo cambiar el estado del contenido en cualquier momento.
 - El estado del contenido se refleja en mi perfil y en mis listas.
-- El estado es diferente según el tipo de obra (libro, película, serie, videojuego o música).
 
 #### Criterio INVEST
 - **I**: Esta historia de usuario no depende de ninguna otra, con lo cual es **independiente**.
