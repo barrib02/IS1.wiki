@@ -278,8 +278,6 @@ Como equipo hemos mejorado en pruebas, en el cierre del sprint y en el apoyo mut
 
 ## Conclusión
 
-## Conclusión
-
 El Sprint 4 ha supuesto un avance importante en el desarrollo de Shelfie, tanto por las funcionalidades implementadas como por la complejidad de las tareas realizadas.
 
 Una de las principales dificultades ha sido la integración de las APIs externas, debido a la gran cantidad de información que necesitábamos obtener y adaptar a nuestra aplicación. Además, ha sido necesario modificar diferentes funcionalidades para garantizar que las obras externas pudieran enlazarse correctamente con sus fichas desde cualquier apartado de la web, como los perfiles, las listas, los favoritos, el buscador y las recomendaciones.
