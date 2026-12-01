@@ -12,6 +12,8 @@
 - La 7.5 está hecha?? Puedo mandar un enlace a una lista pública para compartirla???
 - Primeras obras aparecidas (idioma), hacer un filtro por idioma de las obras de las apis.
 - Al crear una obra indicar el idioma.
+- Al buscar te salen las obras con el título más parecido o las más populares con ese título.
+
 
 
 
