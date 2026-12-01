@@ -10,7 +10,10 @@
 - La 3.3 está hecha??? Puedo navegar entre creadores relacionados??? 
 - Hay que hacer que si no se puede mandar el correo de verificación, tu correo no se guarde en la base de datos (si da tiempo) 
 - La 7.5 está hecha?? Puedo mandar un enlace a una lista pública para compartirla???
-- 
+- Primeras obras aparecidas (idioma), hacer un filtro por idioma de las obras de las apis.
+- Al crear una obra indicar el idioma.
+
+
 
 INFORME:
 - Ver si cambiaríamos el tamaño y el tiempo estimado de las historias de usuario después de haberlas hecho (si)
