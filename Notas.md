@@ -24,6 +24,7 @@
 INFORME:
 - Ver si cambiaríamos el tamaño y el tiempo estimado de las historias de usuario después de haberlas hecho (si)
 - Cuántas líneas de código tiene cada HU
+- Reflexión sobre cómo hicimos las estimaciones y, con lo que sabemos del proyecto, cómo las haríamos ahora (qué cambiaríamos o qué cambiaríamos de cómo las hemos hecho). Importante: no nos dio tiempo a hacer todo. De haberlo sabido antes, hubiésemos sido menos ambiciosos, o hubiésemos estimado los sprint de otra forma. 
 
 
 Sprint 4:
