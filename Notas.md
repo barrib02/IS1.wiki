@@ -4,7 +4,6 @@
 - Hay que meter una foto de perfil por defecto si no se ha metido ninguna. 
 - Cambiar H1.8, en videojuegos no vamos a registrar el porcentaje completado.
 - Puedo consultar mis géneros favoritos??? (H1.10)
-- Hemos hecho la exportación de datos??? (H1.11) 
 - Meter en H2.2 y 2.3: se pueden buscar usuarios también (o crear historia de usuario nueva).
 - La 2.4 está hecha??? Se muestran recomendaciones en la ficha técnica de las obras???
 - La 2.6 está hecha??? Puedo ver las listas públicas de otros usuarios? Las listas tienen una descripción?
