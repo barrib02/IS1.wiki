@@ -1,6 +1,5 @@
 - Las reseñas de otros usuarios no se pueden ver, y los perfiles tampoco
 - quitar la pestaña de usuarios en el buscador de películas, series...
-- H1.3: puedo editar la info enviada???
 - Hay que meter una foto de perfil por defecto si no se ha metido ninguna. 
 - Cambiar H1.8, en videojuegos no vamos a registrar el porcentaje completado.
 - Puedo consultar mis géneros favoritos??? (H1.10)
