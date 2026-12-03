@@ -1,420 +1,282 @@
-# Sprint Final - Planificación
+# Sprint 4 - Planificación
 
 ## Objetivo del Sprint
 
-Completar todas las historias de usuario pendientes para finalizar Shelfie, incorporando funcionalidades de descubrimiento, recomendación, notificaciones, amistad, moderación, gamificación y asistente inteligente, de forma que la plataforma quede lista para la entrega final.
+Completar las funcionalidades más importantes pendientes relacionadas con estadísticas, perfiles, actividad de usuario, progreso, moderación y funcionalidades sociales, dejando la plataforma prácticamente terminada para el último sprint.
+
 
 ---
 
-# H2.1 - Disponibilidad de obras
+## H1.8 - Registrar progreso
 
-## Pendiente
+### Pendiente
 
-- Mostrar plataformas disponibles en la ficha técnica.
-- Adaptar la disponibilidad al país configurado.
-- Mostrar servicios de streaming.
-- Mostrar tiendas digitales.
-- Actualización periódica de la información.
-
----
-
-# H2.5 - Recomendaciones basadas en valoraciones
-
-## Pendiente
-
-- Analizar valoraciones del usuario.
-- Tener en cuenta géneros favoritos.
-- Actualizar recomendaciones tras nueva actividad.
-- Mostrar recomendaciones en la página principal.
+- Libros: páginas leídas.
+- Series: temporada actual.
+- Series: capítulo actual.
+- Mostrar progreso en perfil.
 
 ---
 
-# H2.7 - Tendencias
+## H1.10 - Estadísticas de actividad
 
-## Pendiente
-
-- Crear sección de tendencias.
-- Separar tendencias por tipo de obra.
-- Acceso a la ficha técnica.
-- Actualización automática cada 24 horas.
+- Películas vistas.
+- Libros leídos.
+- Géneros favoritos.
+- Filtro temporal.
 
 ---
 
-# H5.1 - Configuración de notificaciones
+## H1.11 - Exportar datos
 
-## Pendiente
+- Exportar listas.
+- Exportar valoraciones.
+- Exportar reseñas.
+- Descarga de archivo.
 
-- Activar o desactivar notificaciones.
-- Categorías configurables.
-- Guardado automático.
+---
+
+## H4.5 - Historial de actividad
+
+- Mostrar actividad reciente.
+- Cambios de estado.
+- Valoraciones.
+- Reseñas.
+- Actividades ordenadas cronológicamente.
+
+---
+
+## H4.6 - Nombre de usuario
+
+- Username único.
+- Cambio de username.
+- Validaciones.
+- Actualización global en la aplicación.
+
+---
+
+## H5.3 - Privacidad del perfil
+
+- Público.
+- Privado.
+- Solo amigos.
 - Persistencia entre sesiones.
 
 ---
 
-# H5.2 - Notificaciones de interacción
+## H6.3 - Recuperar contraseña
 
-## Pendiente
-
-- Notificaciones por comentarios.
-- Notificaciones por seguidores.
-- Notificaciones por valoraciones.
-- Acceso al contenido relacionado.
+- Solicitud de recuperación.
+- Generación de token.
+- Nueva contraseña.
+- Caducidad del enlace.
 
 ---
 
-# H7.2 - Solicitudes de amistad
+## H7.1 - Seguir usuarios
 
-## Pendiente
-
-- Enviar solicitudes.
-- Aceptar solicitudes.
-- Rechazar solicitudes.
-- Eliminar solicitudes.
-- Acceso a contenido privado para amigos.
+- Seguir.
+- Dejar de seguir.
+- Ver seguidores.
+- Ver seguidos.
 
 ---
 
-# H8.2 - Reportar contenido
+## H7.3 - Comentarios en reseñas
 
-## Pendiente
-
-- Selección de motivo.
-- Registro del reporte.
-- Revisión por moderadores.
-- Seguimiento del estado del reporte.
+- Crear comentarios.
+- Editarlos.
+- Eliminarlos.
+- Notificar al autor.
 
 ---
 
-# H8.3 - Suspensión de usuarios
+## H7.4 - Me gusta en reseñas
 
-## Pendiente
-
-- Suspender cuentas.
-- Restaurar cuentas.
-- Historial de sanciones.
-- Impedir el acceso a usuarios suspendidos.
+- Dar me gusta.
+- Quitar me gusta.
+- Actualización de contador.
+- Notificación al autor.
 
 ---
 
-# H9.1 - Insignias
+## H8.1 - Moderación de obras
 
-## Pendiente
+### Pendiente
 
-- Crear insignias predefinidas.
-- Asignación automática.
-- Mostrar en perfil.
-- Notificar al usuario.
+- Justificación de aprobación/rechazo.
+- Notificación al autor.
 
 ---
 
-# H9.2 - Sistema de experiencia
+## Mejora visual
 
-## Pendiente
-
-- Asignación de puntos.
-- Cálculo de niveles.
-- Mostrar progreso.
-- Visibilidad pública.
-
----
-
-# H9.3 - Logros
-
-## Pendiente
-
-- Sección de logros.
-- Fecha de obtención.
-- Diferenciar logrados y bloqueados.
-- Mostrar requisitos.
-
----
-
-# H10.1 - Recomendaciones personalizadas
-
-## Pendiente
-
-- Consultas en lenguaje natural.
-- Uso de valoraciones y listas.
-- Mostrar recomendaciones personalizadas.
-- Acceso a fichas técnicas.
-
----
-
-# H10.2 - Recomendaciones desde una obra
-
-## Pendiente
-
-- Consulta desde una obra concreta.
-- Generar obras similares.
-- Explicar las recomendaciones.
-- Acceso a fichas técnicas.
-
----
-
-# H10.3 - Recomendaciones por situación
-
-## Pendiente
-
-- Interpretar peticiones libres.
-- Recomendar contenido adaptado.
-- Mostrar justificaciones.
-- Utilizar contenido existente en la plataforma.
-
----
-
-# H10.4 - Generación automática de listas
-
-## Pendiente
-
-- Crear listas mediante texto libre.
-- Generar propuestas automáticas.
-- Permitir edición.
-- Guardar listas generadas.
-
----
-
-# H10.5 - Análisis de gustos
-
-## Pendiente
-
-- Analizar actividad del usuario.
-- Detectar géneros favoritos.
-- Detectar hábitos de consumo.
-- Generar resumen comprensible.
-
----
-
-# H10.6 - Descubrimiento fuera de preferencias
-
-## Pendiente
-
-- Analizar gustos habituales.
-- Recomendar contenido diferente.
-- Explicar recomendaciones.
-- Limitar resultados al catálogo.
-
----
-
-# H10.7 - Comparación entre obras
-
-## Pendiente
-
-- Comparar varias obras.
-- Recomendar alternativas.
-- Justificar la decisión.
-- Mostrar información relevante.
-
----
-
-# H10.8 - Resumen mensual
-
-## Pendiente
-
-- Analizar actividad mensual.
-- Mostrar estadísticas.
-- Detectar géneros predominantes.
-- Acceso desde perfil.
-
----
-
-# H10.9 - Recomendaciones basadas en amigos
-
-## Pendiente
-
-- Analizar valoraciones de amigos.
-- Detectar afinidad entre usuarios.
-- Recomendar contenido popular entre amigos.
-- Explicar resultados.
-
----
-
-# H10.10 - Consultas sobre creadores
-
-## Pendiente
-
-- Consultas desde la ficha del creador.
-- Resúmenes automáticos.
-- Mostrar obras relacionadas.
-- Acceso a fichas técnicas.
+- Colores para etiquetas:
+  - Libros.
+  - Películas.
+  - Series.
+  - Videojuegos.
+  - Música.
 
 ---
 
 # Reparto del Trabajo
 
-## Persona 1 - Descubrimiento y Recomendaciones
+## Persona 1 - Estadísticas, exportación y progreso
 
 ### Historias asignadas
 
-- H2.1 Disponibilidad de obras.
-- H2.5 Recomendaciones basadas en valoraciones.
-- H10.2 Recomendaciones desde una obra.
-- H10.6 Descubrimiento fuera de preferencias.
+- H1.8 Registrar progreso.
+- H1.10 Estadísticas.
+- H1.11 Exportar datos.
 
 ### Tareas
 
-#### Disponibilidad
+#### Progreso
 
-- Integrar proveedor de disponibilidad.
-- Adaptar resultados según país.
-- Mostrar plataformas y tiendas.
-- Actualización automática de datos.
+- Páginas leídas en libros.
+- Temporada actual en series.
+- Capítulo actual en series.
+- Mostrar progreso en perfil.
 
-#### Motor de recomendaciones
+#### Estadísticas
 
-- Analizar géneros favoritos.
-- Analizar valoraciones.
-- Generar recomendaciones personalizadas.
-- Actualización automática.
+- Número de películas vistas.
+- Número de libros leídos.
+- Géneros favoritos.
+- Filtros temporales.
 
-#### Asistente
+#### Exportación
 
-- Recomendaciones similares a una obra.
-- Descubrimiento de contenido diferente.
-- Explicación de recomendaciones.
+- Exportar listas.
+- Exportar valoraciones.
+- Exportar reseñas.
+- Descarga de archivo.
 
 ---
 
-## Persona 2 - Funcionalidades Sociales y Notificaciones
+## Persona 2 - Perfiles y actividad
 
 ### Historias asignadas
 
-- H5.1 Configuración de notificaciones.
-- H5.2 Notificaciones de interacción.
-- H7.2 Solicitudes de amistad.
-- H10.9 Recomendaciones basadas en amigos.
+- H4.5 Historial de actividad.
+- H5.3 Privacidad del perfil.
+- H6.3 Recuperar contraseña.
 
 ### Tareas
+- Conectar la API
 
-#### Notificaciones
+#### Estados
 
-- Preferencias de notificación.
-- Categorías configurables.
-- Persistencia entre sesiones.
-- Sistema de avisos.
+- Mostrar estado en perfil.
+- Mostrar estado en listas.
+- Adaptar textos según tipo.
 
-#### Interacciones
+#### Actividad
 
-- Comentarios.
-- Seguidores.
-- Valoraciones.
-- Enlaces al contenido relacionado.
+- Registro de acciones.
+- Historial cronológico.
+- Visualización en perfil.
 
-#### Amistades
+#### Privacidad
 
-- Enviar solicitudes.
-- Aceptar solicitudes.
-- Rechazar solicitudes.
-- Eliminar solicitudes.
-- Control de acceso a contenido privado.
+- Público.
+- Privado.
+- Solo amigos.
 
-#### Asistente
+#### Recuperación
 
-- Detección de usuarios afines.
-- Recomendaciones basadas en amigos.
-- Justificación de coincidencias.
+- Solicitud de recuperación.
+- Restablecimiento de contraseña.
 
 ---
 
-## Persona 3 - Moderación y Consultas Inteligentes
+## Persona 3 - Descubrimiento y catálogo
 
 ### Historias asignadas
 
-- H8.2 Reportar contenido.
-- H8.3 Suspensión de usuarios.
-- H10.3 Recomendaciones por situación.
-- H10.7 Comparación entre obras.
-- H10.10 Consultas sobre creadores.
+- H2.4 Obras similares.
+- H3.3 Creadores relacionados.
 
 ### Tareas
+- Meter los géneros en la ficha técnica de la obra.
+#### Obras similares
+
+- Recomendaciones por género.
+- Recomendaciones por creador.
+- Mostrar mínimo cinco.
+
+#### Creadores relacionados
+
+- Colaboradores frecuentes.
+- Proyectos compartidos.
+- Enlaces directos.
+
+#### Mejora catálogo
+
+- Añadir géneros a todas las obras.
+- Revisar fichas técnicas.
+- Mejorar la información mostrada.
+
+---
+
+## Persona 4 - Funcionalidades sociales
+
+### Historias asignadas
+
+- H4.6 Nombre de usuario.
+- H7.1 Seguir usuarios.
+- H7.3 Comentarios en reseñas.
+- H7.4 Me gusta en reseñas.
+
+### Tareas
+
+#### Perfil
+
+- Username único.
+- Cambio de username.
+- Validación de disponibilidad.
+
+#### Social
+
+- Sistema de seguidores.
+- Sistema de comentarios.
+- Sistema de likes.
+- Actualización de contadores.
+
+---
+
+## Persona 5 - Moderación y experiencia visual
+
+### Historias asignadas
+
+- H1.3 Editar obra enviada.
+- H8.1 Moderación de obras.
+
+### Tareas
+
+#### Obras
+
+- Edición de obras.
+- Revalidación automática.
 
 #### Moderación
 
-- Sistema de reportes.
-- Gestión de estados.
-- Motivos de reporte.
-- Panel para moderadores.
-
-#### Administración
-
-- Suspensión de cuentas.
-- Restauración de cuentas.
-- Historial de sanciones.
-- Restricción de acceso.
-
-#### Asistente
-
-- Recomendaciones según contexto.
-- Comparación de obras.
-- Consultas sobre creadores.
-- Mostrar información relacionada.
-
----
-
-## Persona 4 - Gamificación
-
-### Historias asignadas
-
-- H9.1 Insignias.
-- H9.2 Sistema de experiencia.
-- H9.3 Logros.
-- H10.8 Resumen mensual.
-
-### Tareas
-
-#### Insignias
-
-- Definición de insignias.
-- Asignación automática.
-- Visualización en perfil.
+- Justificaciones.
 - Notificaciones.
+- Mejoras del panel de moderación.
 
-#### Experiencia
+#### Diseño
 
-- Sistema de puntos.
-- Cálculo de niveles.
-- Barra de progreso.
-- Visibilidad pública.
+- Colorear etiquetas por tipo:
+  - Libro.
+  - Película.
+  - Serie.
+  - Videojuego.
+  - Música.
 
-#### Logros
-
-- Sección de logros.
-- Requisitos.
-- Fechas de obtención.
-- Distinción visual.
-
-#### Resumen mensual
-
-- Estadísticas mensuales.
-- Géneros predominantes.
-- Actividad del usuario.
-
----
-
-## Persona 5 - Tendencias y Asistente IA
-
-### Historias asignadas
-
-- H2.7 Tendencias.
-- H10.1 Recomendaciones personalizadas.
-- H10.4 Generación automática de listas.
-- H10.5 Análisis de gustos.
-
-### Tareas
-
-#### Tendencias
-
-- Crear apartado de tendencias.
-- Clasificación por tipo.
-- Actualización automática.
-- Acceso a fichas técnicas.
-
-#### Asistente
-
-- Consultas en lenguaje natural.
-- Generación automática de listas.
-- Análisis de gustos.
-- Resúmenes personalizados.
-- Integración frontend y backend del asistente.
+- Mejoras visuales generales.
+- Revisión de consistencia de interfaz.
 
 ---
 
@@ -425,17 +287,15 @@ Completar todas las historias de usuario pendientes para finalizar Shelfie, inco
 ### Días 1-2
 
 - Diseño técnico.
-- Nuevas entidades.
-- Adaptación de base de datos.
-- Definición de endpoints.
-- Diseño de interfaces.
+- Modelo de datos.
+- Entidades nuevas.
+- Endpoints necesarios.
 
 ### Días 3-5
 
 - Implementación backend.
-- Persistencia de datos.
-- Servicios principales.
-- Pruebas unitarias iniciales.
+- Pruebas unitarias.
+- Persistencia.
 
 ---
 
@@ -443,48 +303,113 @@ Completar todas las historias de usuario pendientes para finalizar Shelfie, inco
 
 ### Días 6-8
 
-- Desarrollo frontend.
-- Integración backend-frontend.
+- Frontend.
+- Integración.
 - Validaciones.
-- Pruebas funcionales.
 
 ### Días 9-10
 
 - Testing completo.
 - Corrección de errores.
-- Validación de criterios de aceptación.
-- Revisión cruzada entre compañeros.
-- Preparación de la entrega y demostración.
+- Revisión de criterios de aceptación.
+- Demo interna.
 
 ---
 
-# Resultado Esperado
+# Resultado esperado
 
-Al finalizar el Sprint deberán quedar terminadas las siguientes historias:
+Al finalizar el Sprint 4 deberán quedar terminadas:
 
-- H2.1
-- H2.5
-- H2.7
-- H5.1
-- H5.2
-- H7.2
-- H8.2
-- H8.3
-- H9.1
-- H9.2
-- H9.3
-- H10.1
-- H10.2
-- H10.3
-- H10.4
-- H10.5
-- H10.6
-- H10.7
-- H10.8
-- H10.9
-- H10.10
+- H1.1
+- H1.8
+- H1.10
+- H1.11
+- H4.5
+- H4.6
+- H5.3
+- H6.3
+- H7.1
+- H7.3
+- H7.4
+- H8.1
 
-Con ello la plataforma Shelfie quedará completamente finalizada y preparada para la entrega del proyecto.
+Y quedar muy avanzadas:
+
+- H2.4
+- H3.3
+
+# Sprint 3 - Planificación
+
+## Objetivo del Sprint
+
+Desarrollar una versión más completa de la plataforma que permita a un usuario:
+
+- Consultar perfiles y listas públicas de otros usuarios.
+- Compartir listas mediante enlaces.
+- Subir nuevas obras como autor.
+- Registrar y consultar su progreso en una obra.
+- Consultar estadísticas y hábitos de consumo.
+- Acceder a fichas técnicas más completas.
+- Navegar entre creadores y sus obras relacionadas.
+- Personalizar mejor su perfil mediante foto y banner.
+- Consultar su actividad reciente.
+- Disfrutar de una experiencia de uso más rápida, intuitiva y visualmente más cuidada.
+
+---
+
+# Historias de Usuario Incluidas
+
+## H2.6 - Listas públicas de otros usuarios
+
+**Como usuario, quiero consultar las listas públicas de otros usuarios para encontrar nuevas recomendaciones.**
+
+### Criterios de aceptación
+
+- Puedo acceder a listas públicas.
+- Puedo abrir las fichas de las obras que contienen.
+- Puedo ver quién creó la lista.
+- Las listas muestran una descripción.
+
+---
+
+## H7.5 - Compartir listas
+
+**Como usuario, quiero compartir una lista pública mediante un enlace para recomendar contenido a otras personas.**
+
+### Criterios de aceptación
+
+- Cada lista pública dispone de una URL única.
+- Puedo copiar la URL.
+- Los usuarios autorizados pueden acceder.
+- La lista mantiene su configuración de privacidad.
+
+---
+
+## H1.3 - Subir obra
+
+**Como autor, quiero poder subir mi obra a la plataforma para que los usuarios puedan descubrirla.**
+
+### Criterios de aceptación
+
+- Puedo crear una ficha nueva.
+- La ficha queda pendiente de validación.
+- Puedo editar la información enviada.
+- Puedo consultar el estado de validación.
+
+---
+
+## H1.8 - Registrar progreso
+
+**Como usuario, quiero registrar mi progreso en una obra para saber cuánto me falta para completarla.**
+
+### Criterios de aceptación
+
+- En libros puedo registrar páginas leídas.
+- En series puedo registrar episodios vistos.
+- En videojuegos puedo registrar porcentaje completado.
+- El progreso se muestra en mi perfil.
+
+---
 
 # Sprint 4 - Planificación
 
