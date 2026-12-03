@@ -1,3 +1,366 @@
+# Sprint 5 - Planificación
+
+## Objetivo del Sprint
+
+Terminar la plataforma por completo, dejándola estable y lista para la entrega. Se cierran todas las historias pendientes del Sprint 4 y se añaden las mejoras finales:
+
+- Consultar estadísticas, progreso y géneros favoritos desde el perfil.
+- Tener un nombre de usuario único y una foto de perfil por defecto.
+- Subir y editar obras con idioma y foto, y que se moderen con justificación y notificación.
+- Buscar obras filtrando por idioma y ordenadas por parecido y popularidad.
+- Disfrutar de una interfaz más cuidada, con modo oscuro y actividad reciente en pestañas.
+
+---
+
+# Historias de Usuario Incluidas
+
+## H1.8 - Registrar progreso
+
+### Pendiente
+
+- Mostrar el progreso en el perfil.
+
+---
+
+## H1.3 - Subir obra
+
+### Pendiente
+
+- Añadir una foto al subir la obra.
+
+---
+
+## H4.2 - Foto de perfil
+
+### Pendiente
+
+- Foto de perfil por defecto si no se ha subido ninguna.
+
+---
+
+## H4.5 - Actividad reciente
+
+### Pendiente
+
+- Mostrar la actividad reciente en formato pestaña.
+
+---
+
+## H6.1 - Registro
+
+### Pendiente
+
+- Si no se puede enviar el correo de verificación, el correo no se guarda en la base de datos.
+
+---
+
+## H8.1 - Moderación de obras
+
+### Pendiente
+
+- Justificación de aprobación/rechazo.
+- Notificación al autor.
+
+---
+
+## Mejoras de búsqueda
+
+- Quitar la pestaña de usuarios del buscador.
+- Primeras obras aparecidas: filtro por idioma de las obras de las APIs.
+- Al buscar, mostrar las obras con el título más parecido o las más populares con ese título.
+
+---
+
+## Mejora visual
+
+- Mejorar los espacios de la web.
+- Añadir modo oscuro.
+
+---
+
+# Reparto del Trabajo
+
+## Persona 1 - Estadísticas, exportación y progreso
+
+### Historias asignadas
+
+- H1.8 Registrar progreso.
+- H1.10 Estadísticas.
+- H1.11 Exportar datos.
+
+### Tareas
+
+#### Progreso
+
+- Mostrar el progreso de libros, series, videojuegos y películas en el perfil.
+
+#### Estadísticas
+
+- Número de películas vistas.
+- Número de libros leídos.
+- Géneros favoritos.
+- Filtros temporales.
+
+#### Exportación
+
+- Exportar listas.
+- Exportar valoraciones.
+- Exportar reseñas.
+- Descarga de archivo.
+
+#### Modo oscuro (si da tiempo)
+
+- Variables de color en la hoja de estilos común.
+- Botón para cambiar de modo.
+- Guardar la preferencia del usuario.
+
+#### Pruebas y documentación
+
+- Pruebas de sus funcionalidades.
+- Documentar sus funcionalidades.
+
+---
+
+## Persona 2 - Perfil y cuenta
+
+### Historias asignadas
+
+- H4.2 Foto de perfil.
+- H4.5 Actividad reciente.
+- H4.6 Nombre de usuario.
+- H5.3 Privacidad del perfil.
+- H6.1 Registro.
+
+### Tareas
+
+#### Nombre de usuario
+
+- Username único.
+- Cambio de username.
+- Validación de disponibilidad.
+- Actualización en toda la aplicación.
+
+#### Foto de perfil
+
+- Imagen por defecto si no se ha subido ninguna.
+- Usarla en la cabecera, el perfil y junto a las reseñas.
+
+#### Perfil
+
+- Reorganizar el perfil en pestañas.
+- Actividad reciente en formato pestaña.
+
+#### Privacidad
+
+- Comprobar público, privado y solo amigos en todas las vistas del perfil.
+
+#### Registro (si da tiempo)
+
+- Si falla el envío del correo de verificación, no guardar el usuario ni el correo.
+
+#### Pruebas y documentación
+
+- Pruebas de sus funcionalidades.
+- Documentar sus funcionalidades.
+
+---
+
+## Persona 3 - Buscador y catálogo
+
+### Historias asignadas
+
+- Mejoras de búsqueda.
+
+### Tareas
+
+#### Buscador
+
+- Quitar la pestaña de usuarios.
+- Ordenar los resultados por título más parecido y, en caso de empate, por más popular.
+
+#### Idioma
+
+- Añadir el campo idioma a la entidad Obra (en los primeros días, para que lo use la Persona 5).
+- Filtrar por idioma las obras de TMDB, Google Books y RAWG.
+- Filtrar por idioma las obras del catálogo propio.
+
+#### Catálogo
+
+- Comprobar que las obras externas guardan idioma y géneros.
+
+#### Pruebas y documentación
+
+- Pruebas de sus funcionalidades.
+- Documentar sus funcionalidades.
+
+---
+
+## Persona 4 - Funcionalidades sociales y notificaciones
+
+### Historias asignadas
+
+- H7.1 Seguir usuarios.
+- H7.3 Comentarios en reseñas.
+- H7.4 Me gusta en reseñas.
+- H5.3 Privacidad del perfil (parte social).
+
+### Tareas
+
+#### Notificaciones
+
+- Crear el sistema de notificaciones (entidad, endpoints y aviso en la cabecera).
+- Hacerlo en los primeros días, porque lo necesita la Persona 5.
+
+#### Social
+
+- Revisar seguir y dejar de seguir.
+- Revisar seguidores, seguidos y contadores.
+- Notificar al autor de la reseña al recibir un comentario o un me gusta.
+
+#### Solo amigos
+
+- Definir qué es un amigo (propuesta: seguimiento mutuo).
+- Integrarlo con la privacidad del perfil.
+
+#### Pruebas y documentación
+
+- Pruebas de sus funcionalidades.
+- Documentar sus funcionalidades.
+
+---
+
+## Persona 5 - Obras enviadas, moderación y diseño
+
+### Historias asignadas
+
+- H1.3 Subir obra.
+- H8.1 Moderación de obras.
+
+### Tareas
+
+#### Obras
+
+- Edición de obras con revalidación automática.
+- Selector de idioma al crear y editar una obra.
+- Subida de foto de la obra (formato y tamaño limitados).
+
+#### Moderación
+
+- Justificación al aprobar o rechazar.
+- Notificación al autor.
+- Mejoras del panel de moderación.
+
+#### Diseño
+
+- Colorear etiquetas por tipo:
+  - Libro.
+  - Película.
+  - Serie.
+  - Videojuego.
+  - Música.
+
+- Mejorar los espacios de toda la web.
+- Revisión de consistencia de interfaz.
+
+#### Pruebas y documentación
+
+- Pruebas de sus funcionalidades.
+- Documentar sus funcionalidades.
+
+---
+
+## Trabajo conjunto
+
+- Eliminar los datos de ejemplo de la base de datos.
+- Revisión cruzada: cada persona prueba las funcionalidades de otra.
+- Revisión conjunta de la aplicación completa.
+- Preparación de la demo y de la entrega final.
+
+---
+
+# Cronograma
+
+## Semana 1
+
+### Días 1-2
+
+- Diseño técnico.
+- Campo idioma en la entidad Obra.
+- Diseño del sistema de notificaciones.
+
+### Días 3-5
+
+- Implementación backend.
+- Pruebas unitarias.
+- Persistencia.
+
+---
+
+## Semana 2
+
+### Días 6-7
+
+- Frontend.
+- Integración.
+- Validaciones.
+- Tareas "si da tiempo" (modo oscuro y correo de verificación).
+
+### Día 8
+
+- Revisión cruzada.
+- Corrección de errores.
+
+### Día 9
+
+- Eliminar datos de ejemplo.
+- Revisión conjunta de la aplicación.
+- Congelar el código (solo se corrigen errores).
+
+### Día 10
+
+- Documentación final.
+- Revisión de criterios de aceptación.
+- Demo interna y entrega.
+
+---
+
+# Definición de Hecho
+
+Una historia se considerará terminada cuando:
+
+- El código esté subido al repositorio.
+- Cumpla todos los criterios de aceptación.
+- Haya sido revisada por otro miembro del equipo.
+- Funcione correctamente con la base de datos compartida.
+- No tenga errores críticos.
+- Esté integrada en la rama principal.
+
+---
+
+# Resultado esperado
+
+Al finalizar el Sprint 5 deberán quedar terminadas:
+
+- H1.3
+- H1.8
+- H1.10
+- H1.11
+- H4.2
+- H4.5
+- H4.6
+- H5.3
+- H7.1
+- H7.3
+- H7.4
+- H8.1
+- Mejoras de búsqueda.
+- Mejora visual.
+
+Y quedar terminadas si da tiempo:
+
+- Modo oscuro.
+- No guardar el correo si falla el envío de verificación.
+
 # Sprint 4 - Planificación
 
 ## Objetivo del Sprint
