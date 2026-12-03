@@ -197,7 +197,6 @@ La historia tiene **prioridad media** porque complementa la funcionalidad de lis
 
 - En libros puedo registrar páginas leídas.
 - En series puedo registrar episodios vistos.
-- En videojuegos puedo registrar porcentaje completado.
 - El progreso se muestra en mi perfil.
 
 #### Criterio INVEST
@@ -398,7 +397,7 @@ La historia tiene **prioridad media** porque mejora significativamente la utilid
 #### Criterios de aceptación
 
 - El buscador admite búsquedas por título.
-- El buscador muestra resultados relevantes.
+- El buscador permite acceder a creadores, usuarios y listas públicas.
 - El buscador permite acceder a las fichas técnicas.
 - Los resultados aparecen agrupados por tipo.
 
