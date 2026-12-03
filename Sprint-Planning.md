@@ -2,25 +2,22 @@
 
 ## Objetivo del Sprint
 
-Terminar la plataforma por completo, dejándola estable y lista para la entrega. Se cierran todas las historias pendientes del Sprint 4 y se añaden las mejoras finales:
+Terminar la plataforma por completo, dejándola estable y lista para la entrega. Se cierran todas las historias del backlog que faltaban y se añaden las mejoras finales:
 
-- Consultar estadísticas, progreso y géneros favoritos desde el perfil.
-- Tener un nombre de usuario único y una foto de perfil por defecto.
-- Subir y editar obras con idioma y foto, y que se moderen con justificación y notificación.
+- Tener una foto de perfil por defecto y la actividad reciente en pestañas.
+- Subir obras con foto.
+- Poder nombrar moderadores desde el panel de moderación.
 - Buscar obras filtrando por idioma y ordenadas por parecido y popularidad.
-- Disfrutar de una interfaz más cuidada, con modo oscuro y actividad reciente en pestañas.
+- Cambiar el país para consultar la disponibilidad de las obras.
+- Recibir recomendaciones personalizadas y consultar las tendencias.
+- Recibir avisos de las notificaciones en el navegador, acceder directamente al contenido relacionado y configurar qué notificaciones se reciben.
+- Reportar contenido inapropiado y suspender a los usuarios que incumplan las normas.
+- Conseguir insignias, puntos de experiencia, niveles y logros por la actividad en la plataforma.
+- Disfrutar de una interfaz más cuidada, con modo oscuro.
 
 ---
 
 # Historias de Usuario Incluidas
-
-## H1.8 - Registrar progreso
-
-### Pendiente
-
-- Mostrar el progreso en el perfil.
-
----
 
 ## H1.3 - Subir obra
 
@@ -58,8 +55,114 @@ Terminar la plataforma por completo, dejándola estable y lista para la entrega.
 
 ### Pendiente
 
-- Justificación de aprobación/rechazo.
-- Notificación al autor.
+- Poder nombrar moderadores a otros usuarios desde el apartado de moderación.
+
+---
+
+## H2.1 - Disponibilidad en plataformas
+
+### Pendiente
+
+- Poder cambiar el país en la configuración para ver la disponibilidad en ese país.
+
+---
+
+## H2.5 - Recomendaciones por valoraciones
+
+**Como usuario, quiero recibir recomendaciones basadas en mis valoraciones para descubrir contenido afín a mis gustos.**
+
+- Se consideran mis valoraciones.
+- Se consideran mis géneros favoritos.
+- Las recomendaciones se recalculan cuando se registra nueva actividad relevante.
+- Son accesibles desde la página principal.
+
+---
+
+## H2.7 - Tendencias
+
+**Como usuario, quiero consultar las tendencias del momento para descubrir contenido popular.**
+
+- Existe una sección de tendencias.
+- Las tendencias están separadas por tipo de obra.
+- Puedo acceder a la ficha técnica desde la tendencia.
+- Las tendencias se actualizan al menos una vez cada 24 horas.
+
+---
+
+## H5.1 - Configuración de notificaciones
+
+**Como usuario, quiero configurar qué notificaciones recibo para evitar información irrelevante.**
+
+- Puedo activar o desactivar notificaciones.
+- Existen categorías configurables.
+- Los cambios se guardan automáticamente.
+- La configuración persiste entre sesiones.
+
+---
+
+## H5.2 - Notificaciones de interacción
+
+### Pendiente
+
+- Mostrar un aviso en el navegador (portátil) cuando llega una notificación.
+- Al pulsar una notificación de comentario o me gusta, llevar a la reseña.
+- Al pulsar una notificación de seguimiento o de solicitud de amistad, llevar al perfil del usuario.
+- Notificar a quien envió una solicitud de amistad cuando la otra persona la acepta.
+
+---
+
+## H8.2 - Reportar contenido
+
+**Como usuario, quiero reportar contenido inapropiado para contribuir a una comunidad segura.**
+
+- Puedo seleccionar un motivo.
+- El reporte queda registrado.
+- Los moderadores pueden revisarlo.
+- El sistema almacena su estado.
+
+---
+
+## H8.3 - Suspender usuarios
+
+**Como administrador, quiero suspender usuarios que incumplen las normas para proteger la comunidad.**
+
+- Puedo suspender una cuenta.
+- Puedo restaurarla.
+- Existe un historial de sanciones.
+- Las cuentas suspendidas no pueden iniciar sesión.
+
+---
+
+## H9.1 - Insignias
+
+**Como usuario, quiero conseguir insignias por mi actividad para aumentar mi motivación.**
+
+- Existen al menos diez insignias predefinidas.
+- Las insignias se conceden automáticamente cuando se cumplen sus requisitos.
+- Las insignias se muestran en el perfil.
+- El usuario recibe una notificación al desbloquear una insignia.
+
+---
+
+## H9.2 - Niveles de experiencia
+
+**Como usuario, quiero disponer de un nivel de experiencia para visualizar mi participación en la plataforma.**
+
+- El sistema asigna puntos por actividades definidas en la plataforma.
+- Existe un nivel asociado a la cantidad de puntos acumulados.
+- Se muestra el progreso hacia el siguiente nivel.
+- Otros usuarios pueden consultar el nivel alcanzado.
+
+---
+
+## H9.3 - Logros
+
+**Como usuario, quiero consultar mis logros desbloqueados para hacer seguimiento de mis objetivos dentro de la plataforma.**
+
+- Existe una sección de logros.
+- Los logros muestran su fecha de obtención.
+- Los logros conseguidos se distinguen de los bloqueados.
+- Puedo consultar los requisitos para conseguir cada logro.
 
 ---
 
@@ -80,39 +183,37 @@ Terminar la plataforma por completo, dejándola estable y lista para la entrega.
 
 # Reparto del Trabajo
 
-## Persona 1 - Estadísticas, exportación y progreso
+## Persona 1 - Experiencia, logros y moderadores
 
 ### Historias asignadas
 
-- H1.8 Registrar progreso.
-- H1.10 Estadísticas.
-- H1.11 Exportar datos.
+- H9.2 Niveles de experiencia.
+- H9.3 Logros.
+- H8.1 Moderación de obras.
 
 ### Tareas
 
-#### Progreso
+#### Experiencia
 
-- Mostrar el progreso de libros, series, videojuegos y películas en el perfil.
+- Definir los puntos que da cada actividad (estado, valoración, reseña, lista, obra completada).
+- Registrar y acumular los puntos de cada usuario.
+- Calcular el nivel según los puntos acumulados.
+- Mostrar el nivel y el progreso hacia el siguiente en el perfil.
+- Permitir que otros usuarios consulten el nivel alcanzado.
+- Crear un servicio común que avise de cada actividad (lo usan los puntos, las insignias y las recomendaciones). Hacerlo en los primeros días.
 
-#### Estadísticas
+#### Logros
 
-- Número de películas vistas.
-- Número de libros leídos.
-- Géneros favoritos.
-- Filtros temporales.
+- Crear la sección de logros.
+- Mostrar la fecha de obtención de cada logro.
+- Distinguir los logros conseguidos de los bloqueados.
+- Mostrar los requisitos de cada logro.
 
-#### Exportación
+#### Gestión de moderadores
 
-- Exportar listas.
-- Exportar valoraciones.
-- Exportar reseñas.
-- Descarga de archivo.
-
-#### Modo oscuro (si da tiempo)
-
-- Variables de color en la hoja de estilos común.
-- Botón para cambiar de modo.
-- Guardar la preferencia del usuario.
+- Buscar un usuario desde el apartado de moderación.
+- Darle y quitarle el rol de moderador.
+- Permitir esta acción solo a moderadores o administradores.
 
 #### Pruebas y documentación
 
@@ -121,42 +222,44 @@ Terminar la plataforma por completo, dejándola estable y lista para la entrega.
 
 ---
 
-## Persona 2 - Perfil y cuenta
+## Persona 2 - Perfil, cuenta y tendencias
 
 ### Historias asignadas
 
 - H4.2 Foto de perfil.
 - H4.5 Actividad reciente.
-- H4.6 Nombre de usuario.
-- H5.3 Privacidad del perfil.
 - H6.1 Registro.
+- H8.3 Suspender usuarios.
+- H2.7 Tendencias.
 
 ### Tareas
-
-#### Nombre de usuario
-
-- Username único.
-- Cambio de username.
-- Validación de disponibilidad.
-- Actualización en toda la aplicación.
 
 #### Foto de perfil
 
 - Imagen por defecto si no se ha subido ninguna.
-- Usarla en la cabecera, el perfil y junto a las reseñas.
+- Usarla en la cabecera, en el perfil y junto a las reseñas.
 
 #### Perfil
 
 - Reorganizar el perfil en pestañas.
 - Actividad reciente en formato pestaña.
+- Dejar preparadas las pestañas de insignias, logros y nivel para la Persona 1 y la Persona 4.
 
-#### Privacidad
+#### Registro
 
-- Comprobar público, privado y solo amigos en todas las vistas del perfil.
+- Si falla el envío del correo de verificación, no guardar el usuario ni el correo en la base de datos.
 
-#### Registro (si da tiempo)
+#### Suspensión de usuarios
 
-- Si falla el envío del correo de verificación, no guardar el usuario ni el correo.
+- Suspender y restaurar cuentas desde el panel de administración.
+- Historial de sanciones.
+- Impedir el inicio de sesión a las cuentas suspendidas.
+
+#### Tendencias
+
+- Calcular las obras más populares por tipo.
+- Actualizar las tendencias al menos una vez cada 24 horas.
+- Sección de tendencias con enlace a la ficha técnica.
 
 #### Pruebas y documentación
 
@@ -165,24 +268,38 @@ Terminar la plataforma por completo, dejándola estable y lista para la entrega.
 
 ---
 
-## Persona 3 - Buscador y catálogo
+## Persona 3 - Buscador, recomendaciones y catálogo
 
 ### Historias asignadas
 
 - Mejoras de búsqueda.
+- H2.5 Recomendaciones por valoraciones.
+- H2.1 Disponibilidad en plataformas.
 
 ### Tareas
 
 #### Buscador
 
-- Quitar la pestaña de usuarios.
+- Quitar la pestaña de usuarios, ponerla solo en el apartado "general".
 - Ordenar los resultados por título más parecido y, en caso de empate, por más popular.
 
 #### Idioma
 
-- Añadir el campo idioma a la entidad Obra (en los primeros días, para que lo use la Persona 5).
+- Añadir el campo idioma a la entidad Obra.
 - Filtrar por idioma las obras de TMDB, Google Books y RAWG.
 - Filtrar por idioma las obras del catálogo propio.
+
+#### Recomendaciones
+
+- Calcular recomendaciones a partir de las valoraciones y los géneros favoritos del usuario.
+- Recalcularlas cuando se registre actividad relevante.
+- Mostrarlas en la página principal.
+
+#### Disponibilidad
+
+- Añadir en la configuración un selector de país.
+- Guardar el país elegido por el usuario.
+- Mostrar la disponibilidad de las fichas según ese país.
 
 #### Catálogo
 
@@ -195,32 +312,47 @@ Terminar la plataforma por completo, dejándola estable y lista para la entrega.
 
 ---
 
-## Persona 4 - Funcionalidades sociales y notificaciones
+## Persona 4 - Notificaciones e insignias
 
 ### Historias asignadas
 
-- H7.1 Seguir usuarios.
-- H7.3 Comentarios en reseñas.
-- H7.4 Me gusta en reseñas.
-- H5.3 Privacidad del perfil (parte social).
+- H5.1 Configuración de notificaciones.
+- H5.2 Notificaciones de interacción.
+- H9.1 Insignias.
 
 ### Tareas
 
-#### Notificaciones
+#### Avisos en el navegador
 
-- Crear el sistema de notificaciones (entidad, endpoints y aviso en la cabecera).
-- Hacerlo en los primeros días, porque lo necesita la Persona 5.
+- Mostrar un aviso en el navegador cuando llega una notificación.
+- Pedir al usuario el permiso del navegador y guardar su respuesta.
+- Comprobar las notificaciones nuevas de forma periódica.
 
-#### Social
+#### Enlaces de las notificaciones
 
-- Revisar seguir y dejar de seguir.
-- Revisar seguidores, seguidos y contadores.
-- Notificar al autor de la reseña al recibir un comentario o un me gusta.
+- Comentario o me gusta: llevar a la reseña.
+- Seguimiento o solicitud de amistad: llevar al perfil del usuario.
+- Insignia: llevar a las insignias del perfil.
+- Marcar la notificación como leída al pulsarla.
 
-#### Solo amigos
+#### Solicitudes de amistad
 
-- Definir qué es un amigo (propuesta: seguimiento mutuo).
-- Integrarlo con la privacidad del perfil.
+- Notificar a quien envió la solicitud cuando la otra persona la acepta.
+
+#### Configuración de notificaciones
+
+- Pantalla de configuración con categorías (comentarios, me gusta, seguidores, solicitudes de amistad, insignias, moderación).
+- Activar y desactivar cada categoría.
+- Activar y desactivar los avisos del navegador.
+- Guardado automático y persistencia entre sesiones.
+- Respetar la configuración al generar cada notificación.
+
+#### Insignias
+
+- Definir al menos diez insignias con sus requisitos.
+- Concederlas automáticamente al cumplir los requisitos, sin duplicarlas.
+- Mostrarlas en el perfil.
+- Notificar al usuario al desbloquear una insignia.
 
 #### Pruebas y documentación
 
@@ -229,37 +361,33 @@ Terminar la plataforma por completo, dejándola estable y lista para la entrega.
 
 ---
 
-## Persona 5 - Obras enviadas, moderación y diseño
+## Persona 5 - Obras, reportes y diseño
 
 ### Historias asignadas
 
 - H1.3 Subir obra.
-- H8.1 Moderación de obras.
+- H8.2 Reportar contenido.
 
 ### Tareas
 
 #### Obras
 
-- Edición de obras con revalidación automática.
-- Selector de idioma al crear y editar una obra.
 - Subida de foto de la obra (formato y tamaño limitados).
+- Mostrar la foto en la ficha, en el buscador y en las listas.
 
-#### Moderación
+#### Reportes
 
-- Justificación al aprobar o rechazar.
-- Notificación al autor.
-- Mejoras del panel de moderación.
+- Formulario de reporte con motivo.
+- Registro del reporte y de su estado.
+- Pantalla para que los moderadores los revisen.
 
 #### Diseño
 
-- Colorear etiquetas por tipo:
-  - Libro.
-  - Película.
-  - Serie.
-  - Videojuego.
-  - Música.
-
 - Mejorar los espacios de toda la web.
+- Añadir modo oscuro:
+  - Variables de color en la hoja de estilos común.
+  - Botón para cambiar de modo.
+  - Guardar la preferencia del usuario.
 - Revisión de consistencia de interfaz.
 
 #### Pruebas y documentación
@@ -286,7 +414,9 @@ Terminar la plataforma por completo, dejándola estable y lista para la entrega.
 
 - Diseño técnico.
 - Campo idioma en la entidad Obra.
-- Diseño del sistema de notificaciones.
+- Servicio común de actividad.
+- Diseño de puntos, insignias, logros y sanciones.
+- Diseño de las categorías de notificaciones.
 
 ### Días 3-5
 
@@ -303,7 +433,6 @@ Terminar la plataforma por completo, dejándola estable y lista para la entrega.
 - Frontend.
 - Integración.
 - Validaciones.
-- Tareas "si da tiempo" (modo oscuro y correo de verificación).
 
 ### Día 8
 
@@ -342,24 +471,22 @@ Una historia se considerará terminada cuando:
 Al finalizar el Sprint 5 deberán quedar terminadas:
 
 - H1.3
-- H1.8
-- H1.10
-- H1.11
+- H2.1
+- H2.5
+- H2.7
 - H4.2
 - H4.5
-- H4.6
-- H5.3
-- H7.1
-- H7.3
-- H7.4
+- H5.1
+- H5.2
+- H6.1
 - H8.1
+- H8.2
+- H8.3
+- H9.1
+- H9.2
+- H9.3
 - Mejoras de búsqueda.
-- Mejora visual.
-
-Y quedar terminadas si da tiempo:
-
-- Modo oscuro.
-- No guardar el correo si falla el envío de verificación.
+- Mejora visual (espacios y modo oscuro).
 
 # Sprint 4 - Planificación
 
