@@ -1,3 +1,8 @@
+Poner en el read me la versión de java
+
+
+
+
 - quitar la pestaña de usuarios en el buscador de películas, series...
 - Hay que meter una foto de perfil por defecto si no se ha metido ninguna. 
 - Cambiar H1.8, en videojuegos no vamos a registrar el porcentaje completado.
