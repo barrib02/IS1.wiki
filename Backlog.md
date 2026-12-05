@@ -550,6 +550,7 @@ La historia tiene **prioridad media** porque mejora la experiencia de descubrimi
 - Las tendencias están separadas por tipo de obra.
 - Puedo acceder a la ficha técnica desde la tendencia.
 - Las tendencias se actualizan al menos una vez cada 24 horas.
+- Se considera como "tendencia" a la obra de cada tipo que tenga más valoraciones en la aplicación. En caso de que haya dos obras con el mismo número de valoraciones, se considerará el número de reseñas. Como último desempate, se considerará el número de comentarios. 
 
 #### Criterio INVEST
 
