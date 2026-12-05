@@ -1,6 +1,6 @@
-#05/12/2026
+# 05/12/2026
 
-##¿Qué hemos hecho?
+## ¿Qué hemos hecho?
 
 - Hemos avanzado en la historia de usuario H1.3 (Subir obra), permitiendo añadir una foto de portada al subir o editar una obra.
 - Hemos creado el endpoint de subida de la imagen, con validación de formato (JPG, PNG y WEBP) y de tamaño máximo (5 MB), y comprobación de que solo el autor o un moderador pueden cambiarla.
@@ -14,7 +14,7 @@
 - Hemos creado la pantalla de revisión de reportes para los moderadores, desde la que pueden eliminar el contenido reportado o descartar el reporte.
 - Hemos preparado la mejora visual: hemos analizado la hoja de estilos común y definido las variables de color necesarias para el modo oscuro.
 
-##¿Qué vamos a hacer?
+## ¿Qué vamos a hacer?
 
 - Terminar el modo oscuro: aplicar las variables de color en la hoja de estilos y en las páginas, añadir el botón para cambiar de modo y guardar la preferencia del usuario.
 - Mejorar los espacios de toda la web y revisar la consistencia de la interfaz, reutilizando en la hoja de estilos común las clases que están repetidas en varias páginas.
