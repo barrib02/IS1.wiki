@@ -1,3 +1,24 @@
+# 04/12/2026
+
+## ¿Qué hemos hecho?
+1. Hemos completado la historia de usuario H4.2 (Foto de perfil), estableciendo una imagen de perfil por defecto para aquellos usuarios que no hayan subido una fotografía propia.
+2. Hemos completado la mejora de la historia H6.1 (Registro), garantizando que el correo electrónico no se almacene en la base de datos cuando falle el envío del correo de verificación.
+3. Hemos desarrollado la historia de usuario H2.7 (Tendencias), incorporando una sección dedicada a mostrar el contenido más popular de la plataforma. Se considera el contenido con más valoraciones al más popular.
+4. Hemos organizado las tendencias por tipo de obra para facilitar la navegación y el descubrimiento de contenido.
+5. Hemos habilitado el acceso directo a la ficha técnica de cada obra desde la sección de tendencias.
+6. Hemos implementado la actualización automática de las tendencias con una periodicidad de menos de 24 horas.
+7. Hemos desarrollado la historia de usuario H8.3 (Suspender usuarios), permitiendo a los administradores suspender cuentas que incumplen las normas de la comunidad.
+8. Hemos añadido la funcionalidad para restaurar cuentas previamente suspendidas.
+9. Hemos incorporado un historial de sanciones para registrar las acciones administrativas realizadas sobre los usuarios.
+10. Hemos garantizado que las cuentas suspendidas no puedan iniciar sesión mientras la sanción permanezca activa.
+11. Hemos realizado pruebas funcionales y de integración para validar el correcto comportamiento de las nuevas funcionalidades implementadas.
+
+## ¿Qué vamos a hacer?
+1. Corregir las incidencias detectadas durante las pruebas unitarias.
+2. Revisar la consistencia visual de la sección de reseñas, comentarios y valoraciones con el resto de la aplicación.
+3. Preparar la documentación técnica y de usuario correspondiente a las nuevas funcionalidades implementadas.
+4. Integrar los cambios con el resto de desarrollos del sprint y resolver posibles conflictos o incompatibilidades.
+
 # 30/11/2026
 
 ## ¿Qué hemos hecho?
@@ -21,8 +42,17 @@
 # 28/11/2026
 
 ## ¿Qué hemos hecho?
-1. Hemos acabado las historias 7.3 y 7.4. 
-2. Hemos hecho la historia 7.1
+1. Hemos acabado la historia 7.3. 
+2. Hemos implementado la persistencia de comentarios en base de datos, creando las entidades, repositorios, servicios y controladores necesarios.
+3. Hemos conectado los comentarios con las reseñas para que cada reseña muestre sus comentarios asociados correctamente.
+4. Hemos desarrollado la interfaz de usuario para visualizar comentarios, incluyendo la carga dinámica y la opción de desplegar información adicional desde la ficha de una obra.
+5. Hemos integrado las reseñas de la comunidad en la vista de detalle de las obras, mostrando inicialmente las más relevantes y permitiendo cargar más contenido bajo demanda.
+6. Hemos completado la historia de usuario 7.4 (Me gusta en reseñas), permitiendo que los usuarios puedan indicar que una reseña les ha resultado útil.
+7. Hemos implementado la funcionalidad para añadir y retirar "me gusta" sobre las reseñas, actualizando el contador en tiempo real.
+8. Hemos adaptado los endpoints y servicios necesarios para gestionar las interacciones de los usuarios con las reseñas.
+9. Hemos desarrollado y revisado las pruebas unitarias asociadas a las funcionalidades de comentarios y valoraciones positivas.
+10. Hemos realizado pruebas de integración para validar la correcta interacción entre reseñas, comentarios y sistema de "me gusta".
+11. Hemos hecho la historia 7.1
 
 ## ¿Qué vamos a hacer?
 1. Revisar el seguimiento de los usuarios. 
