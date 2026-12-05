@@ -1,3 +1,29 @@
+#05/12/2026
+
+##¿Qué hemos hecho?
+
+- Hemos avanzado en la historia de usuario H1.3 (Subir obra), permitiendo añadir una foto de portada al subir o editar una obra.
+- Hemos creado el endpoint de subida de la imagen, con validación de formato (JPG, PNG y WEBP) y de tamaño máximo (5 MB), y comprobación de que solo el autor o un moderador pueden cambiarla.
+- Hemos añadido el campo de archivo con vista previa al formulario de subida y edición de obras.
+- Hemos mostrado la portada de la obra en su ficha, en las listas y en el panel de moderación, para que los moderadores puedan revisarla antes de validar.
+- Hemos hecho que, si el autor cambia la foto de una obra, esta vuelva a revisión, igual que al editar el resto de sus datos.
+- Hemos comenzado la historia de usuario H8.2 (Reportar contenido), creando la entidad, el repositorio, el servicio y el controlador de los reportes.
+- Hemos registrado en cada reporte su motivo, su estado (pendiente, resuelto o descartado) y el moderador que lo revisa.
+- Hemos añadido el botón para reportar reseñas y comentarios, con un formulario para elegir el motivo.
+- Hemos evitado que un usuario pueda reportar su propio contenido o reportar dos veces lo mismo.
+- Hemos creado la pantalla de revisión de reportes para los moderadores, desde la que pueden eliminar el contenido reportado o descartar el reporte.
+- Hemos preparado la mejora visual: hemos analizado la hoja de estilos común y definido las variables de color necesarias para el modo oscuro.
+
+##¿Qué vamos a hacer?
+
+- Terminar el modo oscuro: aplicar las variables de color en la hoja de estilos y en las páginas, añadir el botón para cambiar de modo y guardar la preferencia del usuario.
+- Mejorar los espacios de toda la web y revisar la consistencia de la interfaz, reutilizando en la hoja de estilos común las clases que están repetidas en varias páginas.
+- Realizar las pruebas unitarias de la subida de fotos y de los reportes.
+- Revisar la consistencia visual de las reseñas, comentarios y valoraciones con el resto de la aplicación, incluyendo el nuevo botón de reportar.
+- Preparar la documentación técnica y de usuario de las funcionalidades implementadas.
+- Integrar los cambios con el resto de desarrollos del sprint y resolver posibles conflictos, sobre todo en la hoja de estilos y en la barra de navegación.
+- Eliminar los datos de ejemplo de la base de datos antes de la entrega.
+
 # 04/12/2026
 
 ## ¿Qué hemos hecho?
