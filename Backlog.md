@@ -366,10 +366,16 @@ La historia tiene **prioridad alta** porque garantiza la correcta identificació
 
 #### Criterios de aceptación
 
-- La disponibilidad aparece en la ficha técnica.
-- La información se adapta al país configurado.
-- Se muestran plataformas de streaming y tiendas digitales.
-- La información de disponibilidad se actualiza al menos una vez al día.
+- La información de disponibilidad aparece en la ficha técnica de las películas y series.
+- El usuario puede seleccionar su país desde la página de configuración.
+- España se establece como país predeterminado.
+- El país seleccionado se guarda y se mantiene entre sesiones.
+- La información de disponibilidad se adapta al país configurado por el usuario.
+- Se muestran las plataformas de streaming y las tiendas digitales cuando existe información disponible.
+- Se diferencia entre las opciones de suscripción, alquiler y compra.
+- Se informa al usuario cuando no existen datos de disponibilidad para el país seleccionado.
+- La información de disponibilidad se consulta directamente a la API de TMDB al acceder a la ficha técnica, evitando almacenar datos desactualizados en la base de datos.
+
 
 #### Criterio INVEST
 
@@ -486,10 +492,22 @@ La historia tiene **prioridad media** porque mejora la experiencia de navegació
 
 #### Criterios de aceptación
 
-- Se consideran mis valoraciones.
-- Se consideran mis géneros favoritos.
-- Las recomendaciones se recalculan cuando se registra nueva actividad relevante.
-- Son accesibles desde la página principal.
+#### Criterios de aceptación
+
+- Se consideran las valoraciones realizadas por el usuario, dando mayor relevancia a las obras mejor valoradas.
+- Se consideran las obras marcadas como favoritas.
+- Se identifican los géneros preferidos del usuario a partir de sus valoraciones y obras favoritas.
+- Se tienen en cuenta las valoraciones negativas para reducir la afinidad con determinados géneros.
+- Se recomiendan obras tanto del catálogo interno como de las APIs externas.
+- Las recomendaciones se ordenan según su afinidad con las preferencias del usuario.
+- No se recomiendan obras que el usuario ya ha valorado, marcado como favoritas, comenzado, completado o abandonado.
+- Se evita mostrar obras duplicadas entre las recomendaciones.
+- Únicamente se muestran recomendaciones de obras que disponen de portada.
+- Se muestran un máximo de 12 recomendaciones.
+- Las recomendaciones se recalculan al volver a consultar la página principal, teniendo en cuenta la nueva actividad relevante del usuario.
+- Las recomendaciones son accesibles desde la sección General de la página principal.
+- Si alguna API externa falla, se mantienen las recomendaciones obtenidas del catálogo interno y de las demás APIs.
+
 
 #### Criterio INVEST
 
