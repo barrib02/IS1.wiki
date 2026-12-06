@@ -78,6 +78,31 @@ Terminar la plataforma por completo, dejándola estable y lista para la entrega.
 
 ---
 
+## H2.9 - Ordenación de resultados
+
+**Como usuario, quiero que los resultados de búsqueda se ordenen según su relevancia y popularidad para encontrar las obras que busco más fácilmente.**
+
+- Se considera la similitud entre el título y el texto buscado.
+- Se tiene en cuenta la popularidad de las obras en las APIs externas.
+- Se considera la popularidad de las obras dentro de la plataforma.
+- Se favorecen las obras en español cuando no se selecciona un idioma.
+- Los resultados se ordenan automáticamente combinando estos criterios.
+
+---
+
+## H2.10 - Filtrado por idioma
+
+**Como usuario, quiero filtrar las obras por idioma para encontrar contenido adaptado a mis preferencias lingüísticas.**
+
+- Se puede seleccionar entre todos los idiomas, español e inglés.
+- El filtro de idioma puede combinarse con el filtro por tipo de obra.
+- Los libros se filtran según el idioma de la edición.
+- La información de películas y series se adapta al idioma seleccionado cuando está disponible.
+- Las sugerencias del buscador tienen en cuenta el idioma seleccionado.
+- Los resultados se actualizan al modificar el filtro.
+
+---
+
 ## H2.7 - Tendencias
 
 **Como usuario, quiero consultar las tendencias del momento para descubrir contenido popular.**
@@ -275,8 +300,12 @@ Terminar la plataforma por completo, dejándola estable y lista para la entrega.
 - Mejoras de búsqueda.
 - H2.5 Recomendaciones por valoraciones.
 - H2.1 Disponibilidad en plataformas.
+- H2.9 - Ordenación de resultados según relevancia y popularidad.
+- H2.10 - Filtrado de obras por idioma.
 
 ### Tareas
+
+- Optimización del rendimiento del buscador y del sistema de recomendaciones mediante caché temporal, consultas simultáneas a las APIs externas y mejoras en el autocompletado.
 
 #### Buscador
 
