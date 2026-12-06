@@ -1,3 +1,23 @@
+
+# 06/12/2026
+
+## ¿Qué hemos hecho?
+
+1. Hemos mejorado el buscador, incorporando filtros de idioma y una ordenación de las obras según su relevancia y popularidad, tanto externa como interna.
+2. Hemos incorporado el almacenamiento de idiomas y géneros de las obras externas, permitiendo también registrar nuevos géneros dinámicamente.
+3. Hemos desarrollado un sistema de recomendaciones personalizadas basado en las valoraciones, los favoritos y las preferencias de cada usuario.
+4. Hemos incorporado la selección del país en la configuración del usuario para consultar la disponibilidad de películas y series en las plataformas correspondientes.
+5. Hemos optimizado el rendimiento del buscador mediante una caché temporal, la ejecución simultánea de consultas a las APIs externas y mejoras en el autocompletado.
+6. Hemos conseguido reducir un 97,5 % el tiempo medio de las búsquedas repetidas mediante el uso de la caché.
+7. Hemos mejorado la presentación visual de las fichas de las obras y del perfil.
+8. Hemos desarrollado 230 nuevas pruebas unitarias, recuperado 6 pruebas anteriores y corregido los errores detectados durante su ejecución.
+
+## ¿Qué vamos a hacer?
+
+1. Actualizar las historias de usuario, sus criterios de aceptación y el tablero Kanban.
+2. Documentar las funcionalidades desarrolladas, las pruebas unitarias y los resultados de la optimización.
+
+
 # 05/12/2026
 
 ## ¿Qué hemos hecho?
