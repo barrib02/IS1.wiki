@@ -616,6 +616,75 @@ La historia se considera de **tamaño mediano** porque requiere implementar un m
 
 La historia tiene **prioridad media** porque mejora significativamente la experiencia de búsqueda al permitir que los usuarios encuentren obras de manera más rápida y cómoda. Esta funcionalidad reduce el tiempo necesario para localizar contenido, facilita la identificación de títulos y simplifica la navegación hacia las fichas técnicas. Sin embargo, no resulta imprescindible para el funcionamiento principal de la plataforma, ya que los usuarios pueden seguir utilizando el buscador unificado para encontrar obras mediante búsquedas completas. Aunque representa una mejora importante de la usabilidad, su ausencia no impide realizar las operaciones esenciales del sistema.
 
+
+---
+
+### Historia 2.9
+
+**Como usuario, quiero que los resultados de búsqueda se ordenen según su relevancia y popularidad para encontrar las obras que busco más fácilmente.**
+
+#### Criterios de aceptación
+
+- Los resultados se ordenan automáticamente según su relevancia.
+- Se tiene en cuenta la similitud entre el título de la obra y el texto introducido por el usuario.
+- Se considera la popularidad de las obras obtenida de las APIs externas.
+- Se considera la popularidad de las obras dentro de la plataforma a partir de las valoraciones, reseñas, favoritos, listas y estados de consumo.
+- Se combinan los criterios de similitud y popularidad para establecer el orden de los resultados.
+- Se favorecen las obras en español cuando no se ha seleccionado un idioma concreto.
+- La popularidad interna se actualiza teniendo en cuenta las interacciones registradas en la plataforma.
+- La ordenación se aplica tanto a las obras del catálogo interno como a las obtenidas de las APIs externas.
+
+#### Criterio INVEST
+
+- **I:** Esta historia de usuario presenta una dependencia funcional del buscador unificado, ya que la ordenación se aplica sobre los resultados obtenidos durante la búsqueda. Sin embargo, la lógica de clasificación puede desarrollarse y probarse de forma independiente una vez disponible el mecanismo de búsqueda.
+- **N:** La historia es negociable, puesto que los criterios utilizados para calcular la relevancia, los pesos asignados a la similitud y a la popularidad, así como la preferencia lingüística, pueden ajustarse según las necesidades del cliente.
+- **V:** Aporta valor al usuario porque permite encontrar las obras más relevantes con mayor facilidad, evitando tener que recorrer numerosos resultados que presentan menor relación con la búsqueda realizada. Además, mejora la experiencia de navegación y facilita el descubrimiento de contenido popular.
+- **E:** El esfuerzo puede estimarse a partir de los criterios de aceptación, que permiten identificar las tareas necesarias para calcular la similitud de los títulos, obtener la popularidad interna y externa de las obras, combinar los diferentes criterios y ordenar los resultados.
+- **S:** La historia se centra en una única funcionalidad de negocio, que es la ordenación de los resultados de búsqueda. Aunque utiliza diferentes fuentes de información y criterios de clasificación, todos ellos persiguen el mismo objetivo funcional.
+- **T:** La historia puede probarse verificando que los resultados se ordenan según los criterios establecidos, que la similitud de los títulos y la popularidad influyen en su posición y que las nuevas interacciones registradas en la plataforma se tienen en cuenta en búsquedas posteriores.
+
+#### Tamaño
+
+La historia se considera de tamaño mediano porque requiere desarrollar un mecanismo de clasificación que combine la similitud de los títulos, la popularidad obtenida de diferentes APIs externas, la actividad registrada dentro de la plataforma y la preferencia lingüística. Además, es necesario normalizar los indicadores de popularidad procedentes de distintas fuentes y comprobar que la ordenación funciona correctamente para los diferentes tipos de obras. Aunque aprovecha el buscador previamente desarrollado, la combinación de estos criterios introduce una complejidad moderada.
+
+#### Prioridad
+
+La historia tiene prioridad alta porque mejora directamente la eficacia del buscador, una de las funcionalidades principales de la plataforma. Una ordenación adecuada permite localizar las obras deseadas con mayor rapidez, especialmente cuando existen numerosos resultados procedentes de diferentes fuentes. Además, facilita el acceso al contenido más relevante y mejora la experiencia general de búsqueda.
+
+---
+
+### Historia 2.10
+
+**Como usuario, quiero filtrar las obras por idioma para encontrar contenido adaptado a mis preferencias lingüísticas.**
+
+#### Criterios de aceptación
+
+- El buscador dispone de un selector de idioma.
+- El usuario puede seleccionar entre todos los idiomas, español e inglés.
+- El filtro de idioma puede combinarse con el filtro por tipo de obra.
+- Los libros se filtran según el idioma de la edición correspondiente.
+- Los títulos y las descripciones de películas y series se muestran en el idioma seleccionado cuando la información está disponible.
+- Las obras cuyo idioma se desconoce no se incluyen en los resultados filtrados por idioma, salvo las películas y series cuya información se consulta de forma localizada.
+- Las sugerencias del buscador tienen en cuenta el idioma seleccionado.
+- Los resultados se actualizan cuando el usuario modifica el filtro de idioma.
+
+#### Criterio INVEST
+
+- **I:** Esta historia de usuario presenta una dependencia funcional del buscador unificado, ya que el filtro se aplica sobre los resultados de búsqueda. Sin embargo, la lógica de filtrado y localización de contenido puede desarrollarse y probarse de forma independiente respecto a otras funcionalidades de la plataforma.
+- **N:** La historia es negociable, puesto que los idiomas disponibles, el diseño del selector, el tratamiento de las obras cuyo idioma se desconoce y los criterios de localización pueden ajustarse según las necesidades del cliente.
+- **V:** Aporta valor al usuario porque le permite encontrar contenido adaptado a sus preferencias lingüísticas, reduciendo la aparición de resultados que no se ajustan a sus necesidades y facilitando la consulta de información sobre las obras.
+- **E:** El esfuerzo puede estimarse a partir de los criterios de aceptación, que permiten identificar las tareas necesarias para incorporar el selector de idioma, obtener y almacenar la información lingüística de las obras, adaptar las consultas a las APIs externas y actualizar los resultados y las sugerencias.
+- **S:** La historia se centra en una única funcionalidad de negocio, que es la adaptación de los resultados de búsqueda al idioma seleccionado por el usuario. Aunque contempla diferentes tipos de obras y fuentes de información, todos ellos persiguen el mismo objetivo funcional.
+- **T:** La historia puede probarse verificando que el selector permite elegir los idiomas disponibles, que los libros se filtran correctamente, que la información de películas y series se localiza cuando está disponible y que el filtro puede combinarse con el tipo de obra y aplicarse a las sugerencias del buscador.
+
+#### Tamaño
+
+La historia se considera de tamaño mediano porque requiere incorporar información sobre el idioma de las obras, adaptar las consultas realizadas a las APIs externas y establecer diferentes mecanismos de filtrado y localización según el tipo de contenido. Además, es necesario modificar la interfaz del buscador, integrar el filtro con las sugerencias automáticas y comprobar su compatibilidad con los filtros existentes.
+
+#### Prioridad
+
+La historia tiene prioridad media porque mejora la experiencia de búsqueda y facilita el acceso a contenido adaptado a las preferencias lingüísticas del usuario. Sin embargo, el buscador puede seguir funcionando sin este filtro, permitiendo localizar obras mediante su título y tipo. Por ello, aunque aporta una mejora importante a la usabilidad de la plataforma, no resulta imprescindible para su funcionamiento básico.
+
 ---
 
 ## 3. Fichas técnicas de creadores
@@ -1572,6 +1641,8 @@ La historia tiene **prioridad alta** porque las fichas técnicas constituyen uno
 | 2.6 Listas públicas | Mediano | Media |
 | 2.7 Tendencias | Grande | Baja |
 | 2.8 Sugerencias en búsqueda | Pequeño | Media |
+| 2.9 Ordenación de resultados | Mediano | Alta |
+| 2.10 Filtrado por idioma | Mediano | Media |
 
 ## 3. Fichas técnicas de creadores
 
