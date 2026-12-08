@@ -1,3 +1,25 @@
+# 08/12/2026
+
+## ¿Qué hemos hecho?
+
+- Hemos avanzado en la historia de usuario H5.1 (Configuración de notificaciones), creando la entidad, el repositorio, el servicio y el controlador de las preferencias de notificación de cada usuario.
+- Hemos añadido a la página de configuración una sección de notificaciones con categorías (comentarios, me gusta, seguidores, solicitudes de amistad, insignias y moderación) que se activan y desactivan con un guardado automático y que se mantienen entre sesiones.
+- Hemos hecho que todas las notificaciones respeten la configuración del usuario: si una categoría está desactivada, la notificación no se genera.
+- Hemos avanzado en la historia de usuario H5.2 (Notificaciones de interacción), añadiendo las notificaciones de nuevo seguidor y de solicitud de amistad aceptada, que avisa a quien envió la solicitud.
+- Hemos guardado en cada notificación la reseña a la que se refiere, para que al pulsar una notificación de comentario o me gusta se lleve directamente a esa reseña, resaltándola. Las notificaciones de seguimiento y solicitud llevan al perfil del usuario y las de insignia, a las insignias del perfil.
+- Hemos creado los avisos del navegador: se pide el permiso al usuario, se guarda su respuesta y se comprueban las notificaciones nuevas de forma periódica para mostrar un aviso del sistema, que marca la notificación como leída al pulsarla.
+- Hemos avanzado en la historia de usuario H9.1 (Insignias), definiendo 14 insignias con sus requisitos y guardando las que consigue cada usuario, sin que se puedan duplicar.
+- Hemos hecho que las insignias se concedan automáticamente tras cada acción relevante del usuario y que se le notifique al desbloquear una nueva.
+- Hemos mostrado las insignias en el perfil, distinguiendo las conseguidas de las bloqueadas, y también en el perfil de otros usuarios, respetando su configuración de privacidad.
+- Hemos añadido la exportación de las insignias junto al resto de datos exportables.
+- Hemos preparado las pruebas unitarias de las insignias, de las preferencias de notificación, de la generación de notificaciones y del filtro de concesión de insignias.
+
+## ¿Qué vamos a hacer?
+
+- Ejecutar las pruebas unitarias y corregir los posibles fallos.
+- Integrar los cambios con el resto de desarrollos del sprint y resolver posibles conflictos, sobre todo en el perfil (pestañas de insignias) y en la página de notificaciones.
+- Realizar la revisión cruzada de funcionalidades con otro miembro del equipo.
+- Realizar la revisión conjunta de la aplicación completa y preparar la demo.
 
 # 06/12/2026
 
