@@ -487,7 +487,7 @@ Terminar la plataforma por completo, dejándola estable y lista para la entrega.
 # Capacidad, dependencias y contingencia
 
 - **Capacidad según datos reales** (en número de historias, hasta tener la escala en horas de [Estimación y métricas](Estimaci%C3%B3n-y-m%C3%A9tricas)): en el Sprint 3 se cerraron 7 historias y en el Sprint 4, 14. El Sprint 5 incluye 17 historias, pero varias ya estaban avanzadas o con trabajo parcial (H1.3, H4.2, H4.5, H6.1, H8.1) y las tareas de corrección de los sprints anteriores están incluidas en ellas.
-- **Objetivo medible:** cerrar las historias pendientes en el orden del Backlog y dejar la aplicación estable. Umbral propuesto (validar con el equipo): si a mitad de sprint no se han cerrado al menos 9 de las 17, se recortan las de menor prioridad (H9.1, H9.2 y H9.3, en ese orden inverso).
+- **Objetivo medible:** cerrar las historias pendientes en el orden del Backlog y dejar la aplicación estable. Si a mitad de sprint no se han cerrado al menos 9 de las 17, se recortan las de menor prioridad (H9.1, H9.2 y H9.3, en ese orden inverso).
 - **Dependencias:** H8.2 y H8.3 dependen de H8.1; H5.2 depende de H5.1; H9.2 y H9.3 dependen de H9.1.
 - **Contingencia:** si una historia no cabe, se divide en una parte mínima y otra ampliable. Responsable de vigilarlo: Álvaro Mota. Revisión: daily de mitad de sprint.
 
