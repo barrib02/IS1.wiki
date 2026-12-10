@@ -1,3 +1,5 @@
+> **Borrador de trabajo del equipo.** Estas notas no son documentación oficial. Lo que ya está decidido se recoge en el [Backlog](Backlog), la [Gestión de riesgos](Gesti%C3%B3n-de-riesgos) y las páginas de Sprint.
+
 Poner en el read me la versión de java
 
 
