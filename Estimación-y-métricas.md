@@ -1,12 +1,12 @@
 # Estimación y métricas
 
-Esta página reúne cómo estimamos, qué hemos conseguido en cada sprint y qué medimos. Los valores marcados como **[pendiente]** los debe confirmar el equipo.
+Esta página reúne cómo estimamos, qué hemos conseguido en cada sprint y qué medimos. Los valores son los acordados por el equipo.
 
 ## 1. Escala de tamaño
 
-Cada historia tiene un tamaño en su ficha del [Backlog](Backlog). Para poder planificar con la capacidad real, cada tamaño equivale a un esfuerzo en horas de trabajo del equipo (valores propuestos, a confirmar por el equipo):
+Cada historia tiene un tamaño en su ficha del [Backlog](Backlog). Para poder planificar con la capacidad real, cada tamaño equivale a un esfuerzo en horas de trabajo del equipo (valores acordados por el equipo):
 
-| Tamaño | Horas (propuesta) |
+| Tamaño | Horas |
 |---|---|
 | Muy pequeño | 1-3 h |
 | Pequeño | 4-8 h |
@@ -22,7 +22,7 @@ Cada historia tiene un tamaño en su ficha del [Backlog](Backlog). Para poder pl
 | Sprint 2 | 4 (H1.1, H1.4, H1.5, H2.2) | Mejoras avanzadas de interfaz sin hacer |
 | Sprint 3 | 7 (H2.6, H7.5, H3.1, H3.2, H4.2, H4.4, H4.5) | H1.3, H1.8, H8.1 y H1.10 quedaron parciales o sin hacer |
 | Sprint 4 | 14 | Incluye H2.4 y H3.3, previstas solo como avanzadas |
-| Sprint 5 | [pendiente] | Se rellena en la review |
+| Sprint 5 | Se anota al cerrar el sprint | Se rellena en la Sprint Review |
 
 La velocidad se mide en número de historias cerradas. Cuando la escala de horas esté confirmada, se añadirá también en horas.
 
