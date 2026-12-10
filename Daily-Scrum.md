@@ -1,4 +1,6 @@
-# 08/12/2026
+> **Cómo leer esta página.** Cada entrada indica el sprint al que pertenece cuando está confirmado. Los días **10, 11 y 12/11/2026: sin actividad** (no se trabajó esos días, por eso no hay daily). Las entradas anteriores al 07/11 no llevan sprint porque las fechas exactas de los Sprints 1 y 2 no se registraron: [pendiente: añadir el sprint].
+
+# 08/12/2026 (Sprint 5)
 
 ## ¿Qué hemos hecho?
 
@@ -21,7 +23,7 @@
 - Realizar la revisión cruzada de funcionalidades con otro miembro del equipo.
 - Realizar la revisión conjunta de la aplicación completa y preparar la demo.
 
-# 06/12/2026
+# 06/12/2026 (Sprint 5)
 
 ## ¿Qué hemos hecho?
 
@@ -40,7 +42,7 @@
 2. Documentar las funcionalidades desarrolladas, las pruebas unitarias y los resultados de la optimización.
 
 
-# 05/12/2026
+# 05/12/2026 (Sprint 5)
 
 ## ¿Qué hemos hecho?
 
@@ -66,7 +68,7 @@
 - Integrar los cambios con el resto de desarrollos del sprint y resolver posibles conflictos, sobre todo en la hoja de estilos y en la barra de navegación.
 - Eliminar los datos de ejemplo de la base de datos antes de la entrega.
 
-# 04/12/2026
+# 04/12/2026 (Sprint 5)
 
 ## ¿Qué hemos hecho?
 1. Hemos completado la historia de usuario H4.2 (Foto de perfil), estableciendo una imagen de perfil por defecto para aquellos usuarios que no hayan subido una fotografía propia.
@@ -87,7 +89,7 @@
 3. Preparar la documentación técnica y de usuario correspondiente a las nuevas funcionalidades implementadas.
 4. Integrar los cambios con el resto de desarrollos del sprint y resolver posibles conflictos o incompatibilidades.
 
-# 30/11/2026
+# 30/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
 1. Hemos completado la historia de usuario 2.4 (Obras similares): las fichas de las obras muestran recomendaciones en un desplegable, calculadas por géneros compartidos.
@@ -107,7 +109,7 @@
 3. Corregir los errores que surjan en las pruebas de integración con el resto de funcionalidades del Sprint 4.
 4. Revisar la consistencia visual de los nuevos desplegables con el resto de la interfaz.
 
-# 28/11/2026
+# 28/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
 1. Hemos acabado la historia 7.3. 
@@ -126,7 +128,7 @@
 1. Revisar el seguimiento de los usuarios. 
 2. Eliminar los datos de ejemplo de la base de datos antes de la entrega.
 
-# 25/11/2026
+# 25/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
 1. Hemos finalizado la integración de las APIs de TMDB, Google Books y RAWG.
@@ -146,7 +148,7 @@
 3. Implementar la parte social de la aplicación para poder integrar el perfil público o exclusivo de amigos.
 3. Realizar la revisión conjunta de la aplicación cuando finalice el desarrollo del sprint.
 
-# 23/11/2026
+# 23/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
 1. Hemos avanzado en la integración de las APIs de TMDB y Google Books para incorporar películas, series y libros a la aplicación.
@@ -162,7 +164,7 @@
 4. Continuar con el desarrollo de las historias de usuario asignadas al Sprint 4.
 
 
-# 22/11/2026
+# 22/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
 1. Hemos corregido la navegación desde los favoritos hacia las fichas de TMDB.
@@ -176,7 +178,7 @@
 2. Continuar con las tareas asignadas a la Persona 2.
 3. Realizar las pruebas necesarias para comprobar el funcionamiento de la nueva integración.
 
-# 21/11/2026
+# 21/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
 1. Hemos continuado con la integración de TMDB para películas y series.
@@ -189,7 +191,7 @@
 2. Corregir los posibles problemas de navegación entre las distintas páginas.
 3. Continuar con las tareas de integración de APIs.
 
-# 18/11/2026
+# 18/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
 
@@ -218,7 +220,7 @@
 - Vamos a actualizar `SecurityConfig` para que `/sugerencias` y `/explorar` sean públicos.
 - Vamos a revisar que las obras pendientes o rechazadas no aparezcan en el buscador.
 - Vamos a preparar la demostración de las mejoras para la Sprint Review.
-# 14/11/2026
+# 14/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
 
@@ -256,7 +258,7 @@
 13. Resolver incidencias detectadas durante la implementación de progreso y estadísticas.
 14. Preparar la demostración de las nuevas funcionalidades para la Sprint Review.
 
-# 13/11/2026
+# 13/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
 
@@ -293,7 +295,7 @@
 8. Queda acabar el criterio de aceptación de la historia 1.3, "Puedo editar información enviada".
 9. Queda acabar el criterio de aceptación de la historia 8.1, "Puedo escribir una justificación" y "El autor recibe una notificación".
 
-# 09/11/2026
+# 09/11/2026 (Sprint 3)
 ## ¿Qué hemos hecho?
 1. Hemos desarrollado las historias de usuario 4.2 (Foto de perfil), 4.4 (Banner de perfil) y 4.5 (Historial de actividad reciente).
 2. Hemos integrado el almacenamiento de imágenes para permitir la personalización del perfil.
@@ -305,7 +307,7 @@
 2. Revisar la integración de las funcionalidades desarrolladas con el trabajo del resto del equipo.
 3. Continuar con la revisión y cierre del Sprint 3.
 
-# 08/11/2026
+# 08/11/2026 (Sprint 3)
 ## ¿Qué hemos hecho?
 1. Completar historia de usuario 3.1 (Ficha del creador)
 2. Completar historia de usuario 3.2 (Filmografía/Bibliografía)
@@ -318,7 +320,7 @@
 2. Continuar con el desarrollo del sprint 3. 
 
 
-# 07/11/2026
+# 07/11/2026 (Sprint 3)
 ## ¿Qué hemos hecho?
 1. Hemos creado las pruebas unitarias de todo el código que teníamos ya al inicio del sprint.
 2. Hemos comenzado a desarrollar la historia de usuario 3.1 (Ficha del creador).
