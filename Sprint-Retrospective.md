@@ -280,11 +280,11 @@ Como equipo hemos mejorado en pruebas, en el cierre del sprint y en el apoyo mut
 
 | Acción | Responsable | Fecha límite | Indicador de cumplimiento |
 |---|---|---|---|
-| Identificar las dependencias antes de empezar | [pendiente] | Planificación del Sprint 5 | Cada historia del planning lista las historias de las que depende |
-| Pruebas de integración progresivas | [pendiente] | Mitad del Sprint 5 | Al menos una sesión de integración antes de la review |
-| Reservar tiempo para revisión y corrección | [pendiente] | Últimos días del Sprint 5 | Días de revisión marcados en el cronograma |
-| Mantener Daily Scrum y Kanban al día | [pendiente] | Todo el sprint | Una entrada de daily por cada día de trabajo |
-| Reconsiderar el tamaño de las tareas | [pendiente] | Planificación del Sprint 5 | Escala en horas de [Estimación y métricas](Estimaci%C3%B3n-y-m%C3%A9tricas) aplicada a cada historia |
+| Identificar las dependencias antes de empezar | Álvaro Mota | Planificación del Sprint 5 | Cada historia del planning lista las historias de las que depende |
+| Pruebas de integración progresivas | Iyán Díaz | Mitad del Sprint 5 | Al menos una sesión de integración antes de la review |
+| Reservar tiempo para revisión y corrección | Paula Martínez | Últimos días del Sprint 5 | Días de revisión marcados en el cronograma |
+| Mantener Daily Scrum y Kanban al día | Alba Rodríguez | Todo el sprint | Una entrada de daily por cada día de trabajo |
+| Reconsiderar el tamaño de las tareas | Beatriz de Arriba | Planificación del Sprint 5 | Escala en horas de [Estimación y métricas](Estimaci%C3%B3n-y-m%C3%A9tricas) aplicada a cada historia |
 
 ## Conclusión
 
