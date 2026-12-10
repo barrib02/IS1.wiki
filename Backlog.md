@@ -1622,7 +1622,7 @@ La historia tiene **prioridad alta** porque las fichas técnicas constituyen uno
 
 # Tamaño, prioridad y estado de las HU
 
-Tabla generada a partir de las fichas de cada historia (53 historias). **Orden** = posición en el Product Backlog, solo para historias pendientes. El orden es una propuesta que debe validar el Product Owner.
+Tabla generada a partir de las fichas de cada historia (53 historias). **Orden** = posición en el Product Backlog, solo para historias pendientes. "Hecha (implementada en el código)" indica que la funcionalidad existe en el repositorio aunque no conste el sprint en las reviews. El orden lo ha definido el Product Owner.
 
 
 ## 1. Gestión de las obras
@@ -1634,14 +1634,14 @@ Tabla generada a partir de las fichas de cada historia (53 historias). **Orden**
 | 1.3 Subir obra | Grande | Media | Pendiente (parcial, S3-S4) | 3 |
 | 1.4 Valoración por estrellas | Pequeño | Alta | Hecha en S2 | - |
 | 1.5 Reseñas | Mediano | Alta | Hecha en S2 | - |
-| 1.6 Crear listas | Mediano | Media | Por confirmar por el equipo | - |
-| 1.7 Añadir obras a listas | Pequeño | Media | Por confirmar por el equipo | - |
+| 1.6 Crear listas | Mediano | Media | Hecha en S2 | - |
+| 1.7 Añadir obras a listas | Pequeño | Media | Hecha en S2 | - |
 | 1.8 Registrar progreso | Grande | Media | Hecha en S4 | - |
-| 1.9 Marcar abandonada | Muy pequeño | Media | Por confirmar por el equipo | - |
+| 1.9 Marcar abandonada | Muy pequeño | Media | Hecha en S4 | - |
 | 1.10 Estadísticas | Grande | Baja | Hecha en S4 | - |
 | 1.11 Exportar datos | Mediano | Baja | Hecha en S4 | - |
-| 1.12 Valoraciones asociadas al usuario | Mediano | Alta | Por confirmar por el equipo | - |
-| 1.13 Reseñas asociadas al usuario | Mediano | Alta | Por confirmar por el equipo | - |
+| 1.12 Valoraciones asociadas al usuario | Mediano | Alta | Hecha en S2 | - |
+| 1.13 Reseñas asociadas al usuario | Mediano | Alta | Hecha en S2 | - |
 
 ## 2. Descubrir contenido
 
@@ -1649,12 +1649,12 @@ Tabla generada a partir de las fichas de cada historia (53 historias). **Orden**
 |---|---|---|---|---|
 | 2.1 Disponibilidad en plataformas | Grande | Media | Pendiente | 10 |
 | 2.2 Buscador unificado | Mediano | Alta | Hecha en S1 | - |
-| 2.3 Filtros de búsqueda | Pequeño | Media | Por confirmar por el equipo | - |
+| 2.3 Filtros de búsqueda | Pequeño | Media | Hecha en S2 | - |
 | 2.4 Obras similares | Mediano | Media | Hecha en S4 | - |
 | 2.5 Recomendaciones por gustos | Grande | Media | Pendiente | 11 |
 | 2.6 Listas públicas | Mediano | Media | Hecha en S3 | - |
 | 2.7 Tendencias | Grande | Media | Pendiente | 12 |
-| 2.8 Sugerencias en búsqueda | Mediano | Media | Por confirmar por el equipo | - |
+| 2.8 Sugerencias en búsqueda | Mediano | Media | Hecha en S2 (corregida en S4) | - |
 | 2.9 Ordenación de resultados | Mediano | Alta | Pendiente | 6 |
 | 2.10 Filtrado por idioma | Mediano | Media | Pendiente | 7 |
 
@@ -1670,13 +1670,13 @@ Tabla generada a partir de las fichas de cada historia (53 historias). **Orden**
 
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
-| 4.1 Obras favoritas | Mediano | Baja | Por confirmar por el equipo | - |
+| 4.1 Obras favoritas | Mediano | Baja | Hecha en S2 | - |
 | 4.2 Foto de perfil | Pequeño | Media | Pendiente (parcial, S3) | 4 |
-| 4.3 Biografía | Pequeño | Baja | Por confirmar por el equipo | - |
+| 4.3 Biografía | Pequeño | Baja | Hecha en S3 | - |
 | 4.4 Banner | Pequeño | Baja | Hecha en S3 | - |
 | 4.5 Actividad reciente | Mediano | Media | Pendiente (parcial, S3-S4) | 5 |
-| 4.6  | Pequeño | Media-alta | Hecha en S4 | - |
-| 4.7  | Pequeño | Media-alta | Por confirmar por el equipo | - |
+| 4.6 Nombre de usuario | Pequeño | Media | Hecha en S4 | - |
+| 4.7 Eliminar perfil | Pequeño | Media | Hecha (implementada en el código) | - |
 
 ## 5. Privacidad y notificaciones
 
@@ -1685,14 +1685,14 @@ Tabla generada a partir de las fichas de cada historia (53 historias). **Orden**
 | 5.1 Configuración de notificaciones | Mediano | Media | Pendiente | 13 |
 | 5.2 Notificaciones de interacción | Grande | Media | Pendiente | 14 |
 | 5.3 Privacidad del perfil | Grande | Alta | Hecha en S4 | - |
-| 5.4 Privacidad de listas | Mediano | Alta | Por confirmar por el equipo | - |
+| 5.4 Privacidad de listas | Mediano | Alta | Hecha (implementada en el código) | - |
 
 ## 6. Registro y autenticación
 
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
 | 6.1 Registro | Grande | Alta | Pendiente (parcial) | 1 |
-| 6.2 Inicio de sesión | Mediano | Alta | Por confirmar por el equipo | - |
+| 6.2 Inicio de sesión | Mediano | Alta | Hecha en S2 | - |
 | 6.3 Recuperación de contraseña | Mediano | Alta | Hecha en S4 | - |
 
 ## 7. Funcionalidades sociales
@@ -1700,7 +1700,7 @@ Tabla generada a partir de las fichas de cada historia (53 historias). **Orden**
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
 | 7.1 Seguir usuarios | Mediano | Media | Hecha en S4 | - |
-| 7.2 Solicitudes de amistad | Grande | Media | Por confirmar por el equipo | - |
+| 7.2 Solicitudes de amistad | Grande | Media | Hecha en S5 | - |
 | 7.3 Comentarios en reseñas | Mediano | Media | Hecha en S4 | - |
 | 7.4 Me gusta en reseñas | Mediano | Media | Hecha en S4 | - |
 | 7.5 Compartir listas | Pequeño | Baja | Hecha en S3 | - |
@@ -1725,8 +1725,8 @@ Tabla generada a partir de las fichas de cada historia (53 historias). **Orden**
 
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
-| 10.1 Consistencia visual | Grande | Alta | Por confirmar por el equipo | - |
-| 10.2 Claridad de fichas técnicas | Mediano | Alta | Por confirmar por el equipo | - |
+| 10.1 Consistencia visual | Grande | Alta | Hecha (implementada en el código) | - |
+| 10.2 Claridad de fichas técnicas | Mediano | Alta | Hecha (implementada en el código) | - |
 
 ## Registro de cambios
 
