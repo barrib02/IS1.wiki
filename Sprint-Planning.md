@@ -1,5 +1,7 @@
 # Sprint 5 - Planificación
 
+> **Product Backlog usado:** versión del 10/12/2026 (ver [Backlog](Backlog)), con el orden de las historias pendientes definido por el Product Owner. Las historias de este sprint aparecen en ese mismo orden de prioridad.
+
 ## Objetivo del Sprint
 
 Terminar la plataforma por completo, dejándola estable y lista para la entrega. Se cierran todas las historias del backlog que faltaban y se añaden las mejoras finales:
@@ -479,6 +481,15 @@ Terminar la plataforma por completo, dejándola estable y lista para la entrega.
 - Documentación final.
 - Revisión de criterios de aceptación.
 - Demo interna y entrega.
+
+---
+
+# Capacidad, dependencias y contingencia
+
+- **Capacidad según datos reales** (en número de historias, hasta tener la escala en horas de [Estimación y métricas](Estimaci%C3%B3n-y-m%C3%A9tricas)): en el Sprint 3 se cerraron 7 historias y en el Sprint 4, 14. El Sprint 5 incluye 17 historias, pero varias ya estaban avanzadas o con trabajo parcial (H1.3, H4.2, H4.5, H6.1, H8.1) y las tareas de corrección de los sprints anteriores están incluidas en ellas.
+- **Objetivo medible:** cerrar las historias pendientes en el orden del Backlog y dejar la aplicación estable. Umbral propuesto (validar con el equipo): si a mitad de sprint no se han cerrado al menos 9 de las 17, se recortan las de menor prioridad (H9.1, H9.2 y H9.3, en ese orden inverso).
+- **Dependencias:** H8.2 y H8.3 dependen de H8.1; H5.2 depende de H5.1; H9.2 y H9.3 dependen de H9.1.
+- **Contingencia:** si una historia no cabe, se divide en una parte mínima y otra ampliable. Responsable de vigilarlo: Álvaro Mota. Revisión: daily de mitad de sprint.
 
 ---
 
@@ -2274,3 +2285,11 @@ El usuario podrá:
 ✅ Escribir una reseña (si se completa la historia opcional).
  
 Este Sprint constituye el PMV inicial sobre el que se desarrollarán las funcionalidades más avanzadas en los siguientes sprints.
+
+---
+
+# Cambios y notas posteriores
+
+- Las planificaciones de cada sprint se conservan como **línea base histórica** de lo que se planificó. El estado real de cada historia está en el [Backlog](Backlog) y en las [Sprint Review](Sprint-Review).
+- **H1.1 (Estado de obra):** se dio por completada en el Sprint 2 y se planificó de nuevo en el Sprint 4 para adaptar los estados según el tipo de obra. No es una contradicción: es una historia reabierta. Queda anotada como "Hecha en S2 (reabierta en S4)".
+- El Sprint 5 usa la versión del Backlog del 10/12/2026.
