@@ -1,5 +1,12 @@
 # Sprint 1
 
+| Historia | Planificada | Resultado |
+|---|---|---|
+| H2.2 Buscador unificado | Sí | Completada |
+| H1.2 Ficha técnica | Sí | Completada |
+| H1.4 Valoraciones | Sí | Parcial (solo la estructura base) |
+| H1.1 Estados | Sí | No completada |
+
 ## Objetivo del sprint 
 Implementar las funcionalidades principales relacionadas con la gestión y búsqueda de obras, incluyendo la persistencia de datos en PostgreSQL y la creación de endpoints para acceder a la información desde el frontend.
 
@@ -27,11 +34,11 @@ Durante el Sprint se ha realizado:
 - Generación y validación de tablas en la base de datos.
 - Pruebas de lectura y escritura de información.
 
-### H1.4 - Valoraciones
+## Funcionalidades no completadas
+
+### H1.4 - Valoraciones (avance parcial)
 Se han comenzado los trabajos para almacenar valoraciones asociadas a las obras y usuarios.
 Se dispone de la estructura base necesaria para gestionar las valoraciones dentro de la aplicación.
-
-## Funcionalidades no completadas
 
 ### H1.1 - Gestión de estados
 Durante la implementación surgió una incidencia de diseño importante: inicialmente, se planteó almacenar el estado de una obra directamente dentro de la entidad Obra. Sin embargo, durante el desarrollo se detectó que el estado no debía pertenecer a la obra, sino a la relación entre un usuario y una obra.
@@ -63,6 +70,14 @@ El Sprint ha permitido construir la base técnica de la aplicación, especialmen
 
 # Sprint 2
 
+| Historia | Resultado |
+|---|---|
+| H1.1 Estados | Completada |
+| H1.4 Valoraciones | Completada |
+| H1.5 Reseñas | Completada |
+| H2.2 Mejora del buscador | Completada |
+| Mejoras avanzadas de interfaz | No completadas |
+
 ## Objetivo del sprint
 
 Completar las funcionalidades de interacción de los usuarios con las obras mediante la gestión de estados, valoraciones y reseñas, además de ampliar las capacidades de búsqueda e integración entre el backend y la base de datos.
@@ -70,6 +85,8 @@ Completar las funcionalidades de interacción de los usuarios con las obras medi
 ## Funcionalidades completadas
 
 ### H1.1 - Gestión de estados de obras
+
+*Esta historia se reabrió en el Sprint 4 para adaptar los estados según el tipo de obra.*
 
 Se ha completado la funcionalidad de gestión de estados personalizados para cada usuario.
 
@@ -303,6 +320,8 @@ Queda pendiente:
 - Diseñar el panel visual de estadísticas.
 
 ### Mejoras técnicas y de usabilidad
+
+*Aplazadas al Sprint 4, donde se hicieron (ver daily del 18/11/2026).*
 
 No se ha podido avanzar en la búsqueda al pulsar Intro, en mostrar obras antes de buscar, en los géneros dentro de las fichas, en las valoraciones con estrellas visuales, en el avatar de acceso rápido, en el logotipo ni en la optimización de rendimiento y la compatibilidad móvil.
 
