@@ -138,7 +138,7 @@ Fomentar que los miembros del equipo expliquen soluciones y problemas encontrado
 
 ## Conclusión
 
-El Sprint 2 ha mostrado una evolución positiva en la forma de trabajar del equipo. La colaboración, la integración de código y la autonomía de los miembros han mejorado respecto al Sprint anterior, permitiendo completar la mayor parte de los objetivos previstos. Aunque todavía existen aspectos mejorables relacionados con la planificación, las dependencias entre tareas y la comunicación de bloqueos, el equipo ha demostrado una buena capacidad de adaptación y resolución de problemas. La experiencia adquirida durante este Sprint permitirá afrontar los siguientes ciclos de desarrollo con una organización más eficiente y una mejor coordinación entre sus integrantes.
+El Sprint 2 ha mostrado una evolución positiva en la forma de trabajar del equipo. La colaboración, la integración de código y la autonomía de los miembros han mejorado respecto al Sprint anterior, permitiendo completar cuatro historias (H1.1, H1.4, H1.5 y H2.2), aunque las mejoras avanzadas de interfaz quedaron sin hacer. Aunque todavía existen aspectos mejorables relacionados con la planificación, las dependencias entre tareas y la comunicación de bloqueos, el equipo ha demostrado una buena capacidad de adaptación y resolución de problemas. La experiencia adquirida durante este Sprint permitirá afrontar los siguientes ciclos de desarrollo con una organización más eficiente y una mejor coordinación entre sus integrantes.
 
 # Sprint 3 - Retrospectiva del equipo
 
@@ -275,6 +275,16 @@ Como equipo hemos mejorado en pruebas, en el cierre del sprint y en el apoyo mut
 5. Reservar tiempo suficiente para la revisión y corrección de errores antes de la entrega.
 6. Mantener actualizados los Daily Scrum y el tablero Kanban.
 7. Reconsiderar el tamaño de las tareas para saber cuánto nos van a tomar y si son más grandes de lo que pensamos.
+
+## Seguimiento de las acciones de mejora
+
+| Acción | Responsable | Fecha límite | Indicador de cumplimiento |
+|---|---|---|---|
+| Identificar las dependencias antes de empezar | [pendiente] | Planificación del Sprint 5 | Cada historia del planning lista las historias de las que depende |
+| Pruebas de integración progresivas | [pendiente] | Mitad del Sprint 5 | Al menos una sesión de integración antes de la review |
+| Reservar tiempo para revisión y corrección | [pendiente] | Últimos días del Sprint 5 | Días de revisión marcados en el cronograma |
+| Mantener Daily Scrum y Kanban al día | [pendiente] | Todo el sprint | Una entrada de daily por cada día de trabajo |
+| Reconsiderar el tamaño de las tareas | [pendiente] | Planificación del Sprint 5 | Escala en horas de [Estimación y métricas](Estimaci%C3%B3n-y-m%C3%A9tricas) aplicada a cada historia |
 
 ## Conclusión
 
