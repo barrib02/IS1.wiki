@@ -50,11 +50,11 @@ Para cada riesgo estimamos la **probabilidad** de que ocurra y el **impacto** qu
 
 | Riesgo | Responsable | Señal observable | Umbral | Revisión | Estado |
 |---|---|---|---|---|---|
-| R1 | [pendiente: responsable] | Historias del sprint sin cerrar a mitad de sprint | Más de un tercio de las historias comprometidas sin empezar a mitad de sprint | Cada daily y a mitad de sprint | Activo: se ha repetido en los Sprints 1, 2 y 3 |
-| R4 | [pendiente: responsable] | La aplicación no arranca o no guarda o consulta datos tras un cambio en el modelo de datos | Cualquier fallo | Después de cada cambio en el modelo de datos | Activo: ocurrió en los Sprints 1 y 3 |
-| R7 | [pendiente: responsable] | Un miembro avisa al inicio del sprint o en un daily de que no tiene ordenador operativo | Un solo aviso | Cada daily | Activo: ocurrió en los Sprints 2 y 3 |
+| R1 | Alba Rodríguez | Historias del sprint sin cerrar a mitad de sprint | Más de un tercio de las historias comprometidas sin empezar a mitad de sprint | Cada daily y a mitad de sprint | Activo: se ha repetido en los Sprints 1, 2 y 3 |
+| R4 | Iyán Díaz | La aplicación no arranca o no guarda o consulta datos tras un cambio en el modelo de datos | Cualquier fallo | Después de cada cambio en el modelo de datos | Activo: ocurrió en los Sprints 1 y 3 |
+| R7 | Beatriz de Arriba | Un miembro avisa al inicio del sprint o en un daily de que no tiene ordenador operativo | Un solo aviso | Cada daily | Activo: ocurrió en los Sprints 2 y 3 |
 
-Los riesgos de gravedad 6 tienen responsable y fecha de revisión en su apartado. Los responsables son personas del equipo y los asigna el Product Owner en la próxima planificación; hasta entonces figuran como pendientes.
+Los riesgos de gravedad 6 tienen responsable y fecha de revisión en su apartado. Los responsables son personas del equipo, repartidos entre los cinco miembros.
 
 Los riesgos aparecen ordenados de mayor a menor gravedad.
 
@@ -87,7 +87,7 @@ Lo hemos subido de probabilidad baja a alta. En los sprints 2 y 3 un compañero 
 Ocurrió en el Sprint 2 al conectar estados, valoraciones y reseñas, y en el Sprint 3 con el progreso, que a veces no se guardaba o no se cargaba bien. Se agravó porque cada persona trabajó por su cuenta varios días antes de juntar su parte.
 
 
-**Responsable:** [pendiente]. **Próxima revisión:** sesión de integración a mitad del siguiente sprint.
+**Responsable:** Paula Martínez. **Próxima revisión:** sesión de integración a mitad del siguiente sprint.
 
 - **Reducción.** Acordar cómo se van a comunicar ambas partes antes de programar, probar esa comunicación con frecuencia y juntar el trabajo poco a poco durante todo el sprint.
 - **Supervisión.** Sesión de integración a mitad de sprint y pruebas manuales.
@@ -98,7 +98,7 @@ Ocurrió en el Sprint 2 al conectar estados, valoraciones y reseñas, y en el Sp
 Lo hemos subido de baja a media. En el Sprint 1 vimos que el estado de una obra (por ejemplo, "visto" o "quiero ver") no podía ser único, sino distinto para cada usuario, y hubo que rehacer parte del trabajo. En el Sprint 3, el progreso y la validación de obras también obligaron a modificar el diseño.
 
 
-**Responsable:** [pendiente]. **Próxima revisión:** planificación del siguiente sprint.
+**Responsable:** Álvaro Mota. **Próxima revisión:** planificación del siguiente sprint.
 
 - **Reducción.** Revisar entre todos cómo se van a organizar los datos antes de programar, tener en cuenta que la información personal depende de la relación entre cada usuario y cada obra, y pensar en posibles ampliaciones.
 - **Supervisión.** Revisar el diseño de los datos en la planificación de cada sprint.
@@ -109,7 +109,7 @@ Lo hemos subido de baja a media. En el Sprint 1 vimos que el estado de una obra 
 En el Sprint 3 detectamos tarde que faltaban criterios en las historias H1.3 y H8.1, cuando ya quedaba poco margen.
 
 
-**Responsable:** [pendiente]. **Próxima revisión:** daily de mitad de sprint.
+**Responsable:** Alba Rodríguez. **Próxima revisión:** daily de mitad de sprint.
 
 - **Reducción.** Tener una lista de comprobación por historia con todos sus criterios.
 - **Supervisión.** Revisar esos criterios en cada daily, no solo al final.
@@ -120,7 +120,7 @@ En el Sprint 3 detectamos tarde que faltaban criterios en las historias H1.3 y H
 Es un riesgo nuevo. Subir una obra (H1.3) necesita la validación por parte de un moderador (H8.1), que no estaba planificada, y las estadísticas (H1.10) dependen de que el registro de progreso (H1.8) esté terminado.
 
 
-**Responsable:** [pendiente]. **Próxima revisión:** planificación del siguiente sprint.
+**Responsable:** Beatriz de Arriba. **Próxima revisión:** planificación del siguiente sprint.
 
 - **Reducción.** Anotar al planificar qué historias necesita cada una y ordenar el trabajo en consecuencia.
 - **Supervisión.** Revisar las dependencias a mitad de sprint.
