@@ -23,22 +23,38 @@ La lista empezó con 10 riesgos. Tras tres sprints la hemos revisado con lo que 
 
 Para cada riesgo estimamos la **probabilidad** de que ocurra y el **impacto** que tendría, en tres niveles: baja (1), media (2) y alta (3). Multiplicando ambos valores obtenemos la **gravedad**: 9 es crítica, 6 es alta, 3 o 4 es media y 1 o 2 es baja. No podemos vigilar todo con la misma intensidad, así que concentramos el esfuerzo en los más graves, que además son los que más han afectado a nuestros sprints.
 
-| ID | Riesgo | Tipo | Probabilidad | Impacto | Gravedad |
-|----|--------|------|--------------|---------|----------|
-| R1 | Retrasos y sobrecarga del sprint | Proyecto | Alta | Alta | 9 (Crítica) |
-| R4 | Fallos en la base de datos | Técnico | Alta | Alta | 9 (Crítica) |
-| R7 | Un miembro no puede trabajar con normalidad | Proyecto | Alta | Alta | 9 (Crítica) |
-| R2 | Problemas al unir la parte visual con el servidor | Técnico | Media | Alta | 6 (Alta) |
-| R5 | Errores en el diseño de los datos | Técnico | Media | Alta | 6 (Alta) |
-| R10 | Criterios de aceptación sin cumplir | Proyecto | Media | Alta | 6 (Alta) |
-| R11 | Dependencias entre historias sin detectar | Proyecto | Alta | Media | 6 (Alta) |
-| R6 | Pocas pruebas | Técnico | Media | Media | 4 (Media) |
-| R8 | Rendimiento insuficiente | Técnico | Media | Media | 4 (Media) |
-| R9 | Errores en estados, valoraciones, reseñas y progreso | Técnico | Media | Media | 4 (Media) |
-| R12 | Errores en permisos y privacidad | Técnico | Baja | Alta | 3 (Media) |
-| R3 | Pérdida de código o conflictos al compartirlo | Proyecto | Baja | Alta | 3 (Media) |
+**Niveles de la escala.** Probabilidad: baja (1) = no ha ocurrido o se corrigió en el mismo sprint sin repetirse; media (2) = ha ocurrido una vez; alta (3) = se ha repetido en dos o más sprints. Impacto: bajo (1) = se arregla en el mismo día; medio (2) = retrasa una historia; alto (3) = deja una historia sin cerrar en el sprint o bloquea a varias personas.
+
+**Línea de corte.** Los riesgos de gravedad 9 (críticos) tienen seguimiento completo (apartado 3.0). Los de gravedad 6 tienen como mínimo un responsable y una fecha de revisión. Los de 4 o menos se revisan en la retrospectiva de cada sprint. Con esto aplicamos el criterio de Pareto: pocos riesgos concentran la mayor parte del problema.
+
+**Estrategia.** Cada riesgo tiene una estrategia principal: evitar, controlar, asumir o transferir (columna "Estrategia").
+
+| ID | Riesgo | Tipo | Estrategia | Probabilidad | Impacto | Gravedad |
+|----|--------|------|------|--------------|---------|----------|
+| R1 | Retrasos y sobrecarga del sprint | Proyecto | Controlar | Alta | Alta | 9 (Crítica) |
+| R4 | Fallos en la base de datos | Técnico | Evitar | Alta | Alta | 9 (Crítica) |
+| R7 | Un miembro no puede trabajar con normalidad | Proyecto | Controlar | Alta | Alta | 9 (Crítica) |
+| R2 | Problemas al unir la parte visual con el servidor | Técnico | Controlar | Media | Alta | 6 (Alta) |
+| R5 | Errores en el diseño de los datos | Técnico | Evitar | Media | Alta | 6 (Alta) |
+| R10 | Criterios de aceptación sin cumplir | Proyecto | Controlar | Media | Alta | 6 (Alta) |
+| R11 | Dependencias entre historias sin detectar | Proyecto | Evitar | Alta | Media | 6 (Alta) |
+| R6 | Pocas pruebas | Técnico | Controlar | Media | Media | 4 (Media) |
+| R8 | Rendimiento insuficiente | Técnico | Controlar | Media | Media | 4 (Media) |
+| R9 | Errores en estados, valoraciones, reseñas y progreso | Técnico | Controlar | Media | Media | 4 (Media) |
+| R12 | Errores en permisos y privacidad | Técnico | Controlar | Baja | Alta | 3 (Media) |
+| R3 | Pérdida de código o conflictos al compartirlo | Proyecto | Asumir | Baja | Alta | 3 (Media) |
 
 ## 3. Reducción, supervisión y gestión del riesgo
+
+### 3.0. Seguimiento de los riesgos críticos
+
+| Riesgo | Responsable | Señal observable | Umbral | Revisión | Estado |
+|---|---|---|---|---|---|
+| R1 | [pendiente: responsable] | Historias del sprint sin cerrar a mitad de sprint | Más de un tercio de las historias comprometidas sin empezar a mitad de sprint | Cada daily y a mitad de sprint | Activo: se ha repetido en los Sprints 1, 2 y 3 |
+| R4 | [pendiente: responsable] | La aplicación no arranca o no guarda o consulta datos tras un cambio en el modelo de datos | Cualquier fallo | Después de cada cambio en el modelo de datos | Activo: ocurrió en los Sprints 1 y 3 |
+| R7 | [pendiente: responsable] | Un miembro avisa al inicio del sprint o en un daily de que no tiene ordenador operativo | Un solo aviso | Cada daily | Activo: ocurrió en los Sprints 2 y 3 |
+
+Los riesgos de gravedad 6 tienen responsable y fecha de revisión en su apartado. Los responsables son personas del equipo y los asigna el Product Owner en la próxima planificación; hasta entonces figuran como pendientes.
 
 Los riesgos aparecen ordenados de mayor a menor gravedad.
 
@@ -47,7 +63,7 @@ Los riesgos aparecen ordenados de mayor a menor gravedad.
 Es el riesgo que más se ha repetido. En el Sprint 1 no terminamos la gestión de estados, en el Sprint 2 quedaron sin hacer varias mejoras de interfaz y en el Sprint 3 las tres historias más grandes (H1.3, H1.8 y H1.10) quedaron incompletas, después de comprometernos con mucho más trabajo del que el equipo podía asumir.
 
 - **Reducción.** Ajustar la carga a la capacidad real del equipo, dividir las historias grandes en partes más pequeñas que se puedan cerrar por separado, planificar el sprint entero con hitos intermedios y dar prioridad a las historias más importantes.
-- **Supervisión.** En cada daily comparamos el avance con lo planificado, y a mitad de sprint hacemos una revisión más completa.
+- **Supervisión.** En cada daily comparamos el avance con lo planificado, y a mitad de sprint hacemos una revisión más completa. Señal de alarma: más de un tercio de las historias sin empezar a mitad de sprint.
 - **Gestión.** Repartir de nuevo las tareas entre los miembros y dejar para el siguiente sprint las historias menos prioritarias.
 
 ### 3.2. R4 - Fallos en la base de datos
@@ -55,7 +71,7 @@ Es el riesgo que más se ha repetido. En el Sprint 1 no terminamos la gestión d
 En el Sprint 1, configurarla y conectarla con el resto de la aplicación llevó más tiempo del previsto. En el Sprint 3 volvimos a tener que ajustar cómo se guardaban los datos al añadir el progreso.
 
 - **Reducción.** Probar que los datos se guardan bien cada vez que cambia su estructura, comprobar la configuración y dejar anotados los cambios.
-- **Supervisión.** Tras cada cambio, comprobar que la aplicación arranca y que se pueden guardar y consultar datos.
+- **Supervisión.** Tras cada cambio en el modelo de datos, la persona que lo hace comprueba que la aplicación arranca y que se pueden guardar y consultar datos, y lo anota en el canal del equipo.
 - **Gestión.** Volver a la configuración anterior o trabajar temporalmente con una base de datos local con datos de prueba.
 
 ### 3.3. R7 - Un miembro no puede trabajar con normalidad
@@ -63,12 +79,15 @@ En el Sprint 1, configurarla y conectarla con el resto de la aplicación llevó 
 Lo hemos subido de probabilidad baja a alta. En los sprints 2 y 3 un compañero se quedó sin ordenador operativo, y su trabajo (interfaz, rendimiento y diseño) quedó sin hacer y sin reasignar.
 
 - **Reducción.** Acordar de antemano una alternativa (equipo compartido, ordenadores de la universidad o un entorno en la nube), mantener la documentación al día y compartir el conocimiento técnico para que nadie sea imprescindible.
-- **Supervisión.** Preguntar en cada daily si alguien tiene problemas de recursos.
+- **Supervisión.** Preguntar en cada daily si alguien tiene problemas de recursos. Si alguien avisa al inicio del sprint de que no tiene ordenador operativo, sus tareas se reasignan de inmediato.
 - **Gestión.** Reasignar sus tareas desde el primer día, trabajar en pareja y, si no puede programar, darle tareas alternativas como documentación, pruebas o diseño.
 
 ### 3.4. R2 - Problemas al unir la parte visual con el servidor
 
 Ocurrió en el Sprint 2 al conectar estados, valoraciones y reseñas, y en el Sprint 3 con el progreso, que a veces no se guardaba o no se cargaba bien. Se agravó porque cada persona trabajó por su cuenta varios días antes de juntar su parte.
+
+
+**Responsable:** [pendiente]. **Próxima revisión:** sesión de integración a mitad del siguiente sprint.
 
 - **Reducción.** Acordar cómo se van a comunicar ambas partes antes de programar, probar esa comunicación con frecuencia y juntar el trabajo poco a poco durante todo el sprint.
 - **Supervisión.** Sesión de integración a mitad de sprint y pruebas manuales.
@@ -78,13 +97,19 @@ Ocurrió en el Sprint 2 al conectar estados, valoraciones y reseñas, y en el Sp
 
 Lo hemos subido de baja a media. En el Sprint 1 vimos que el estado de una obra (por ejemplo, "visto" o "quiero ver") no podía ser único, sino distinto para cada usuario, y hubo que rehacer parte del trabajo. En el Sprint 3, el progreso y la validación de obras también obligaron a modificar el diseño.
 
+
+**Responsable:** [pendiente]. **Próxima revisión:** planificación del siguiente sprint.
+
 - **Reducción.** Revisar entre todos cómo se van a organizar los datos antes de programar, tener en cuenta que la información personal depende de la relación entre cada usuario y cada obra, y pensar en posibles ampliaciones.
 - **Supervisión.** Revisar el diseño de los datos en la planificación de cada sprint.
 - **Gestión.** Corregir el diseño y adaptar los datos existentes, limitando el cambio a lo afectado.
 
 ### 3.6. R10 - Criterios de aceptación sin cumplir
 
-En el Sprint 3 detectamos tarde que faltaban criterios en las historias H1.3, H1.8 y H8.1, cuando ya quedaba poco margen.
+En el Sprint 3 detectamos tarde que faltaban criterios en las historias H1.3 y H8.1, cuando ya quedaba poco margen.
+
+
+**Responsable:** [pendiente]. **Próxima revisión:** daily de mitad de sprint.
 
 - **Reducción.** Tener una lista de comprobación por historia con todos sus criterios.
 - **Supervisión.** Revisar esos criterios en cada daily, no solo al final.
@@ -93,6 +118,9 @@ En el Sprint 3 detectamos tarde que faltaban criterios en las historias H1.3, H1
 ### 3.7. R11 - Dependencias entre historias sin detectar
 
 Es un riesgo nuevo. Subir una obra (H1.3) necesita la validación por parte de un moderador (H8.1), que no estaba planificada, y las estadísticas (H1.10) dependen de que el registro de progreso (H1.8) esté terminado.
+
+
+**Responsable:** [pendiente]. **Próxima revisión:** planificación del siguiente sprint.
 
 - **Reducción.** Anotar al planificar qué historias necesita cada una y ordenar el trabajo en consecuencia.
 - **Supervisión.** Revisar las dependencias a mitad de sprint.
@@ -108,7 +136,7 @@ En el Sprint 2 no reservamos tiempo para pruebas y la cobertura quedó baja. En 
 
 ### 3.9. R8 - Rendimiento insuficiente
 
-En el Sprint 2 mejoramos las consultas del buscador, pero la optimización prevista para el Sprint 3 no se hizo. Además, el catálogo crecerá con la importación automática de obras y la aplicación puede volverse lenta.
+En el Sprint 2 mejoramos las consultas del buscador, la optimización prevista para el Sprint 3 no se hizo en ese sprint. Se hizo en el Sprint 4, en parte (daily del 18/11: menos consultas, búsquedas limitadas a 50 resultados y carga en paralelo de la ficha), y la medición con Lighthouse sigue pendiente. Además, el catálogo crecerá con la importación automática de obras y la aplicación puede volverse lenta.
 
 - **Reducción.** Optimizar las consultas, evitar las innecesarias y probar con un catálogo más grande.
 - **Supervisión.** Medir cuánto tardan en cargar las búsquedas.
@@ -124,7 +152,7 @@ Estas funcionalidades han dado varios problemas al relacionarse con otras partes
 
 ### 3.11. R12 - Errores en permisos y privacidad
 
-Es un riesgo nuevo. En el Sprint 3 hubo incidencias con los roles de usuario y moderador, y la plataforma maneja listas públicas y privadas (H7.5 y H5.4) y perfiles con distintos niveles de privacidad (H5.3). Un fallo podría mostrar contenido a quien no debe verlo.
+Es un riesgo nuevo. Mantenemos la probabilidad baja porque la incidencia del Sprint 3 con los roles se corrigió en el mismo sprint y no se ha repetido; se revisará si vuelve a ocurrir. En el Sprint 3 hubo incidencias con los roles de usuario y moderador, y la plataforma maneja listas públicas y privadas (H7.5 y H5.4) y perfiles con distintos niveles de privacidad (H5.3). Un fallo podría mostrar contenido a quien no debe verlo.
 
 - **Reducción.** Probar los permisos en distintas situaciones, comprobando que quien no está autorizado no accede a contenido restringido.
 - **Supervisión.** Incluir pruebas de permisos en las pruebas funcionales.
@@ -132,7 +160,7 @@ Es un riesgo nuevo. En el Sprint 3 hubo incidencias con los roles de usuario y m
 
 ### 3.12. R3 - Pérdida de código o conflictos al compartirlo
 
-Cuando varias personas modifican el mismo código pueden aparecer conflictos o perderse cambios. En el Sprint 2 se resolvieron sin problemas y desde entonces trabajamos mejor, por eso hemos bajado su probabilidad.
+Cuando varias personas modifican el mismo código pueden aparecer conflictos o perderse cambios. En el Sprint 2 se resolvieron sin problemas y desde entonces trabajamos mejor, por eso hemos bajado su probabilidad. Mantenemos la gravedad media porque el impacto seguiría siendo alto si se perdiera trabajo. Como medida adicional, cada miembro conserva una copia local de su código antes de integrar cambios importantes.
 
 - **Reducción.** Trabajar cada funcionalidad en su propia rama, guardar cambios con frecuencia y subirlos al repositorio compartido.
 - **Supervisión.** Revisar el estado de las ramas en los daily.
@@ -149,3 +177,9 @@ La supervisión es continua:
 ## 5. Resumen
 
 Los riesgos que más han afectado al proyecto son la sobrecarga de los sprints, los problemas con la base de datos y la falta de disponibilidad de algún miembro. Las medidas que más nos ayudarán son dividir las historias grandes, juntar el trabajo pronto y tener acordado un plan para cuando alguien no pueda trabajar.
+
+## 6. Registro de cambios
+
+| Fecha | Cambio |
+|---|---|
+| 10/12/2026 | Se definen los niveles de la escala y la línea de corte, se añade la estrategia de cada riesgo, el seguimiento completo de R1, R4 y R7, responsables y fechas de revisión de los riesgos de gravedad 6, y se alinean R8 y R10 con los sprints. |
