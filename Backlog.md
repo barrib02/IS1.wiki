@@ -2,7 +2,7 @@
 
 ## 0. Cómo se gestiona este Product Backlog
 
-- **Product Owner:** [pendiente: nombre del miembro del equipo designado]. El profesor actúa como cliente. El Product Owner es quien ordena y valida el Product Backlog.
+- **Product Owner:** Álvaro Mota. El profesor actúa como cliente. El Product Owner es quien ordena y valida el Product Backlog.
 - **Fuente única de verdad:** la ficha de cada historia es la que manda para el **tamaño** y la **prioridad**. La tabla final de esta página se genera a partir de las fichas y no se modifica por separado.
 - **Un único valor por historia:** cada historia tiene un solo tamaño y una sola prioridad (Baja, Media o Alta). No se usan valores intermedios como "media-alta".
 - **Orden:** solo se ordenan las historias **pendientes**, con una posición única (1 = la primera que se hace). Las historias ya hechas conservan su prioridad como histórico. Cada Sprint Planning indica qué versión del orden usa.
