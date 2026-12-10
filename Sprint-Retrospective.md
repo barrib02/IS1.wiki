@@ -1,295 +1,630 @@
 # Sprint 1
 
-## ¿Qué ha ido bien? 
+| Historia | Planificada | Resultado |
+|---|---|---|
+| H2.2 Buscador unificado | Sí | Completada |
+| H1.2 Ficha técnica | Sí | Completada |
+| H1.4 Valoraciones | Sí | Parcial (solo la estructura base) |
+| H1.1 Estados | Sí | No completada |
 
-**Desarrollo de la base técnica del proyecto**
-Durante el Sprint se ha conseguido establecer una base sólida para el desarrollo futuro de la aplicación:
-- Configuración e integración de PostgreSQL con Spring Boot.
-- Creación de entidades, repositorios y servicios mediante JPA.
-- Implementación de la arquitectura backend inicial.
-- Creación de los principales endpoints necesarios para consultar información de obras.
+## Objetivo del sprint 
+Implementar las funcionalidades principales relacionadas con la gestión y búsqueda de obras, incluyendo la persistencia de datos en PostgreSQL y la creación de endpoints para acceder a la información desde el frontend.
 
-**Funcionalidad de búsqueda**
-Se ha implementado una primera versión funcional del buscador que permite localizar obras por título y recuperar la información almacenada en la base de datos.
+## Funcionalidades completadas
 
-**Aprendizaje técnico**
-El equipo ha adquirido experiencia práctica en:
-- Spring Boot.
-- Spring Data JPA.
-- PostgreSQL.
-- Gestión de repositorios con Git y GitHub.
-- Desarrollo de APIs REST.
+### H2.2 - Buscador unificado
+Se ha desarrollado una primera versión funcional del buscador que permite:
+- Buscar obras por título.
+- Obtener resultados almacenados en la base de datos.
+- Acceder desde los resultados a la información detallada de cada obra.
+- Integrar la búsqueda mediante endpoints REST y persistencia en PostgreSQL.
 
-**Resolución de problemas**
-A pesar de las dificultades surgidas durante el Sprint, se consiguieron identificar las causas de los problemas y plantear soluciones viables para continuar el desarrollo.
+### H1.2 - Ver ficha técnica de una obra
+Se ha implementado la obtención de información detallada de una obra mediante su identificador. La ficha técnica permite mostrar:
+- Información general de la obra.
+- Autores, creadores o información relacionada.
+- Datos almacenados en la base de datos asociados a la obra.
+Se ha desarrollado el endpoint necesario para recuperar la información desde el backend.
 
-## ¿Qué no ha ido tan bien? 
-**Diseño inicial del sistema de estados**
-La principal dificultad del Sprint fue una decisión de diseño tomada al inicio del desarrollo.
+**Persistencia de datos**
+Durante el Sprint se ha realizado:
+- Configuración de PostgreSQL.
+- Integración de PostgreSQL con Spring Boot.
+- Creación de entidades y repositorios JPA.
+- Generación y validación de tablas en la base de datos.
+- Pruebas de lectura y escritura de información.
 
-Inicialmente se planteó almacenar el estado directamente dentro de la entidad Obra. Sin embargo, posteriormente se detectó que cada usuario debe poder tener un estado diferente para una misma obra, por lo que ese diseño no satisfacía los requisitos reales del sistema.
+## Funcionalidades no completadas
+
+### H1.4 - Valoraciones (avance parcial)
+Se han comenzado los trabajos para almacenar valoraciones asociadas a las obras y usuarios.
+Se dispone de la estructura base necesaria para gestionar las valoraciones dentro de la aplicación.
+
+### H1.1 - Gestión de estados
+Durante la implementación surgió una incidencia de diseño importante: inicialmente, se planteó almacenar el estado de una obra directamente dentro de la entidad Obra. Sin embargo, durante el desarrollo se detectó que el estado no debía pertenecer a la obra, sino a la relación entre un usuario y una obra.
+
+Por tanto, el estado no puede ser único para toda la obra.
 
 Como consecuencia:
-- Fue necesario replantear parte del modelo de datos.
-- Se descartó código que ya había sido implementado.
-- Algunas funcionalidades previstas quedaron sin terminar dentro del Sprint.
+- Parte del código desarrollado inicialmente tuvo que descartarse.
+- Fue necesario rediseñar el modelo de datos.
+- Se creó una nueva entidad denominada EstadoObraUsuario, cuyo objetivo es enlazar usuarios y obras permitiendo que cada usuario tenga su propio estado para cada obra.
 
-**Estimación del esfuerzo**
-La configuración de la base de datos y la integración con el backend requirieron más tiempo del previsto inicialmente.
+Aunque la estructura principal ya está diseñada, la funcionalidad no quedó completamente terminada dentro del Sprint.
 
-Esto redujo el tiempo disponible para completar funcionalidades como:
-- Valoraciones.
-- Reseñas.
-- Integración completa de los estados de usuario.
+## Incidencias encontradas
+**Rediseño del sistema de estados**
 
-## ¿Qué hemos aprendido? 
-- Es importante dedicar más tiempo al diseño del modelo de datos antes de implementar funcionalidades.
-- Los datos personalizados de usuario deben modelarse como relaciones independientes y no como propiedades globales de una obra.
-- Realizar revisiones tempranas del diseño puede evitar tener que rehacer parte del trabajo más adelante.
-- La integración temprana con la base de datos ayuda a detectar problemas estructurales antes de que afecten a otras partes de la aplicación.
+La principal incidencia del Sprint fue no haber identificado durante la planificación que los estados debían ser personales para cada usuario.
 
-## Acciones de mejora para el próximo Sprint
-**1. Finalizar la gestión de estados por usuario**
-Continuar el desarrollo de la entidad EstadoObraUsuario, completando la asociación entre usuarios, obras y estados para permitir una gestión personalizada del contenido.
+Esto provocó:
+- Revisión del modelo de datos.
+- Eliminación de parte del código previamente implementado.
+- Creación de la nueva entidad EstadoObraUsuario.
+- Retraso en la finalización de la funcionalidad de gestión de estados.
 
-**2. Revisar el modelo de datos antes de implementar nuevas funcionalidades**
-Realizar una validación conjunta del diseño de las entidades antes de comenzar a programar para reducir retrabajo.
-
-**3. Incrementar las pruebas de integración**
-Realizar pruebas más frecuentes entre backend y base de datos para detectar incidencias cuanto antes.
+No obstante, esta incidencia permitió definir una solución más escalable y coherente con los requisitos de la aplicación.
 
 ## Conclusión
-El Sprint puede considerarse positivo, ya que se han completado los elementos fundamentales de la infraestructura técnica y se dispone de una base estable sobre la que seguir construyendo la aplicación. La principal incidencia detectada fue el diseño inicial del sistema de estados, que obligó a replantear parte del trabajo realizado. Sin embargo, se identificó una solución adecuada mediante la creación de la entidad EstadoObraUsuario, cuya implementación se continuará durante el próximo Sprint. El equipo finaliza el Sprint con una mejor comprensión del dominio del problema y con una arquitectura más preparada para soportar las funcionalidades futuras.
+El Sprint ha permitido construir la base técnica de la aplicación, especialmente en lo referente al backend y la persistencia de datos. Aunque la funcionalidad de estados no pudo completarse debido a un problema de diseño detectado durante el desarrollo, se ha identificado una solución adecuada mediante la entidad EstadoObraUsuario, que servirá como base para completar esta funcionalidad durante el siguiente Sprint. La mayor parte de la infraestructura necesaria para el PMV ya se encuentra implementada y operativa.
+
 # Sprint 2
 
-## ¿Qué ha ido bien?
+| Historia | Resultado |
+|---|---|
+| H1.1 Estados | Completada |
+| H1.4 Valoraciones | Completada |
+| H1.5 Reseñas | Completada |
+| H2.2 Mejora del buscador | Completada |
+| Mejoras avanzadas de interfaz | No completadas |
 
-### Buena colaboración entre los miembros del equipo
+## Objetivo del sprint
 
-Durante el Sprint se ha observado una mayor coordinación entre los integrantes del equipo en comparación con el Sprint anterior.
+Completar las funcionalidades de interacción de los usuarios con las obras mediante la gestión de estados, valoraciones y reseñas, además de ampliar las capacidades de búsqueda e integración entre el backend y la base de datos.
 
-- Los miembros del equipo han mantenido una comunicación más frecuente.
-- Se han resuelto dudas técnicas de forma colaborativa.
-- Las tareas se han distribuido de manera equilibrada entre los distintos integrantes.
-- Ha existido predisposición para ayudar cuando algún miembro encontraba dificultades.
+## Funcionalidades completadas
 
-### Mejor uso de Git y GitHub
+### H1.1 - Gestión de estados de obras
 
-El equipo ha mejorado la gestión del código fuente y la integración de cambios.
+*Esta historia se reabrió en el Sprint 4 para adaptar los estados según el tipo de obra.*
 
-- Se han realizado commits con mayor frecuencia.
-- La integración del trabajo individual se ha realizado de forma más continua.
-- Los conflictos surgidos durante los merges se han resuelto satisfactoriamente.
-- Se ha adquirido una mayor familiaridad con el flujo de trabajo basado en ramas.
+Se ha completado la funcionalidad de gestión de estados personalizados para cada usuario.
 
-### Mayor autonomía en el desarrollo
+La funcionalidad permite:
 
-Los miembros del equipo han mostrado una mayor capacidad para resolver incidencias técnicas sin necesidad de rehacer continuamente la planificación.
+- Asociar un estado específico a cada usuario para una obra concreta.
+- Consultar el estado actual de una obra.
+- Modificar el estado cuando el usuario lo desee.
+- Persistir la información de forma independiente para cada usuario.
 
-- Se han investigado soluciones de manera independiente.
-- Se ha mejorado la capacidad para depurar errores.
-- Las dificultades encontradas no han bloqueado completamente el avance del Sprint.
+La implementación se ha realizado utilizando la entidad `EstadoObraUsuario`, diseñada durante el Sprint anterior.
 
-### Compromiso con los objetivos del Sprint
+### H1.4 - Valoraciones
 
-A pesar de las dificultades técnicas, el equipo ha mantenido el foco en completar las historias de usuario más importantes.
+Se ha implementado el sistema de valoraciones de obras.
 
-- Se ha priorizado el trabajo en las funcionalidades esenciales.
-- Se han realizado esfuerzos adicionales para completar las tareas previstas.
-- La implicación general del equipo ha sido positiva.
+La funcionalidad permite:
 
-## ¿Qué no ha ido tan bien?
+- Registrar valoraciones asociadas a usuarios y obras.
+- Consultar las valoraciones almacenadas.
+- Persistir la información en la base de datos.
+- Integrar la funcionalidad con el resto de entidades del sistema.
 
-### Estimaciones poco precisas
+### H1.5 - Reseñas
 
-El equipo todavía se encuentra adquiriendo experiencia para estimar correctamente la carga de trabajo.
+Se ha desarrollado una primera versión funcional del sistema de reseñas.
 
-Como consecuencia:
+La funcionalidad permite:
 
-- Algunas tareas requirieron más tiempo del inicialmente previsto.
-- Fue necesario reorganizar prioridades durante el Sprint.
-- Quedó menos tiempo disponible para tareas secundarias y mejoras.
+- Crear reseñas asociadas a una obra.
+- Consultar las reseñas existentes.
+- Almacenar la información de forma persistente.
+- Relacionar las reseñas con los usuarios correspondientes.
 
-## ¿Qué hemos aprendido?
+### H2.2 - Mejora del buscador unificado
 
-- La comunicación temprana de los problemas permite encontrar soluciones más rápidas.
-- Las integraciones frecuentes facilitan el trabajo en equipo y reducen conflictos posteriores.
-- Dividir tareas grandes en actividades más pequeñas mejora el seguimiento del progreso.
-- Es importante identificar dependencias entre historias de usuario antes de comenzar el Sprint.
-- Compartir conocimientos técnicos entre los miembros del equipo aumenta la autonomía grupal.
+Se ha ampliado la funcionalidad del buscador desarrollada en el Sprint anterior.
 
-## Acciones de mejora para el próximo Sprint
+Las mejoras implementadas incluyen:
 
-### 1. Incrementar la comunicación durante el desarrollo
+- Filtrado de obras por tipo.
+- Optimización de las consultas realizadas sobre la base de datos.
+- Mejora de la obtención de resultados.
+- Verificación de la funcionalidad mediante pruebas de integración.
 
-Realizar seguimientos más frecuentes para detectar bloqueos antes de que afecten al progreso del Sprint.
+## Funcionalidades no completadas
 
-### 2. Revisar dependencias antes de comenzar las tareas
+### Mejoras avanzadas de interfaz y experiencia de usuario
 
-Identificar qué historias dependen de otras para organizar mejor la planificación.
+Aunque las funcionalidades principales se encuentran operativas, algunas mejoras visuales y de experiencia de usuario previstas inicialmente no pudieron completarse dentro del Sprint.
 
-### 3. Mejorar las estimaciones
+Entre ellas:
 
-Descomponer las tareas complejas en actividades más pequeñas para estimar el esfuerzo con mayor precisión.
+- Refinamiento de determinadas vistas.
+- Mejoras de usabilidad en formularios.
+- Ajustes visuales de integración entre funcionalidades.
 
-### 4. Compartir conocimiento técnico
+Estas tareas se trasladarán al siguiente Sprint.
 
-Fomentar que los miembros del equipo expliquen soluciones y problemas encontrados para que el conocimiento no quede centralizado en una sola persona.
+## Incidencias encontradas
+
+### Integración entre estados, valoraciones y reseñas
+
+Durante el desarrollo aparecieron incidencias relacionadas con la integración de las nuevas funcionalidades.
+
+Esto provocó:
+
+- Ajustes en algunas relaciones entre entidades.
+- Modificaciones en repositorios y servicios ya implementados.
+- Realización de pruebas adicionales para validar la persistencia de los datos.
+
+No obstante, las incidencias fueron resueltas dentro del Sprint y las funcionalidades quedaron operativas.
+
+### Problemas técnicos
+
+Uno de los miembros del equipo no ha dispuesto de un ordenador portátil operativo durante parte del sprint, lo que ha impedido avanzar en las tareas asignadas relacionadas con la mejora y rediseño del frontend de la aplicación.
+
+- No se han podido implementar las mejoras visuales previstas para la interfaz de usuario.
+- Parte de los objetivos planificados para el sprint han quedado pendientes.
+
+### Falta de pruebas unitarias.
+
+Durante la planificación inicial del sprint no se contempló la realización de pruebas unitarias dentro de las tareas estimadas. Como consecuencia, el equipo centró sus esfuerzos en el desarrollo de funcionalidades y no se reservaron recursos ni tiempo suficiente para implementar y ejecutar dichas pruebas.
+
+- La cobertura de pruebas del proyecto es inferior a la prevista.
+- Algunas funcionalidades no han sido validadas mediante pruebas automatizadas.
+- Existe un mayor riesgo de que aparezcan errores en futuras integraciones o modificaciones.
 
 ## Conclusión
 
-El Sprint 2 ha mostrado una evolución positiva en la forma de trabajar del equipo. La colaboración, la integración de código y la autonomía de los miembros han mejorado respecto al Sprint anterior, permitiendo completar cuatro historias (H1.1, H1.4, H1.5 y H2.2), aunque las mejoras avanzadas de interfaz quedaron sin hacer. Aunque todavía existen aspectos mejorables relacionados con la planificación, las dependencias entre tareas y la comunicación de bloqueos, el equipo ha demostrado una buena capacidad de adaptación y resolución de problemas. La experiencia adquirida durante este Sprint permitirá afrontar los siguientes ciclos de desarrollo con una organización más eficiente y una mejor coordinación entre sus integrantes.
+El Sprint 2 ha permitido completar funcionalidades fundamentales para el Producto Mínimo Viable, especialmente aquellas relacionadas con la interacción de los usuarios con las obras. Se ha finalizado la gestión de estados personalizados, así como los sistemas de valoraciones y reseñas, además de ampliar la funcionalidad del buscador. Aunque surgieron dificultades durante la integración de las distintas funcionalidades, estas pudieron resolverse satisfactoriamente. El resultado es una aplicación más completa, con una mayor capacidad de personalización para los usuarios y una base sólida para continuar desarrollando nuevas funcionalidades en los siguientes Sprints.
 
-# Sprint 3 - Retrospectiva del equipo
+# Sprint 3
 
-## ¿Qué ha ido bien?
+## Objetivo del sprint
 
-**Seguimiento de las acciones del Sprint 2**
+Desarrollar una versión más completa de la plataforma, incorporando una parte social (listas públicas y compartir), la subida de obras por parte de los autores, el seguimiento del progreso, las fichas de creadores y un perfil más personalizable.
 
-Pusimos en práctica lo que nos habíamos propuesto en la retrospectiva anterior.
+De las 10 historias planificadas, 7 se han completado con todos sus criterios de aceptación, 2 han quedado parcialmente hechas y 1 no se ha podido terminar. Además, se ha avanzado en la H8.1, que no estaba planificada pero era necesaria para la H1.3.
 
-- Al empezar el sprint creamos las pruebas unitarias de todo el código existente, corrigiendo la carencia que detectamos en el Sprint 2.
-- Después fuimos probando cada funcionalidad nueva antes de darla por terminada.
-- Revisamos las historias de usuario y la gestión de riesgos de cara a la revisión de calidad.
+## Funcionalidades completadas
 
-**Cierre ordenado del sprint**
+### H2.6 - Listas públicas
 
-Los últimos días los dedicamos a cerrar el trabajo en lugar de abrir cosas nuevas.
+Los usuarios ya pueden consultar las listas públicas de otras personas desde el buscador principal.
 
-- Nos centramos en la integración, las pruebas manuales y la preparación de la demo.
-- Las personas 1 y 2 terminaron todas las historias que tenían asignadas.
+La funcionalidad permite:
 
-**Apoyo dentro del equipo**
+- Alternar entre las pestañas Obras y Listas en el buscador.
+- Ver quién creó cada lista y su descripción.
+- Abrir las fichas de las obras que contiene la lista.
+- Usar el autocompletado al buscar listas públicas.
 
-Aun con las dificultades, el equipo se apoyó para sacar el sprint adelante.
+### H7.5 - Compartir listas
 
-- La Persona 5 no pudo programar, pero se encargó de la documentación y ayudó a sus compañeros en varias sesiones de trabajo.
-- El resto del equipo mantuvo el ritmo y se repartió la carga para compensar.
+Se puede compartir cualquier lista pública con otras personas.
 
-**Daily scrum útiles**
+La funcionalidad permite:
 
-- Los daily recogen con claridad lo que hicimos y lo que íbamos a hacer.
-- Nos han servido de base para preparar este cierre.
+- Acceder a cada lista mediante una URL única que se puede copiar.
+- Compartirla con las opciones nativas del navegador (WhatsApp, correo electrónico, Telegram, etc.).
+- Mantener la configuración de privacidad de la lista al compartirla.
 
-## ¿Qué no ha ido tan bien?
+### H3.1 - Ficha de creador
 
-**Un equipo no disponible, otra vez**
+Desde la ficha de una obra se puede acceder a la página de su creador.
 
-Es el segundo sprint seguido en el que un miembro se queda sin portátil operativo.
+La funcionalidad permite:
 
-- Seguimos sin un plan de contingencia para estos casos.
-- Todo el trabajo de la Persona 5 (UX, rendimiento y diseño) se quedó sin hacer y no lo reasignamos a nadie.
+- Pulsar el nombre del creador, que ahora es un enlace.
+- Ver su fotografía y su biografía.
+- Consultar sus obras relacionadas.
 
-**Historias grandes sin dividir**
+### H3.2 - Filmografía/Bibliografía
 
-Las tres historias de tamaño Grande que planificamos (H1.3, H1.8 y H1.10) no se cerraron por completo.
+La ficha del creador recoge toda su trayectoria.
 
-- Las personas 3 y 4 acabaron cargando con las historias más pesadas.
-- Las únicas historias que cerramos del todo fueron Pequeñas o Medianas.
+La funcionalidad permite:
 
-**Dependencias no identificadas**
+- Ver sus obras ordenadas por año y agrupadas por tipo de contenido.
+- Destacar las tres obras más relevantes.
+- Acceder a la ficha de cada obra mediante enlaces.
 
-La H1.3 necesita que exista la validación de obras, así que tuvimos que empezar la H8.1, que no estaba planificada.
+### H4.2 - Foto de perfil
 
-- Esto consumió tiempo de la Persona 4.
-- Es justo el tipo de fallo que queríamos evitar con la revisión de dependencias que nos marcamos en el Sprint 2.
+Los usuarios pueden personalizar su imagen de perfil. Para ello se ha integrado el almacenamiento de imágenes.
 
-**Sprint sobredimensionado y con poca planificación**
+La funcionalidad permite:
 
-Nos comprometimos con más trabajo del que el equipo podía asumir.
+- Subir una imagen y cambiarla más adelante.
+- Ver la imagen en el perfil.
 
-- Planificamos 10 historias, 8 mejoras técnicas y la importación del catálogo, con una persona que no podía desarrollar.
-- El cronograma solo cubría la primera semana, sin hitos de integración ni de revisión de criterios de aceptación.
-- La H1.10 dependía de la H1.8 y quedó para los últimos días.
+### H4.4 - Banner de perfil
 
-**Seguimiento irregular**
+Se ha añadido la posibilidad de personalizar la cabecera del perfil.
 
-- Los criterios pendientes de la H1.3 y la H8.1 los detectamos tarde, casi al final del sprint.
-- No hay registro de daily entre el 9 y el 13 de noviembre.
+La funcionalidad permite:
 
-## ¿Qué hemos aprendido?
+- Subir una imagen de banner y sustituirla cuando se quiera.
+- Verla en la parte superior del perfil.
 
-- Una historia Grande tiene que dividirse en entregables más pequeños para poder cerrarla dentro del sprint.
-- Antes de comprometer una historia hay que revisar de cuáles depende, como nos ha pasado con la subida de obras y la validación.
-- Un problema que se repite necesita un plan concreto, no basta con anotarlo en la retrospectiva.
-- Es mucho más barato detectar un criterio de aceptación pendiente cada pocos días que descubrirlo el último día.
-- Si el trabajo de una persona depende de que los demás terminen la integración, se queda bloqueado casi por completo.
+### H4.5 - Actividad reciente
 
-## Acciones de mejora para el próximo Sprint
+El perfil muestra un resumen de las últimas acciones del usuario.
 
-**1. Plan de contingencia de equipos**
+La funcionalidad permite:
 
-Acordar una alternativa por si alguien se queda sin portátil (equipo compartido, ordenadores de la universidad o un entorno en la nube) y reasignar sus tareas desde el primer día.
+- Consultar las últimas valoraciones, reseñas y obras completadas.
+- Ver la información ordenada cronológicamente.
 
-**2. Dividir las historias Grandes**
+### Mejoras adicionales
 
-Separar las historias grandes en entregables más pequeños. Por ejemplo, la H1.10 puede dividirse en contadores, géneros favoritos, filtro temporal y panel visual.
+Además de lo planificado, se ha añadido la descripción de las listas en su creación y edición, y se ha mejorado la gestión y visualización de las listas dentro del perfil. También se han escrito pruebas unitarias de todo el código existente al inicio del sprint y de las nuevas funcionalidades, y se han realizado pruebas funcionales de todo lo desarrollado.
 
-**3. Revisar las dependencias al planificar**
+## Funcionalidades no completadas
 
-Anotar en cada historia cuáles necesita para poder hacerse y reservar tiempo para el trabajo pendiente de la H8.1.
+### H1.3 - Subir obra (parcialmente completada)
 
-**4. Cronograma completo con hitos**
+Se ha desarrollado el sistema para que los autores suban sus obras, pero no se ha cerrado por completo.
 
-Planificar todo el sprint, no solo la primera semana, con un punto de integración a mitad y una revisión de los criterios de aceptación en cada daily.
+Lo que ya funciona:
 
-**5. Cerrar primero lo pendiente**
+- Crear una ficha nueva, que queda en estado PENDIENTE de validación.
+- Consultar el estado de validación (PENDIENTE, VALIDADA o RECHAZADA).
+- Acceder a la subida de obras directamente desde el perfil.
 
-Terminar la edición de la H1.3, el progreso en el perfil de la H1.8 y la justificación y la notificación de la H8.1 antes de empezar historias nuevas.
+Lo que falta:
 
-**6. Ajustar el compromiso**
+- El criterio "Puedo editar la información enviada".
 
-Adaptar la carga del sprint a la capacidad real del equipo y repartir mejor las historias Grandes.
+### H1.8 - Registrar progreso (parcialmente completada)
+
+El registro de progreso funciona, pero todavía no se muestra en el perfil del usuario.
+
+Lo que ya funciona:
+
+- Registrar páginas leídas en libros, episodios vistos en series y porcentaje completado en videojuegos. También se ha extendido a películas (porcentaje visto), algo que no figuraba en los criterios.
+- Guardar el progreso en PostgreSQL y cargarlo automáticamente al abrir la obra.
+- Adaptar las etiquetas y los placeholders al tipo de contenido.
+- Actualizar y consultar el progreso mediante endpoints REST, incluido uno que devuelve todos los progresos de un usuario.
+
+Lo que falta:
+
+- El criterio "El progreso se muestra en mi perfil".
+
+### H8.1 - Validación de obras (parcialmente completada, no planificada)
+
+Esta historia no estaba prevista para el sprint, pero la H1.3 la necesita para que las obras puedan validarse.
+
+Lo que ya funciona:
+
+- Los roles de usuario y moderador.
+- La pantalla de revisión de obras pendientes.
+- Las acciones de aprobar y rechazar obras.
+
+Lo que falta:
+
+- El criterio "Puedo escribir una justificación".
+- El criterio "El autor recibe una notificación".
+
+### H1.10 - Estadísticas de actividad
+
+Todavía no se cumple ninguno de sus criterios. Lo único disponible es la estructura de progreso y el endpoint que recupera todos los progresos de un usuario, que servirán de base para los cálculos.
+
+Queda pendiente:
+
+- Calcular el número de películas vistas y de libros leídos.
+- Calcular las series y los videojuegos completados.
+- Obtener los géneros favoritos.
+- Filtrar las estadísticas por periodo temporal.
+- Diseñar el panel visual de estadísticas.
+
+### Mejoras técnicas y de usabilidad
+
+*Aplazadas al Sprint 4, donde se hicieron (ver daily del 18/11/2026).*
+
+No se ha podido avanzar en la búsqueda al pulsar Intro, en mostrar obras antes de buscar, en los géneros dentro de las fichas, en las valoraciones con estrellas visuales, en el avatar de acceso rápido, en el logotipo ni en la optimización de rendimiento y la compatibilidad móvil.
+
+### Ampliación automática del catálogo
+
+No se ha implementado la importación desde APIs externas. El catálogo solo ha crecido de forma manual, con nuevos autores y obras para poder mostrar las funcionalidades desarrolladas.
+
+## Incidencias encontradas
+
+### Errores en las entidades y la persistencia
+
+Al ampliar el modelo aparecieron errores en los constructores de las entidades y fue necesario ajustar la persistencia en PostgreSQL al añadir la nueva columna de progreso.
+
+### Sincronización entre frontend y backend
+
+Hubo problemas de sincronización al guardar y cargar el progreso de una obra.
+
+### Otras incidencias
+
+También se corrigieron fallos puntuales en la base de datos, en la validación de obras y en la gestión de listas.
+
+Todas las incidencias se resolvieron dentro del sprint.
 
 ## Conclusión
 
-Como equipo hemos mejorado en pruebas, en el cierre del sprint y en el apoyo mutuo, y hemos entregado la mayoría de las historias planificadas. Lo que más nos toca trabajar es la contingencia ante imprevistos personales, que ya se repite desde el Sprint 2, la división de historias grandes y la identificación de dependencias antes de comprometer el sprint. Con estas acciones afrontamos el Sprint 4 con una planificación más realista.
+El Sprint 3 deja el producto con una capa social (listas públicas y compartir), perfiles personalizables, fichas de creador completas y un seguimiento de progreso que ya funciona. Todas las historias cerradas por completo son de tamaño Pequeño o Mediano, mientras que las Grandes (H1.3, H1.8 y H1.10) han quedado parciales o sin terminar. Para el Sprint 4 queda cerrar la edición de obras, mostrar el progreso en el perfil, completar el flujo de validación de la H8.1 y desarrollar las estadísticas de la H1.10.
 
+# Sprint 4
 
-# Sprint 4 - Retrospectiva del equipo
+## Objetivo del sprint
 
-## ¿Qué ha funcionado bien?
+Completar las funcionalidades pendientes relacionadas con las estadísticas, los perfiles, la actividad de usuario, el progreso, la moderación y las funcionalidades sociales, dejando Shelfie prácticamente terminada para el último sprint.
 
-1. Hemos conseguido integrar correctamente las tres APIs externas.
-2. Hemos avanzado en el desarrollo de las historias de usuario.
-3. Hemos mejorado la organización y reutilización del código.
-4. Hemos utilizado una rama de pruebas y copias de seguridad para evitar comprometer la base de datos principal.
-5. Hemos realizado pruebas durante el desarrollo, permitiendo detectar y corregir errores.
-6. Hemos mejorado el diseño y la experiencia de usuario de Shelfie.
-7. Hemos conseguido adaptar las funcionalidades existentes a las nuevas incorporaciones.
+Además, se ha trabajado en la ampliación automática del catálogo mediante la integración de APIs externas, la mejora del diseño de la aplicación y el desarrollo de recomendaciones de obras y creadores.
 
-## ¿Qué podemos mejorar?
+Se han completado las 14 historias de usuario incluidas en el reparto de trabajo, entre ellas la H2.4 y la H3.3, que inicialmente solo estaba previsto dejar avanzadas. También se han recuperado numerosas mejoras técnicas y visuales que quedaron pendientes durante el Sprint 3.
 
-1. La planificación del tiempo destinado a las tareas de mayor complejidad.
-2. La coordinación entre los integrantes del equipo cuando existen funcionalidades dependientes entre sí.
-3. La realización de pruebas de integración durante todo el sprint.
-4. La organización de los cambios en archivos y funcionalidades compartidas.
-5. La distribución del tiempo destinado a la revisión general de la aplicación.
+## Funcionalidades completadas
 
-## ¿Qué acciones tomaremos para mejorar?
+### H1.3 - Editar obra enviada
 
-1. Identificar las dependencias entre tareas antes de comenzar su desarrollo.
-2. Realizar pruebas de integración de forma progresiva.
-3. Mejorar la comunicación entre los integrantes del equipo.
-4. Continuar utilizando entornos de prueba y copias de seguridad.
-5. Reservar tiempo suficiente para la revisión y corrección de errores antes de la entrega.
-6. Mantener actualizados los Daily Scrum y el tablero Kanban.
-7. Reconsiderar el tamaño de las tareas para saber cuánto nos van a tomar y si son más grandes de lo que pensamos.
+Se ha completado la funcionalidad de subida de obras iniciada durante el Sprint 3, permitiendo a los autores modificar la información de sus obras.
 
-## Seguimiento de las acciones de mejora
+La funcionalidad permite:
 
-| Acción | Responsable | Fecha límite | Indicador de cumplimiento |
-|---|---|---|---|
-| Identificar las dependencias antes de empezar | [pendiente] | Planificación del Sprint 5 | Cada historia del planning lista las historias de las que depende |
-| Pruebas de integración progresivas | [pendiente] | Mitad del Sprint 5 | Al menos una sesión de integración antes de la review |
-| Reservar tiempo para revisión y corrección | [pendiente] | Últimos días del Sprint 5 | Días de revisión marcados en el cronograma |
-| Mantener Daily Scrum y Kanban al día | [pendiente] | Todo el sprint | Una entrada de daily por cada día de trabajo |
-| Reconsiderar el tamaño de las tareas | [pendiente] | Planificación del Sprint 5 | Escala en horas de [Estimación y métricas](Estimaci%C3%B3n-y-m%C3%A9tricas) aplicada a cada historia |
+- Editar la información de las obras enviadas.
+- Modificar los géneros asociados a una obra.
+- Enviar nuevamente las obras modificadas al proceso de validación.
+
+### H1.8 - Registrar progreso
+
+Se ha completado el sistema de seguimiento del progreso de los usuarios en las diferentes obras.
+
+La funcionalidad permite:
+
+- Registrar las páginas leídas de un libro.
+- Registrar la temporada actual de una serie.
+- Registrar el capítulo actual de una serie.
+- Validar las temporadas y los episodios reales mediante la API de TMDB.
+- Consultar el progreso de las obras desde el perfil del usuario.
+
+### H1.10 - Estadísticas de actividad
+
+Se ha incorporado un apartado de estadísticas que permite a los usuarios consultar información sobre su actividad en Shelfie.
+
+La funcionalidad permite:
+
+- Consultar el número de películas vistas.
+- Consultar el número de libros leídos.
+- Identificar los géneros favoritos del usuario.
+- Filtrar las estadísticas por periodo temporal.
+
+### H1.11 - Exportar datos
+
+Los usuarios pueden exportar la información asociada a su actividad en la plataforma.
+
+La funcionalidad permite:
+
+- Exportar las listas del usuario.
+- Exportar las valoraciones realizadas.
+- Exportar las reseñas publicadas.
+- Descargar un archivo con los datos exportados.
+
+### H2.4 - Obras similares
+
+Las fichas de las obras incorporan un apartado de recomendaciones que permite descubrir contenido relacionado con la obra consultada.
+
+La funcionalidad permite:
+
+- Consultar obras similares mediante un desplegable.
+- Obtener recomendaciones basadas en géneros y creadores.
+- Consultar los géneros que tienen en común las obras recomendadas.
+- Acceder directamente a la ficha de cada recomendación.
+- Mostrar un mínimo de cinco recomendaciones.
+- Obtener recomendaciones tanto del catálogo de Shelfie como de las APIs externas.
+- Incluir las obras subidas por la comunidad en las recomendaciones.
+
+### H3.3 - Creadores relacionados
+
+Se ha ampliado la información de las fichas de creadores para facilitar el descubrimiento de otros autores, directores y desarrolladores.
+
+La funcionalidad permite:
+
+- Consultar los creadores relacionados mediante un desplegable.
+- Mostrar los géneros que tienen en común.
+- Consultar los proyectos compartidos y los colaboradores frecuentes.
+- Acceder directamente a las fichas de otros creadores.
+- Buscar creadores desde el buscador principal.
+- Obtener resultados del catálogo de Shelfie y de las APIs externas.
+
+### H4.5 - Historial de actividad
+
+Se ha ampliado el apartado de actividad del perfil para recoger las acciones realizadas por el usuario.
+
+La funcionalidad permite:
+
+- Consultar la actividad reciente.
+- Mostrar los cambios de estado de las obras.
+- Consultar las valoraciones realizadas.
+- Consultar las reseñas publicadas.
+- Mostrar las actividades ordenadas cronológicamente.
+
+### H4.6 - Nombre de usuario
+
+Se ha incorporado la posibilidad de gestionar el nombre de usuario dentro de Shelfie.
+
+La funcionalidad permite:
+
+- Disponer de un nombre de usuario único.
+- Modificar el nombre de usuario.
+- Validar su disponibilidad.
+- Actualizar el nombre de usuario en toda la aplicación.
+
+### H5.3 - Privacidad del perfil
+
+Los usuarios pueden configurar la visibilidad de su perfil.
+
+La funcionalidad permite:
+
+- Configurar el perfil como público.
+- Configurar el perfil como privado.
+- Configurar el perfil para que sea visible únicamente para amigos.
+- Mantener la configuración de privacidad entre sesiones.
+
+### H6.3 - Recuperar contraseña
+
+Se ha incorporado un sistema de recuperación de contraseña para los usuarios que hayan perdido el acceso a su cuenta.
+
+La funcionalidad permite:
+
+- Solicitar la recuperación de la contraseña.
+- Generar un enlace de recuperación mediante un token.
+- Establecer una nueva contraseña.
+- Limitar la validez temporal del enlace de recuperación.
+
+### H7.1 - Seguir usuarios
+
+Se ha incorporado un sistema de seguimiento entre usuarios, ampliando la parte social de Shelfie.
+
+La funcionalidad permite:
+
+- Seguir a otros usuarios.
+- Dejar de seguir a un usuario.
+- Consultar los seguidores.
+- Consultar los usuarios seguidos.
+
+### H7.3 - Comentarios en reseñas
+
+Los usuarios pueden interactuar con las reseñas publicadas por otras personas.
+
+La funcionalidad permite:
+
+- Publicar comentarios en las reseñas.
+- Editar los comentarios propios.
+- Eliminar los comentarios propios.
+- Notificar al autor de la reseña.
+
+### H7.4 - Me gusta en reseñas
+
+Se ha incorporado un sistema de interacción con las reseñas mediante me gusta.
+
+La funcionalidad permite:
+
+- Dar me gusta a una reseña.
+- Retirar un me gusta.
+- Actualizar el contador de me gusta.
+- Notificar al autor de la reseña.
+
+### H8.1 - Moderación de obras
+
+Se ha completado el sistema de moderación de obras iniciado durante el Sprint 3.
+
+La funcionalidad permite:
+
+- Consultar las obras pendientes de validación.
+- Aprobar o rechazar las obras enviadas por los autores.
+- Escribir una justificación de la decisión tomada.
+- Notificar al autor el resultado de la validación.
+- Revisar las obras modificadas que necesitan una nueva validación.
+
+### Ampliación automática del catálogo
+
+Se han integrado tres APIs externas para ampliar el catálogo de Shelfie:
+
+- TMDB, para películas y series.
+- Google Books, para libros.
+- RAWG, para videojuegos.
+
+La integración permite:
+
+- Buscar obras externas desde el buscador principal.
+- Consultar sus fichas con imágenes, descripciones, géneros y demás información disponible.
+- Consultar las plataformas de disponibilidad de películas y series.
+- Acceder a las fichas de las obras externas desde cualquier apartado de la aplicación.
+- Utilizar las obras externas en las listas, los favoritos, las valoraciones, las reseñas y los perfiles.
+- Obtener recomendaciones de obras y creadores.
+- Comprobar posibles coincidencias antes de registrar nuevas obras.
+- Validar las temporadas y los episodios reales de las series.
+
+También se ha optimizado el almacenamiento de las obras externas en Neon, evitando guardar información innecesaria y reduciendo el consumo de espacio de la base de datos.
+
+### Mejoras técnicas y de usabilidad
+
+Se han recuperado las mejoras que quedaron pendientes en el Sprint 3 y se han incorporado otras nuevas:
+
+- Creación de una hoja de estilos y un script compartidos.
+- Diseño e incorporación del logotipo de Shelfie.
+- Creación de una barra de navegación común.
+- Incorporación de un avatar de acceso rápido al perfil.
+- Búsqueda de obras al pulsar Intro.
+- Aplicación automática de filtros al cambiar el tipo de obra.
+- Visualización de obras recientes antes de realizar una búsqueda.
+- Incorporación de los géneros y el año en las fichas técnicas.
+- Sustitución de las valoraciones numéricas por estrellas interactivas.
+- Incorporación de colores diferenciados en las etiquetas según el tipo de obra.
+- Corrección de registros duplicados en valoraciones y reseñas.
+- Optimización de las consultas a la base de datos.
+- Mejora del rendimiento y de los tiempos de carga.
+- Adaptación de la interfaz a dispositivos móviles.
+- Mejora de la seguridad en la visualización de textos.
+- Unificación del diseño de los diferentes apartados de la aplicación.
+
+### Mejoras adicionales
+
+Además de lo planificado, se han adaptado los estados de las obras según su tipo y se ha mejorado su visualización en los perfiles y las listas.
+
+También se ha incorporado un selector de hasta cinco géneros en los formularios de subida y edición de obras, permitiendo que las obras de la comunidad formen parte del sistema de recomendaciones.
+
+Se ha creado una rama de pruebas en Neon y se han realizado copias de seguridad para evitar comprometer la base de datos principal durante la integración de las APIs.
+
+Asimismo, se han desarrollado pruebas unitarias y funcionales para comprobar las nuevas funcionalidades y su compatibilidad con las desarrolladas en sprints anteriores.
+
+## Funcionalidades no completadas
+
+Se han completado todas las historias de usuario asignadas durante la planificación del Sprint 4.
+
+De cara al último sprint, quedan pendientes principalmente tareas de revisión y preparación de la entrega:
+
+- Eliminar los datos de ejemplo restantes de la base de datos.
+- Realizar una revisión conjunta de todas las funcionalidades.
+- Realizar las pruebas de integración finales.
+- Corregir los posibles errores detectados durante las pruebas.
+- Revisar la consistencia visual de toda la aplicación.
+- Preparar la aplicación para su entrega definitiva.
+
+## Incidencias encontradas
+
+### Integración de las APIs externas
+
+La integración de TMDB, Google Books y RAWG ha sido una de las tareas más complejas del sprint debido a la gran cantidad de información que necesitábamos obtener, procesar y adaptar a Shelfie.
+
+Cada API proporciona información con una estructura diferente, por lo que ha sido necesario adaptar los datos según el tipo de obra y las necesidades de la aplicación.
+
+### Navegación y acceso a las obras externas
+
+La incorporación de obras procedentes de las APIs ha requerido modificar diferentes funcionalidades desarrolladas en sprints anteriores.
+
+Se han encontrado problemas en la identificación de las obras externas y en los enlaces a sus fichas desde diferentes apartados de la aplicación, especialmente desde los favoritos y las listas.
+
+Ha sido necesario adaptar la navegación para que las obras externas puedan consultarse correctamente desde cualquier apartado de Shelfie, incluyendo los perfiles, las listas, los favoritos, el buscador y las recomendaciones.
+
+### Almacenamiento en la base de datos
+
+Debido a las limitaciones de almacenamiento del plan gratuito de Neon, ha sido necesario revisar qué información de las obras externas debía almacenarse de forma permanente.
+
+Se ha adaptado el sistema para evitar almacenar información innecesaria y reducir la duplicación de obras, aprovechando los datos proporcionados por las APIs externas.
+
+### Compatibilidad entre funcionalidades
+
+La incorporación de las APIs externas y de las nuevas historias de usuario ha requerido revisar la compatibilidad con las funcionalidades desarrolladas en sprints anteriores.
+
+También se han corregido errores relacionados con los perfiles, el buscador, las valoraciones y las reseñas.
+
+Las incidencias identificadas durante el desarrollo se han ido resolviendo mediante pruebas y correcciones.
 
 ## Conclusión
 
-El Sprint 4 ha supuesto un avance importante en el desarrollo de Shelfie, tanto por las funcionalidades implementadas como por la complejidad de las tareas realizadas.
+El Sprint 4 ha supuesto un avance considerable en el desarrollo de Shelfie, completando las historias de usuario planificadas y ampliando el catálogo, las funcionalidades sociales, los perfiles, las estadísticas, las recomendaciones y la experiencia de usuario.
 
-Una de las principales dificultades ha sido la integración de las APIs externas, debido a la gran cantidad de información que necesitábamos obtener y adaptar a nuestra aplicación. Además, ha sido necesario modificar diferentes funcionalidades para garantizar que las obras externas pudieran enlazarse correctamente con sus fichas desde cualquier apartado de la web, como los perfiles, las listas, los favoritos, el buscador y las recomendaciones.
+Uno de los mayores retos del sprint ha sido la integración de las APIs externas, debido a la gran cantidad de información que necesitábamos obtener y adaptar, así como a la necesidad de modificar las funcionalidades existentes para garantizar que las obras externas pudieran enlazarse correctamente con sus fichas desde cualquier apartado de la aplicación.
 
-Como principal aprendizaje, destacamos la importancia de la coordinación del equipo, las pruebas continuas y la planificación de las integraciones entre funcionalidades, especialmente cuando se trabaja con servicios externos que afectan a gran parte de la aplicación.
+Además, se han completado las historias H2.4 y H3.3, que inicialmente solo estaba previsto dejar avanzadas, y se han recuperado las funcionalidades y mejoras técnicas que quedaron pendientes durante el Sprint 3.
+
+A pesar de la complejidad de las tareas realizadas, se han alcanzado los objetivos establecidos en la planificación del sprint, dejando Shelfie prácticamente terminada.
+
+De cara al Sprint 5, el trabajo se centrará principalmente en la revisión general de la aplicación, las pruebas de integración, la corrección de posibles errores, las últimas mejoras visuales y la preparación de la entrega definitiva.
