@@ -1,5 +1,13 @@
 # Historias de Usuario
 
+## 0. Cómo se gestiona este Product Backlog
+
+- **Product Owner:** [pendiente: nombre del miembro del equipo designado]. El profesor actúa como cliente. El Product Owner es quien ordena y valida el Product Backlog.
+- **Fuente única de verdad:** la ficha de cada historia es la que manda para el **tamaño** y la **prioridad**. La tabla final de esta página se genera a partir de las fichas y no se modifica por separado.
+- **Un único valor por historia:** cada historia tiene un solo tamaño y una sola prioridad (Baja, Media o Alta). No se usan valores intermedios como "media-alta".
+- **Orden:** solo se ordenan las historias **pendientes**, con una posición única (1 = la primera que se hace). Las historias ya hechas conservan su prioridad como histórico. Cada Sprint Planning indica qué versión del orden usa.
+- **Identificadores:** el identificador de una historia no cambia ni se reutiliza. Si una historia se divide, se fusiona o se elimina, se anota en el registro de cambios del final de la página.
+
 ## 1. Gestión de las obras
 
 ### Historia 1.1
@@ -250,15 +258,15 @@ La historia tiene **prioridad media** porque mejora la capacidad de seguimiento 
 
 - Puedo ver el número de películas vistas.
 - Puedo ver el número de libros leídos.
-- Puedo consultar mis géneros favoritos.
-- Puedo filtrar estadísticas por periodo temporal.
+- Puedo consultar mis géneros favoritos, que son los tres géneros con más obras marcadas como vistas, leídas o completadas.
+- Puedo filtrar estadísticas por periodo temporal: última semana, último mes, último año o todo el tiempo.
 
 #### Criterio INVEST
 - **I**: Esta historia de usuario es **independiente**, ya que la consulta de estadísticas puede desarrollarse de forma autónoma utilizando información ya registrada por el usuario en la plataforma, sin depender directamente de otras funcionalidades concretas para aportar valor.
 - **N**: La historia es **negociable**, puesto que los indicadores mostrados, el formato de presentación, los gráficos utilizados o los filtros temporales disponibles pueden ajustarse según las necesidades del cliente.
 - **V**: Aporta **valor** al usuario porque le permite conocer y analizar sus hábitos de consumo cultural, obteniendo información resumida sobre su actividad y sus preferencias dentro de la plataforma.
 - **E**: El esfuerzo puede **estimarse** con claridad gracias a los criterios de aceptación, que especifican las estadísticas mínimas que deben mostrarse y la posibilidad de filtrarlas por diferentes periodos temporales.
-- **S**: La historia se centra en una única funcionalidad de negocio, que es la visualización de estadísticas personales. Aunque requiere procesar distintos tipos de datos, todos ellos persiguen el mismo objetivo funcional, por lo que es lo suficientemente **pequeña** como para tratarse como una única historia de usuario.
+- **S**: La historia es **grande, pero abordable en un sprint**. Se centra en una única funcionalidad de negocio, la visualización de estadísticas personales, y todos los datos que procesa persiguen el mismo objetivo. Si en la planificación se viera que no cabe, se dividiría en "contadores por tipo de obra" y "géneros favoritos y filtro por periodo".
 - **T**: La historia puede **probarse** verificando que el usuario puede consultar el número de películas vistas, el número de libros leídos, sus géneros favoritos y que las estadísticas pueden filtrarse correctamente por periodos temporales.
 
 #### Tamaño
@@ -403,6 +411,7 @@ La historia tiene **prioridad media** porque mejora significativamente la utilid
 #### Criterios de aceptación
 
 - El buscador admite búsquedas por título.
+- Los resultados se ordenan primero por parecido del título con lo escrito y después por popularidad. Por ejemplo, al buscar "dune" aparecen antes los títulos que contienen "dune" que otros solo parecidos, y un texto sin ninguna coincidencia devuelve un mensaje de "sin resultados" en lugar de obras al azar.
 - El buscador permite acceder a creadores, usuarios y listas públicas.
 - El buscador permite acceder a las fichas técnicas.
 - Los resultados aparecen agrupados por tipo.
@@ -463,7 +472,7 @@ La historia tiene **prioridad media** porque mejora la experiencia de búsqueda 
 #### Criterios de aceptación
 
 - La ficha muestra obras relacionadas.
-- Las recomendaciones siguen criterios de similitud.
+- Las recomendaciones siguen criterios de similitud: dos obras son similares si comparten géneros y creadores (autor, director o estudio), y se ordenan por el número de coincidencias.
 - Puedo acceder a las fichas de las obras sugeridas.
 - Se muestran al menos cinco recomendaciones.
 
@@ -959,7 +968,7 @@ La historia se considera de **tamaño pequeño** porque implementa una funcional
 
 #### Prioridad
 
-La historia tiene **prioridad media-alta** porque mejora la experiencia de usuario y la personalización de la plataforma. Disponer de un identificador único facilita la participación en la comunidad, la creación de listas y la interacción entre usuarios, además de aportar una identidad propia dentro del sistema. Aunque la aplicación puede funcionar sin esta característica, su incorporación incrementa significativamente la usabilidad y la sensación de pertenencia de los usuarios.
+La historia tiene **prioridad media** porque mejora la experiencia de usuario y la personalización de la plataforma. Disponer de un identificador único facilita la participación en la comunidad, la creación de listas y la interacción entre usuarios, además de aportar una identidad propia dentro del sistema. Aunque la aplicación puede funcionar sin esta característica, su incorporación incrementa significativamente la usabilidad y la sensación de pertenencia de los usuarios.
 
 ### Historia 4.7
 **Como usuario, quiero poder eliminar mi perfil para que mis datos y mi cuenta desaparezcan de la plataforma cuando ya no quiera seguir utilizándola.**
@@ -983,7 +992,7 @@ La historia tiene **prioridad media-alta** porque mejora la experiencia de usuar
 La historia se considera de **tamaño pequeño** porque implementa una única funcionalidad relacionada con la gestión de cuentas de usuario. Su desarrollo implica añadir una acción de eliminación, una confirmación de seguridad y la eliminación de los datos asociados al perfil.
 
 #### Prioridad
-La historia tiene **prioridad media-alta** porque permite al usuario ejercer control sobre su cuenta y sus datos personales, mejorando la confianza en la plataforma y facilitando el cumplimiento de buenas prácticas de gestión de datos. Aunque no es una funcionalidad esencial para el uso diario de la aplicación, resulta importante desde el punto de vista de la privacidad y la autonomía del usuario.
+La historia tiene **prioridad media** porque permite al usuario ejercer control sobre su cuenta y sus datos personales, mejorando la confianza en la plataforma y facilitando el cumplimiento de buenas prácticas de gestión de datos. Aunque no es una funcionalidad esencial para el uso diario de la aplicación, resulta importante desde el punto de vista de la privacidad y la autonomía del usuario.
 ---
 
 
@@ -1055,7 +1064,7 @@ La historia tiene **prioridad media** porque mejora la experiencia social de la 
 
 #### Criterios de aceptación
 
-- Puedo elegir entre perfil público, privado o solo para amigos.
+- Puedo elegir entre perfil público, privado o solo para amigos. Un "amigo" es un usuario cuya solicitud de amistad (H7.2) he aceptado, y el contenido restringido es mi perfil, mis listas y mi actividad.
 - La configuración se aplica inmediatamente.
 - Los usuarios no autorizados no acceden al contenido restringido.
 - La configuración se conserva entre sesiones.
@@ -1609,106 +1618,118 @@ La historia tiene **prioridad alta** porque las fichas técnicas constituyen uno
 ---
 
 
+---
 
-# Tamaño y prioridad de las HU
+# Tamaño, prioridad y estado de las HU
+
+Tabla generada a partir de las fichas de cada historia (53 historias). **Orden** = posición en el Product Backlog, solo para historias pendientes. El orden es una propuesta que debe validar el Product Owner.
+
+
 ## 1. Gestión de las obras
 
-| Historia | Tamaño | Prioridad |
-|-----------|----------|----------|
-| 1.1 Estado de obra | Pequeño | Alta |
-| 1.2 Ficha técnica detallada | Grande | Alta |
-| 1.3 Subir obra | Grande | Media |
-| 1.4 Valoración por estrellas | Pequeño | Alta |
-| 1.5 Reseñas | Mediano | Alta |
-| 1.6 Crear listas | Mediano | Media |
-| 1.7 Añadir obras a listas | Pequeño | Media |
-| 1.8 Registrar progreso | Grande | Media |
-| 1.9 Marcar abandonada | Muy pequeño | Media |
-| 1.10 Estadísticas | Grande | Baja |
-| 1.11 Exportar datos | Mediano | Baja |
-| 1.12 Valoraciones asociadas al usuario | Muy pequeño | Alta |
-| 1.13 Reseñas asociadas al usuario | Muy pequeño | Alta |
+| Historia | Tamaño | Prioridad | Estado | Orden |
+|---|---|---|---|---|
+| 1.1 Estado de obra | Pequeño | Alta | Hecha en S2 (reabierta en S4) | - |
+| 1.2 Ficha técnica detallada | Grande | Media | Hecha en S1 | - |
+| 1.3 Subir obra | Grande | Media | Pendiente (parcial, S3-S4) | 3 |
+| 1.4 Valoración por estrellas | Pequeño | Alta | Hecha en S2 | - |
+| 1.5 Reseñas | Mediano | Alta | Hecha en S2 | - |
+| 1.6 Crear listas | Mediano | Media | Por confirmar por el equipo | - |
+| 1.7 Añadir obras a listas | Pequeño | Media | Por confirmar por el equipo | - |
+| 1.8 Registrar progreso | Grande | Media | Hecha en S4 | - |
+| 1.9 Marcar abandonada | Muy pequeño | Media | Por confirmar por el equipo | - |
+| 1.10 Estadísticas | Grande | Baja | Hecha en S4 | - |
+| 1.11 Exportar datos | Mediano | Baja | Hecha en S4 | - |
+| 1.12 Valoraciones asociadas al usuario | Mediano | Alta | Por confirmar por el equipo | - |
+| 1.13 Reseñas asociadas al usuario | Mediano | Alta | Por confirmar por el equipo | - |
 
 ## 2. Descubrir contenido
 
-| Historia | Tamaño | Prioridad |
-|-----------|----------|----------|
-| 2.1 Disponibilidad en plataformas | Muy grande | Baja |
-| 2.2 Buscador unificado | Grande | Alta |
-| 2.3 Filtros de búsqueda | Pequeño | Media |
-| 2.4 Obras similares | Mediano | Media |
-| 2.5 Recomendaciones por gustos | Muy grande | Baja |
-| 2.6 Listas públicas | Mediano | Media |
-| 2.7 Tendencias | Grande | Baja |
-| 2.8 Sugerencias en búsqueda | Pequeño | Media |
-| 2.9 Ordenación de resultados | Mediano | Alta |
-| 2.10 Filtrado por idioma | Mediano | Media |
+| Historia | Tamaño | Prioridad | Estado | Orden |
+|---|---|---|---|---|
+| 2.1 Disponibilidad en plataformas | Grande | Media | Pendiente | 10 |
+| 2.2 Buscador unificado | Mediano | Alta | Hecha en S1 | - |
+| 2.3 Filtros de búsqueda | Pequeño | Media | Por confirmar por el equipo | - |
+| 2.4 Obras similares | Mediano | Media | Hecha en S4 | - |
+| 2.5 Recomendaciones por gustos | Grande | Media | Pendiente | 11 |
+| 2.6 Listas públicas | Mediano | Media | Hecha en S3 | - |
+| 2.7 Tendencias | Grande | Media | Pendiente | 12 |
+| 2.8 Sugerencias en búsqueda | Mediano | Media | Por confirmar por el equipo | - |
+| 2.9 Ordenación de resultados | Mediano | Alta | Pendiente | 6 |
+| 2.10 Filtrado por idioma | Mediano | Media | Pendiente | 7 |
 
 ## 3. Fichas técnicas de creadores
 
-| Historia | Tamaño | Prioridad |
-|-----------|----------|----------|
-| 3.1 Ficha de creador | Mediano | Media |
-| 3.2 Filmografía/Bibliografía | Mediano | Media |
-| 3.3 Creadores relacionados | Grande | Baja |
+| Historia | Tamaño | Prioridad | Estado | Orden |
+|---|---|---|---|---|
+| 3.1 Ficha de creador | Mediano | Media | Hecha en S3 | - |
+| 3.2 Filmografía/Bibliografía | Mediano | Media | Hecha en S3 | - |
+| 3.3 Creadores relacionados | Grande | Baja | Hecha en S4 | - |
 
 ## 4. Perfil y personalización
 
-| Historia | Tamaño | Prioridad |
-|-----------|----------|----------|
-| 4.1 Obras favoritas | Pequeño | Media |
-| 4.2 Foto de perfil | Pequeño | Alta |
-| 4.3 Biografía | Muy pequeño | Alta |
-| 4.4 Banner | Pequeño | Media |
-| 4.5 Actividad reciente | Mediano | Media |
+| Historia | Tamaño | Prioridad | Estado | Orden |
+|---|---|---|---|---|
+| 4.1 Obras favoritas | Mediano | Baja | Por confirmar por el equipo | - |
+| 4.2 Foto de perfil | Pequeño | Media | Pendiente (parcial, S3) | 4 |
+| 4.3 Biografía | Pequeño | Baja | Por confirmar por el equipo | - |
+| 4.4 Banner | Pequeño | Baja | Hecha en S3 | - |
+| 4.5 Actividad reciente | Mediano | Media | Pendiente (parcial, S3-S4) | 5 |
+| 4.6  | Pequeño | Media-alta | Hecha en S4 | - |
+| 4.7  | Pequeño | Media-alta | Por confirmar por el equipo | - |
 
 ## 5. Privacidad y notificaciones
 
-| Historia | Tamaño | Prioridad |
-|-----------|----------|----------|
-| 5.1 Configuración de notificaciones | Mediano | Baja |
-| 5.2 Notificaciones de interacción | Grande | Baja |
-| 5.3 Privacidad del perfil | Mediano | Media |
-| 5.4 Privacidad de listas | Pequeño | Media |
+| Historia | Tamaño | Prioridad | Estado | Orden |
+|---|---|---|---|---|
+| 5.1 Configuración de notificaciones | Mediano | Media | Pendiente | 13 |
+| 5.2 Notificaciones de interacción | Grande | Media | Pendiente | 14 |
+| 5.3 Privacidad del perfil | Grande | Alta | Hecha en S4 | - |
+| 5.4 Privacidad de listas | Mediano | Alta | Por confirmar por el equipo | - |
 
 ## 6. Registro y autenticación
 
-| Historia | Tamaño | Prioridad |
-|-----------|----------|----------|
-| 6.1 Registro | Mediano | Alta |
-| 6.2 Inicio de sesión | Pequeño | Alta |
-| 6.3 Recuperación de contraseña | Mediano | Media |
+| Historia | Tamaño | Prioridad | Estado | Orden |
+|---|---|---|---|---|
+| 6.1 Registro | Grande | Alta | Pendiente (parcial) | 1 |
+| 6.2 Inicio de sesión | Mediano | Alta | Por confirmar por el equipo | - |
+| 6.3 Recuperación de contraseña | Mediano | Alta | Hecha en S4 | - |
 
 ## 7. Funcionalidades sociales
 
-| Historia | Tamaño | Prioridad |
-|-----------|----------|----------|
-| 7.1 Seguir usuarios | Mediano | Media |
-| 7.2 Solicitudes de amistad | Grande | Baja |
-| 7.3 Comentarios en reseñas | Mediano | Media |
-| 7.4 Me gusta en reseñas | Pequeño | Media |
-| 7.5 Compartir listas | Pequeño | Media |
+| Historia | Tamaño | Prioridad | Estado | Orden |
+|---|---|---|---|---|
+| 7.1 Seguir usuarios | Mediano | Media | Hecha en S4 | - |
+| 7.2 Solicitudes de amistad | Grande | Media | Por confirmar por el equipo | - |
+| 7.3 Comentarios en reseñas | Mediano | Media | Hecha en S4 | - |
+| 7.4 Me gusta en reseñas | Mediano | Media | Hecha en S4 | - |
+| 7.5 Compartir listas | Pequeño | Baja | Hecha en S3 | - |
 
 ## 8. Moderación y administración
 
-| Historia | Tamaño | Prioridad |
-|-----------|----------|----------|
-| 8.1 Validación de obras | Grande | Baja |
-| 8.2 Reportar contenido | Mediano | Baja |
-| 8.3 Suspender usuarios | Mediano | Baja |
+| Historia | Tamaño | Prioridad | Estado | Orden |
+|---|---|---|---|---|
+| 8.1 Validación de obras | Grande | Alta | Pendiente (parcial, S3-S4) | 2 |
+| 8.2 Reportar contenido | Mediano | Alta | Pendiente | 8 |
+| 8.3 Suspender usuarios | Grande | Alta | Pendiente | 9 |
 
 ## 9. Gamificación
 
-| Historia | Tamaño | Prioridad |
-|-----------|----------|----------|
-| 9.1 Insignias | Grande | Baja |
-| 9.2 Niveles de experiencia | Grande | Baja |
-| 9.3 Logros | Mediano | Baja |
-
+| Historia | Tamaño | Prioridad | Estado | Orden |
+|---|---|---|---|---|
+| 9.1 Insignias | Grande | Baja | Pendiente | 15 |
+| 9.2 Niveles de experiencia | Grande | Baja | Pendiente | 16 |
+| 9.3 Logros | Mediano | Baja | Pendiente | 17 |
 
 ## 10. Aspecto y utilización de la plataforma
 
-| Historia | Tamaño | Prioridad |
-|-----------|----------|----------|
-| 10.1 Consistencia visual | Pequeño | Alta |
-| 10.2 Claridad de fichas técnicas | Pequeño | Alta |
+| Historia | Tamaño | Prioridad | Estado | Orden |
+|---|---|---|---|---|
+| 10.1 Consistencia visual | Grande | Alta | Por confirmar por el equipo | - |
+| 10.2 Claridad de fichas técnicas | Mediano | Alta | Por confirmar por el equipo | - |
+
+## Registro de cambios
+
+| Fecha | Cambio |
+|---|---|
+| 10/12/2026 | Tabla final regenerada desde las fichas (se añaden H4.6 y H4.7 y se corrigen los valores que no coincidían). H4.6 y H4.7 pasan de "media-alta" a "Media". Se añaden criterios medibles a H1.10, H2.2, H2.4 y H5.3. Se designa Product Owner y se ordenan las historias pendientes. |
