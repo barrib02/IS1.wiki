@@ -1,4 +1,4 @@
-> **Cómo leer esta página.** Cada entrada indica el sprint al que pertenece cuando está confirmado. Los días **10, 11 y 12/11/2026: sin actividad** (no se trabajó esos días, por eso no hay daily). Las entradas anteriores al 07/11 no llevan sprint porque las fechas exactas de los Sprints 1 y 2 no se registraron: [pendiente: añadir el sprint].
+> **Cómo leer esta página.** Cada entrada indica el sprint al que pertenece. Los días **10, 11 y 12/11/2026: sin actividad** (no se trabajó esos días, por eso no hay daily). Entre el 29/10 y el 06/11 no hubo daily registrado.
 
 # 08/12/2026 (Sprint 5)
 
@@ -331,7 +331,7 @@
 2. Continuar con el desarrollo del sprint 3. 
 
 
-# 28/10/2026
+# 28/10/2026 (Sprint 2)
 
 ## ¿Qué hemos hecho?
 
@@ -342,7 +342,7 @@
 ## ¿Qué vamos a hacer?
 1. Vamos a añadir un enlace a "Mi perfil" en la navegación (`search.html` y `work.html`).
 
-# 27/10/2026
+# 27/10/2026 (Sprint 2)
 
 ## ¿Qué hemos hecho?
 
@@ -357,7 +357,7 @@
 2. Vamos a integrar el estado de cada obra en las listas y la actividad (valoraciones y reseñas).
 3. Vamos a realizar más pruebas de integración para verificar que todo funcione correctamente con la base de datos.
 
-# 26/10/2026
+# 26/10/2026 (Sprint 2)
 
 ## ¿Qué hemos hecho?
 - Revisar la implementación actual del buscador y la estructura del backend relacionada con las obras.
@@ -374,7 +374,7 @@
 - Realizar pruebas funcionales del autocompletado.
 - Integrar los cambios y subirlos al repositorio.
 
-# 25/10/2026
+# 25/10/2026 (Sprint 2)
 ## ¿Qué hemos hecho?
 - Hemos implementado el registro de nuevos usuarios en Shelfie.
 - Hemos configurado el almacenamiento de las cuentas en la base de datos común.
@@ -398,7 +398,7 @@
 - Realizar pruebas del registro y del inicio de sesión en otros equipos.
 - Continuar con las siguientes historias de usuario.
 
-# 23/10/2026
+# 23/10/2026 (Sprint 2)
 ## ¿Qué hemos hecho?
 1. Hemos configurado una base de datos PostgreSQL compartida en Neon para el proyecto.
 2. Hemos conectado correctamente el proyecto de Spring Boot en Eclipse con la base de datos de Neon mediante JDBC.
@@ -412,7 +412,7 @@
 3.Comprobar que todos los integrantes pueden acceder correctamente a las mismas tablas y datos.
 4.Realizar pruebas de inserción, modificación y consulta de datos desde diferentes ordenadores para verificar que la base de datos funciona de forma compartida.
 
-# 18/10/2026
+# 18/10/2026 (Sprint 1)
 
 ## ¿Qué hemos hecho?
 1. Hemos modificado ObraService para adecuarlo a los cambios hechos en el código.
@@ -423,7 +423,7 @@
 1. Vamos a ampliar la información visible de cada obra.
 2. Vamos a conectar conn PostgreSQL para que los datos se mantengan al cerrar la aplicación.
 
-# 17/10/2026
+# 17/10/2026 (Sprint 1)
 ## ¿Qué hemos hecho?
 1. Hemos instalado y configurado PostgreSQL para el proyecto, creando la base de datos goodreadsplus y conectándola correctamente con Spring Boot.
 2. Hemos creado el modelo de datos de las obras mediante la entidad Obra, además de los enumerados TipoObra y los géneros de las obras.
@@ -445,7 +445,7 @@
 4. Vamos a terminar la integración entre buscador, fichas técnicas y resto de funcionalidades de la plataforma.
 5. Vamos a realizar más pruebas de integración para validar el funcionamiento conjunto de la base de datos, backend y frontend.
 
-# 14/10/2026
+# 14/10/2026 (Sprint 1)
 ## ¿Qué hemos hecho?
 1. Hemos desarrollado las funcionalidades de valoraciones por estrellas (H1.4) y reseñas (H1.5).
 2. Hemos creado las entidades Valoracion y Reseña y sus correspondientes repositorios, servicios y controladores.
@@ -462,7 +462,7 @@
 2. Realizar pruebas adicionales para detectar posibles errores.
 3. Corregir las incidencias que puedan aparecer durante la integración.
 
-# 07/10/2026
+# 07/10/2026 (Sprint 1)
 ## ¿Qué hemos hecho?
 1. Hemos creado los paquetes sobre los que trabajaremos durante todo el proyecto.
 2. Hemos creado una clase para el dto.
@@ -473,7 +473,7 @@
 2. Conectarlo al postgre.
 3. Crear las tablas y guardar los datos.
 
-# 06/10/2026
+# 06/10/2026 (Sprint 1)
 ## ¿Qué hemos hecho?
 1. Hemos presentado el proyecto en clase y hemos recibido el feedback del profesor. 
 2. Hemos creado nuevas historias de usuario para que el proyecto no se quede tan pequeño.
