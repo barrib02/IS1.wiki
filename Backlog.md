@@ -2,7 +2,7 @@
 
 ## 0. Cómo se gestiona este Product Backlog
 
-- **Product Owner:** Álvaro Mota. El profesor actúa como cliente. El Product Owner es quien ordena y valida el Product Backlog.
+- **Product Owner:** [pendiente: nombre del miembro del equipo designado]. El profesor actúa como cliente. El Product Owner es quien ordena y valida el Product Backlog.
 - **Fuente única de verdad:** la ficha de cada historia es la que manda para el **tamaño** y la **prioridad**. La tabla final de esta página se genera a partir de las fichas y no se modifica por separado.
 - **Un único valor por historia:** cada historia tiene un solo tamaño y una sola prioridad (Baja, Media o Alta). No se usan valores intermedios como "media-alta".
 - **Orden:** solo se ordenan las historias **pendientes**, con una posición única (1 = la primera que se hace). Las historias ya hechas conservan su prioridad como histórico. Cada Sprint Planning indica qué versión del orden usa.
@@ -1461,6 +1461,37 @@ La historia tiene **prioridad alta** porque proporciona una herramienta fundamen
 ---
 
 
+### Historia 8.4
+
+**Como moderador, quiero nombrar y retirar moderadores para gestionar el equipo de moderación de la plataforma.**
+
+#### Criterios de aceptación
+
+- Puedo buscar usuarios por su nombre.
+- Puedo darle el rol de moderador a otro usuario.
+- Puedo quitar el rol de moderador a otro moderador.
+- Solo los moderadores pueden realizar estas acciones.
+- No puedo quitarme a mí mismo el rol de moderador.
+
+#### Criterio INVEST
+
+- **I**: Depende de la autenticación y de los roles de usuario, que ya existen. La gestión de moderadores puede desarrollarse de forma **independiente** del resto de la moderación (validación de obras, reportes y sanciones) y aporta valor por sí sola. Se separa de H8.1 porque era la parte que quedaba pendiente de esa historia.
+- **N**: Es **negociable**: la interfaz de búsqueda, el número máximo de resultados o los mensajes mostrados pueden ajustarse según las necesidades del cliente, siempre que se mantengan los permisos y las restricciones indicadas.
+- **V**: Aporta **valor** a los moderadores porque les permite repartir la carga de moderación y renovar el equipo sin tocar la base de datos a mano, y a la plataforma porque mantiene el control de quién puede moderar.
+- **E**: Se puede **estimar** con claridad a partir de los criterios: una búsqueda de usuarios, dos operaciones (dar y quitar rol), la comprobación de permisos y una pantalla para el moderador.
+- **S**: Se centra en una única funcionalidad de negocio, la gestión del rol de moderador, por lo que es lo bastante **pequeña** como para abordarse como una sola historia.
+- **T**: Se puede **probar** comprobando que un moderador encuentra usuarios por nombre (con al menos 2 letras), que puede nombrar y retirar moderadores, que un usuario sin rol de moderador recibe un error de permisos, que no puede quitarse el rol a sí mismo y que un usuario inexistente da un error de "no encontrado".
+
+#### Tamaño
+
+La historia se considera de **tamaño mediano** porque requiere una búsqueda de usuarios, dos operaciones sobre el rol, la comprobación de permisos en el servidor y una pantalla propia, pero sin integraciones complejas con otras funcionalidades.
+
+#### Prioridad
+
+La historia tiene **prioridad media** porque completa la moderación (permite que haya más de una persona moderando) pero no es imprescindible para el funcionamiento principal de la plataforma, que ya puede moderarse con los moderadores existentes.
+
+---
+
 ## 9. Gamificación
 
 ### Historia 9.1
@@ -1622,7 +1653,7 @@ La historia tiene **prioridad alta** porque las fichas técnicas constituyen uno
 
 # Tamaño, prioridad y estado de las HU
 
-Tabla generada a partir de las fichas de cada historia (53 historias). **Orden** = posición en el Product Backlog, solo para historias pendientes. "Hecha (implementada en el código)" indica que la funcionalidad existe en el repositorio aunque no conste el sprint en las reviews. El orden lo ha definido el Product Owner.
+Tabla generada a partir de las fichas de cada historia (54 historias). **Orden** = posición en el Product Backlog, solo para historias pendientes. El orden es una propuesta que debe validar el Product Owner.
 
 
 ## 1. Gestión de las obras
@@ -1634,14 +1665,14 @@ Tabla generada a partir de las fichas de cada historia (53 historias). **Orden**
 | 1.3 Subir obra | Grande | Media | Pendiente (parcial, S3-S4) | 3 |
 | 1.4 Valoración por estrellas | Pequeño | Alta | Hecha en S2 | - |
 | 1.5 Reseñas | Mediano | Alta | Hecha en S2 | - |
-| 1.6 Crear listas | Mediano | Media | Hecha en S2 | - |
-| 1.7 Añadir obras a listas | Pequeño | Media | Hecha en S2 | - |
+| 1.6 Crear listas | Mediano | Media | Por confirmar por el equipo | - |
+| 1.7 Añadir obras a listas | Pequeño | Media | Por confirmar por el equipo | - |
 | 1.8 Registrar progreso | Grande | Media | Hecha en S4 | - |
-| 1.9 Marcar abandonada | Muy pequeño | Media | Hecha en S4 | - |
+| 1.9 Marcar abandonada | Muy pequeño | Media | Por confirmar por el equipo | - |
 | 1.10 Estadísticas | Grande | Baja | Hecha en S4 | - |
 | 1.11 Exportar datos | Mediano | Baja | Hecha en S4 | - |
-| 1.12 Valoraciones asociadas al usuario | Mediano | Alta | Hecha en S2 | - |
-| 1.13 Reseñas asociadas al usuario | Mediano | Alta | Hecha en S2 | - |
+| 1.12 Valoraciones asociadas al usuario | Mediano | Alta | Por confirmar por el equipo | - |
+| 1.13 Reseñas asociadas al usuario | Mediano | Alta | Por confirmar por el equipo | - |
 
 ## 2. Descubrir contenido
 
@@ -1649,12 +1680,12 @@ Tabla generada a partir de las fichas de cada historia (53 historias). **Orden**
 |---|---|---|---|---|
 | 2.1 Disponibilidad en plataformas | Grande | Media | Pendiente | 10 |
 | 2.2 Buscador unificado | Mediano | Alta | Hecha en S1 | - |
-| 2.3 Filtros de búsqueda | Pequeño | Media | Hecha en S2 | - |
+| 2.3 Filtros de búsqueda | Pequeño | Media | Por confirmar por el equipo | - |
 | 2.4 Obras similares | Mediano | Media | Hecha en S4 | - |
 | 2.5 Recomendaciones por gustos | Grande | Media | Pendiente | 11 |
 | 2.6 Listas públicas | Mediano | Media | Hecha en S3 | - |
 | 2.7 Tendencias | Grande | Media | Pendiente | 12 |
-| 2.8 Sugerencias en búsqueda | Mediano | Media | Hecha en S2 (corregida en S4) | - |
+| 2.8 Sugerencias en búsqueda | Mediano | Media | Por confirmar por el equipo | - |
 | 2.9 Ordenación de resultados | Mediano | Alta | Pendiente | 6 |
 | 2.10 Filtrado por idioma | Mediano | Media | Pendiente | 7 |
 
@@ -1670,13 +1701,13 @@ Tabla generada a partir de las fichas de cada historia (53 historias). **Orden**
 
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
-| 4.1 Obras favoritas | Mediano | Baja | Hecha en S2 | - |
+| 4.1 Obras favoritas | Mediano | Baja | Por confirmar por el equipo | - |
 | 4.2 Foto de perfil | Pequeño | Media | Pendiente (parcial, S3) | 4 |
-| 4.3 Biografía | Pequeño | Baja | Hecha en S3 | - |
+| 4.3 Biografía | Pequeño | Baja | Por confirmar por el equipo | - |
 | 4.4 Banner | Pequeño | Baja | Hecha en S3 | - |
 | 4.5 Actividad reciente | Mediano | Media | Pendiente (parcial, S3-S4) | 5 |
-| 4.6 Nombre de usuario | Pequeño | Media | Hecha en S4 | - |
-| 4.7 Eliminar perfil | Pequeño | Media | Hecha (implementada en el código) | - |
+| 4.6  | Pequeño | Media-alta | Hecha en S4 | - |
+| 4.7  | Pequeño | Media-alta | Por confirmar por el equipo | - |
 
 ## 5. Privacidad y notificaciones
 
@@ -1685,14 +1716,14 @@ Tabla generada a partir de las fichas de cada historia (53 historias). **Orden**
 | 5.1 Configuración de notificaciones | Mediano | Media | Pendiente | 13 |
 | 5.2 Notificaciones de interacción | Grande | Media | Pendiente | 14 |
 | 5.3 Privacidad del perfil | Grande | Alta | Hecha en S4 | - |
-| 5.4 Privacidad de listas | Mediano | Alta | Hecha (implementada en el código) | - |
+| 5.4 Privacidad de listas | Mediano | Alta | Por confirmar por el equipo | - |
 
 ## 6. Registro y autenticación
 
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
 | 6.1 Registro | Grande | Alta | Pendiente (parcial) | 1 |
-| 6.2 Inicio de sesión | Mediano | Alta | Hecha en S2 | - |
+| 6.2 Inicio de sesión | Mediano | Alta | Por confirmar por el equipo | - |
 | 6.3 Recuperación de contraseña | Mediano | Alta | Hecha en S4 | - |
 
 ## 7. Funcionalidades sociales
@@ -1700,7 +1731,7 @@ Tabla generada a partir de las fichas de cada historia (53 historias). **Orden**
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
 | 7.1 Seguir usuarios | Mediano | Media | Hecha en S4 | - |
-| 7.2 Solicitudes de amistad | Grande | Media | Hecha en S5 | - |
+| 7.2 Solicitudes de amistad | Grande | Media | Por confirmar por el equipo | - |
 | 7.3 Comentarios en reseñas | Mediano | Media | Hecha en S4 | - |
 | 7.4 Me gusta en reseñas | Mediano | Media | Hecha en S4 | - |
 | 7.5 Compartir listas | Pequeño | Baja | Hecha en S3 | - |
@@ -1709,27 +1740,29 @@ Tabla generada a partir de las fichas de cada historia (53 historias). **Orden**
 
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
-| 8.1 Validación de obras | Grande | Alta | Pendiente (parcial, S3-S4) | 2 |
+| 8.1 Validación de obras | Grande | Alta | Hecha en S5 (la parte de nombrar moderadores pasa a H8.4) | - |
 | 8.2 Reportar contenido | Mediano | Alta | Pendiente | 8 |
 | 8.3 Suspender usuarios | Grande | Alta | Pendiente | 9 |
+| 8.4 Gestionar moderadores | Mediano | Media | Hecha en S5 | - |
 
 ## 9. Gamificación
 
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
-| 9.1 Insignias | Grande | Baja | Pendiente | 15 |
-| 9.2 Niveles de experiencia | Grande | Baja | Pendiente | 16 |
-| 9.3 Logros | Mediano | Baja | Pendiente | 17 |
+| 9.1 Insignias | Grande | Baja | Hecha en S5 | - |
+| 9.2 Niveles de experiencia | Grande | Baja | Hecha en S5 | - |
+| 9.3 Logros | Mediano | Baja | Hecha en S5 | - |
 
 ## 10. Aspecto y utilización de la plataforma
 
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
-| 10.1 Consistencia visual | Grande | Alta | Hecha (implementada en el código) | - |
-| 10.2 Claridad de fichas técnicas | Mediano | Alta | Hecha (implementada en el código) | - |
+| 10.1 Consistencia visual | Grande | Alta | Por confirmar por el equipo | - |
+| 10.2 Claridad de fichas técnicas | Mediano | Alta | Por confirmar por el equipo | - |
 
 ## Registro de cambios
 
 | Fecha | Cambio |
 |---|---|
 | 10/12/2026 | Tabla final regenerada desde las fichas (se añaden H4.6 y H4.7 y se corrigen los valores que no coincidían). H4.6 y H4.7 pasan de "media-alta" a "Media". Se añaden criterios medibles a H1.10, H2.2, H2.4 y H5.3. Se designa Product Owner y se ordenan las historias pendientes. |
+| 13/12/2026 | Se crea la historia H8.4 (Gestionar moderadores) a partir de la parte pendiente de H8.1 (nombrar moderadores), que pasa a considerarse hecha. Pasan a "Hecha en S5" H8.1, H8.4, H9.1, H9.2 y H9.3. La tabla pasa a tener 54 historias. |
