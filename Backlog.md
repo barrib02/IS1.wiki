@@ -444,7 +444,7 @@ La historia tiene **prioridad alta** porque constituye una funcionalidad fundame
 - Existen filtros para libros.
 - Existen filtros para películas.
 - Existen filtros para series.
-- Existen filtros para videojuegos y música.
+- Existen filtros para videojuegos.
 
 #### Criterio INVEST
 
