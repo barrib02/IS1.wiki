@@ -1,4 +1,21 @@
-> **Cómo leer esta página.** Cada entrada indica el sprint al que pertenece. Los días **10, 11 y 12/11/2026: sin actividad** (no se trabajó esos días, por eso no hay daily). Entre el 29/10 y el 06/11 no hubo daily registrado.
+> **Cómo leer esta página.** Cada entrada indica el sprint al que pertenece cuando está confirmado. Los días **10, 11 y 12/11/2026: sin actividad** (no se trabajó esos días, por eso no hay daily). Las entradas anteriores al 07/11 no llevan sprint porque las fechas exactas de los Sprints 1 y 2 no se registraron: [pendiente: añadir el sprint].
+
+# 13/12/2026 (Sprint 5)
+
+## ¿Qué hemos hecho?
+
+- Hemos revisado entre dos personas la parte de Iyán (H9.2 Niveles, H9.3 Logros y gestión de moderadores) tras subirla, porque no funcionaba.
+- Hemos corregido la carga del nivel y de los logros: el script de la página tenía un nombre distinto del que se pedía en el HTML, los estilos estaban mal colocados en el CSS y faltaba la página de gestión de moderadores.
+- Hemos corregido un error al abrir el perfil: dos peticiones simultáneas intentaban guardar los mismos puntos y la base de datos rechazaba el duplicado. Ahora la inserción la resuelve la propia base de datos.
+- Hemos detectado que la base de datos compartida mantenía una restricción antigua sobre los nombres de los logros y la hemos eliminado a mano.
+- Hemos separado lo que miden las insignias y los logros: las insignias premian los primeros pasos y los logros miden variedad, constancia, aportación y reconocimiento de otros usuarios.
+- Hemos creado la historia H8.4 (Gestionar moderadores) a partir de la parte pendiente de H8.1.
+- Hemos añadido pruebas de puntos, niveles, logros y gestión de moderadores (ahora hay 876 pruebas con un 80 % de cobertura).
+
+## ¿Qué vamos a hacer?
+
+- Preparar la revisión del sprint y la demo.
+- Terminar la documentación de las historias del sprint.
 
 # 08/12/2026 (Sprint 5)
 
@@ -331,7 +348,7 @@
 2. Continuar con el desarrollo del sprint 3. 
 
 
-# 28/10/2026 (Sprint 2)
+# 28/10/2026
 
 ## ¿Qué hemos hecho?
 
@@ -342,7 +359,7 @@
 ## ¿Qué vamos a hacer?
 1. Vamos a añadir un enlace a "Mi perfil" en la navegación (`search.html` y `work.html`).
 
-# 27/10/2026 (Sprint 2)
+# 27/10/2026
 
 ## ¿Qué hemos hecho?
 
@@ -357,7 +374,7 @@
 2. Vamos a integrar el estado de cada obra en las listas y la actividad (valoraciones y reseñas).
 3. Vamos a realizar más pruebas de integración para verificar que todo funcione correctamente con la base de datos.
 
-# 26/10/2026 (Sprint 2)
+# 26/10/2026
 
 ## ¿Qué hemos hecho?
 - Revisar la implementación actual del buscador y la estructura del backend relacionada con las obras.
@@ -374,7 +391,7 @@
 - Realizar pruebas funcionales del autocompletado.
 - Integrar los cambios y subirlos al repositorio.
 
-# 25/10/2026 (Sprint 2)
+# 25/10/2026
 ## ¿Qué hemos hecho?
 - Hemos implementado el registro de nuevos usuarios en Shelfie.
 - Hemos configurado el almacenamiento de las cuentas en la base de datos común.
@@ -398,7 +415,7 @@
 - Realizar pruebas del registro y del inicio de sesión en otros equipos.
 - Continuar con las siguientes historias de usuario.
 
-# 23/10/2026 (Sprint 2)
+# 23/10/2026
 ## ¿Qué hemos hecho?
 1. Hemos configurado una base de datos PostgreSQL compartida en Neon para el proyecto.
 2. Hemos conectado correctamente el proyecto de Spring Boot en Eclipse con la base de datos de Neon mediante JDBC.
@@ -412,7 +429,7 @@
 3.Comprobar que todos los integrantes pueden acceder correctamente a las mismas tablas y datos.
 4.Realizar pruebas de inserción, modificación y consulta de datos desde diferentes ordenadores para verificar que la base de datos funciona de forma compartida.
 
-# 18/10/2026 (Sprint 1)
+# 18/10/2026
 
 ## ¿Qué hemos hecho?
 1. Hemos modificado ObraService para adecuarlo a los cambios hechos en el código.
@@ -423,7 +440,7 @@
 1. Vamos a ampliar la información visible de cada obra.
 2. Vamos a conectar conn PostgreSQL para que los datos se mantengan al cerrar la aplicación.
 
-# 17/10/2026 (Sprint 1)
+# 17/10/2026
 ## ¿Qué hemos hecho?
 1. Hemos instalado y configurado PostgreSQL para el proyecto, creando la base de datos goodreadsplus y conectándola correctamente con Spring Boot.
 2. Hemos creado el modelo de datos de las obras mediante la entidad Obra, además de los enumerados TipoObra y los géneros de las obras.
@@ -445,7 +462,7 @@
 4. Vamos a terminar la integración entre buscador, fichas técnicas y resto de funcionalidades de la plataforma.
 5. Vamos a realizar más pruebas de integración para validar el funcionamiento conjunto de la base de datos, backend y frontend.
 
-# 14/10/2026 (Sprint 1)
+# 14/10/2026
 ## ¿Qué hemos hecho?
 1. Hemos desarrollado las funcionalidades de valoraciones por estrellas (H1.4) y reseñas (H1.5).
 2. Hemos creado las entidades Valoracion y Reseña y sus correspondientes repositorios, servicios y controladores.
@@ -462,7 +479,7 @@
 2. Realizar pruebas adicionales para detectar posibles errores.
 3. Corregir las incidencias que puedan aparecer durante la integración.
 
-# 07/10/2026 (Sprint 1)
+# 07/10/2026
 ## ¿Qué hemos hecho?
 1. Hemos creado los paquetes sobre los que trabajaremos durante todo el proyecto.
 2. Hemos creado una clase para el dto.
@@ -473,7 +490,7 @@
 2. Conectarlo al postgre.
 3. Crear las tablas y guardar los datos.
 
-# 06/10/2026 (Sprint 1)
+# 06/10/2026
 ## ¿Qué hemos hecho?
 1. Hemos presentado el proyecto en clase y hemos recibido el feedback del profesor. 
 2. Hemos creado nuevas historias de usuario para que el proyecto no se quede tan pequeño.
