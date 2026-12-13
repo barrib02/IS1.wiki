@@ -1,4 +1,4 @@
-> **Cómo leer esta página.** Cada entrada indica el sprint al que pertenece cuando está confirmado. Los días **10, 11 y 12/11/2026: sin actividad** (no se trabajó esos días, por eso no hay daily). Las entradas anteriores al 07/11 no llevan sprint porque las fechas exactas de los Sprints 1 y 2 no se registraron: [pendiente: añadir el sprint].
+> **Cómo leer esta página.** Cada entrada indica el sprint al que pertenece cuando está confirmado. Los días **10, 11 y 12/11/2026: sin actividad** (no se trabajó esos días, por eso no hay daily).
 
 # 13/12/2026 (Sprint 5)
 
