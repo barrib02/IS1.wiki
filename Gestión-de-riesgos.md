@@ -180,7 +180,13 @@ Los riesgos que más han afectado al proyecto son la sobrecarga de los sprints, 
  
 ## 6. Registro de cambios
  
-| Fecha | Cambio |
-|---|---|
-| 10/12/2026 | Se definen los niveles de la escala y la línea de corte, se añade la estrategia de cada riesgo, el seguimiento completo de R1, R4 y R7, responsables y fechas de revisión de los riesgos de gravedad 6, y se alinean R8 y R10 con los sprints. |
+Historial completo de este documento, reconstruido a partir de las versiones de la página.
+ 
+| Fecha | Autor/a | Cambio |
+|---|---|---|
+| 20/10/2026 | Alba Rodríguez | Primera versión: tabla de 10 riesgos (R1 a R10) con probabilidad, impacto, medidas preventivas y plan de contingencia. Escrita en el Sprint 2. |
+| 16/11/2026 | Álvaro Mota | **Reescritura completa tras los tres primeros sprints**, con la estructura de un plan de Reducción, Supervisión y Gestión del Riesgo (RSGR): introducción, priorización, plan por riesgo (reducción, supervisión, gestión), planificación temporal y resumen. Los riesgos se renombran en lenguaje más claro y se clasifican en riesgos «del proyecto» y «técnicos» (no se consideran los de negocio). Se añaden dos riesgos nuevos que habían aparecido en los sprints: **R11** (dependencias entre historias sin detectar) y **R12** (errores en permisos y privacidad). La gravedad pasa a calcularse como probabilidad × impacto (escala 1 a 3). Se actualizan las valoraciones con lo ocurrido: **suben** R1 (retrasos y sobrecarga), R5, R7 (miembro sin poder trabajar con normalidad), R8 y R10 y **baja** R3 (pérdida de código); R1, R4 y R7 quedan como críticos (gravedad 9). Se anota lo vivido en cada sprint (sobrecarga de los Sprints 1 a 3, fallos de la base de datos de los Sprints 1 y 3, el miembro sin portátil de los Sprints 2 y 3, criterios que faltaban en H1.3, H1.8 y H8.1) y los riesgos se ordenan de mayor a menor gravedad. |
+| 10/12/2026 | Álvaro Mota | Respuesta a las revisiones técnicas (RTF). Se definen los **niveles de la escala** de probabilidad e impacto y la **línea de corte** (qué riesgos reciben seguimiento completo y cuáles solo revisión en la retrospectiva). Se añade la **estrategia** de cada riesgo (evitar, controlar, asumir o transferir) y la nueva sección 3.0 de **seguimiento de los riesgos críticos** (R1, R4 y R7) con responsable, señal observable, umbral, fecha de revisión y estado. Se asignan **responsables y fecha de revisión** a los riesgos de gravedad 6 (R2, R5, R10 y R11) y se añaden señales de alarma a las medidas de supervisión. Se actualizan R8 (rendimiento: lo hecho en el Sprint 4, con menos consultas y resultados limitados a 50) y R10 (criterios que faltaban en H1.3 y H8.1) con lo ocurrido en el Sprint 4, y se reescriben las medidas de R3 para reflejar que el equipo trabaja sobre la rama principal. |
+| 13/12/2026 | Álvaro Mota | **Error:** el contenido de esta página se sustituyó por una copia del texto de la planificación del Sprint 5 al pegar el texto en la página equivocada. Durante tres días el documento de riesgos no estuvo disponible en la Wiki. |
+| 16/12/2026 | Iyán Díaz | Se restaura el documento de riesgos tal como estaba el 10/12/2026 y se completa este registro de cambios. |
  
