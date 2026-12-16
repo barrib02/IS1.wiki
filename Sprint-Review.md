@@ -628,3 +628,108 @@ Además, se han completado las historias H2.4 y H3.3, que inicialmente solo esta
 A pesar de la complejidad de las tareas realizadas, se han alcanzado los objetivos establecidos en la planificación del sprint, dejando Shelfie prácticamente terminada.
 
 De cara al Sprint 5, el trabajo se centrará principalmente en la revisión general de la aplicación, las pruebas de integración, la corrección de posibles errores, las últimas mejoras visuales y la preparación de la entrega definitiva.
+
+# Sprint 5
+
+| Historia | Planificada | Resultado |
+|---|---|---|
+| H1.3 Subir obra | Sí | Completada (foto de portada y nueva revisión si el autor cambia la foto) |
+| H4.2 Foto de perfil | Sí | Completada (foto por defecto) |
+| H4.5 Actividad reciente | Sí | Completada (pestañas) |
+| H6.1 Registro | Sí | Completada (si falla el correo de verificación, la cuenta no se guarda) |
+| H8.1 Moderación de obras | Sí | Completada (el nombramiento de moderadores pasa a la H8.4) |
+| H2.1 Disponibilidad en plataformas | Sí | Completada (selección de país) |
+| H2.5 Recomendaciones por valoraciones | Sí | Completada |
+| H2.9 Ordenación de resultados | Sí | Completada |
+| H2.10 Filtrado por idioma | Sí | Completada |
+| H2.7 Tendencias | Sí | Completada |
+| H5.1 Configuración de notificaciones | Sí | Completada |
+| H5.2 Notificaciones de interacción | Sí | Completada |
+| H8.2 Reportar contenido | Sí | Completada |
+| H8.3 Suspender usuarios | Sí | Completada |
+| H9.1 Insignias | Sí | Completada |
+| H9.2 Niveles de experiencia | Sí | Completada |
+| H9.3 Logros | Sí | Completada |
+| H8.4 Gestionar moderadores | Creada durante el sprint (13/12) | Completada |
+| Mejoras de búsqueda | Sí | Completadas |
+| Mejora visual (espacios y modo oscuro) | Sí | Completada |
+
+## Objetivo del sprint
+
+Terminar la plataforma por completo, dejándola estable y lista para la entrega: cerrar todas las historias que faltaban del backlog y añadir las mejoras finales (modo oscuro, tendencias, notificaciones, moderación, gamificación).
+
+## Funcionalidades completadas
+
+### Cuenta, perfil y obras (H4.2, H4.5, H6.1, H1.3)
+
+- Foto de perfil por defecto para quien no ha subido ninguna, y actividad reciente organizada en pestañas.
+- Si no se puede enviar el correo de verificación, el correo del usuario no queda guardado en la base de datos.
+- Subida de obras con foto de portada (JPG, PNG o WEBP de hasta 5 MB; solo el autor o un moderador puede cambiarla). Si el autor cambia la foto, la obra vuelve a revisión, igual que al editar el resto de datos. La portada se ve en la ficha, en las listas y en el panel de moderación.
+
+### Descubrir contenido (H2.1, H2.5, H2.7, H2.9, H2.10)
+
+- Filtro por idioma y ordenación de los resultados por relevancia y popularidad, externa e interna, con almacenamiento de idiomas y géneros de las obras externas.
+- Recomendaciones personalizadas a partir de las valoraciones, los favoritos y las preferencias de cada usuario, y selección de país para consultar la disponibilidad de películas y series.
+- Sección de tendencias, organizadas por tipo de obra, con las obras más valoradas y actualización automática en menos de 24 horas.
+- Optimización del buscador con una caché temporal, consultas simultáneas a las APIs externas y mejoras en el autocompletado: las búsquedas repetidas tardan de media un 97,5 % menos.
+
+### Notificaciones (H5.1, H5.2)
+
+- Preferencias de notificación por categoría (comentarios, me gusta, seguidores, solicitudes de amistad, insignias y moderación), con guardado automático; todas las notificaciones respetan la configuración del usuario.
+- Notificaciones de nuevo seguidor y de solicitud aceptada; al pulsar una notificación se navega al contenido relacionado (la reseña resaltada, el perfil o las insignias) y se pueden recibir avisos del navegador.
+
+### Moderación (H8.1, H8.2, H8.3, H8.4)
+
+- Reporte de reseñas y comentarios con motivo, sin poder reportar el propio contenido ni reportar dos veces lo mismo; pantalla de revisión para moderadores (eliminar el contenido o descartar el reporte).
+- Suspensión y restauración de cuentas con historial de sanciones; una cuenta suspendida no puede iniciar sesión.
+- Gestión de moderadores desde el panel de moderación: buscar un usuario y darle o quitarle el rol de moderador.
+
+### Gamificación (H9.1, H9.2, H9.3)
+
+- **Insignias:** 14 insignias de «primeros pasos», concedidas automáticamente tras cada acción relevante, con notificación y visibles (conseguidas y bloqueadas) en el perfil propio y en el de otros usuarios según su privacidad.
+- **Niveles:** puntos por actividad (cambiar estado 2, valorar 5, reseñar 15, crear lista 10, completar una obra 20, sin duplicar puntos por la misma acción) y nivel según los puntos acumulados, con la barra de progreso hacia el siguiente.
+- **Logros:** 12 logros que miden cosas distintas a las insignias (variedad, constancia, aportación a la comunidad y reconocimiento de otros usuarios), con fecha de obtención y requisitos visibles.
+
+### Mejora visual y calidad
+
+- Modo oscuro con botón para cambiar y preferencia guardada, mejora de los espacios y reutilización de clases comunes en la hoja de estilos.
+- Mejoras de rendimiento (índices, consultas agrupadas, compresión, JavaScript fuera de los HTML) y de accesibilidad (enlace «Saltar al contenido» en todas las páginas, avisos del número de resultados).
+- **Pruebas:** de 677 a 895 casos de prueba; cobertura del 80 % de las instrucciones y del 67 % de las ramas (JaCoCo).
+
+## Funcionalidades no completadas
+
+No quedó ninguna historia del Product Backlog sin completar. Quedaron fuera del sprint, y de la entrega, ideas recogidas en las notas del equipo que no son historias del backlog (ver «Mejoras futuras» en [ARQUITECTURA.md](https://github.com/barrib02/IS1/blob/main/docs/ARQUITECTURA.md)): dividir los servicios más grandes, activar CSRF, migraciones en lugar de `ddl-auto=update` y pruebas de integración con una base de datos de pruebas.
+
+## Incidencias encontradas
+
+### Funcionalidad de niveles, logros y moderadores sin funcionar tras subirla (13/12)
+
+La parte de H9.2, H9.3 y H8.1 no funcionaba al subirla: el script de la página tenía un nombre distinto del que pedía el HTML, los estilos estaban mal colocados en la hoja de estilos y faltaba la página de gestión de moderadores. Se revisó entre dos personas y se corrigió.
+
+### Error al abrir el perfil por puntos duplicados (13/12)
+
+Dos peticiones simultáneas (nivel y logros) intentaban guardar los mismos puntos y la base de datos rechazaba el duplicado. Se resolvió dejando que lo gestione la propia base de datos (`INSERT ... ON CONFLICT DO NOTHING`).
+
+### Restricción antigua en la base de datos compartida (13/12)
+
+Al cambiar los nombres de los logros, la base de datos de Neon conservaba una restricción creada con los nombres antiguos (`ddl-auto=update` no actualiza restricciones). Hubo que eliminarla a mano. Es una consecuencia del riesgo R4 con una base de datos compartida.
+
+### Insignias y logros medían lo mismo (13/12)
+
+Al probarlos juntos se vio que insignias y logros premiaban lo mismo con umbrales distintos. Se redefinieron: las insignias premian los primeros pasos y los logros la variedad, la constancia, la aportación y el reconocimiento.
+
+### Auditoría de los criterios de aceptación (13-16/12)
+
+Cuando todo el equipo terminó su parte se comprobó, historia a historia, que el código cumplía los criterios de aceptación del Backlog. Se encontraron y corrigieron estas desviaciones:
+
+- **H1.12 y H1.13:** cualquier usuario autenticado podía modificar o borrar valoraciones y reseñas de otro. Ahora el servidor toma el usuario de la sesión y devuelve 403 si no es el autor.
+- **H4.6:** el nombre de usuario no era único. Ahora se comprueba al registrarse y al cambiarlo («El nombre de usuario no está disponible»).
+- **H1.10:** el listado de géneros favoritos mostraba cinco; el criterio dice tres.
+- **H6.2:** faltaba la opción de mantener la sesión iniciada. Se añadió la casilla «Mantener la sesión iniciada (30 días)».
+- **H3.2:** las tres obras destacadas de un creador eran las tres primeras por año; ahora son las más valoradas.
+
+Cada corrección se acompañó de pruebas unitarias.
+
+## Conclusión
+
+El Sprint 5 cierra el producto: se han completado las 17 historias planificadas, la H8.4 creada durante el sprint y las mejoras de búsqueda y visuales, y la aplicación cumple los criterios de aceptación de las 54 historias del Product Backlog. Los incidentes del sprint (puntos duplicados, restricción antigua de la base de datos, desviaciones de criterios) se detectaron gracias a las pruebas y a la revisión final de criterios, y refuerzan dos lecciones de sprints anteriores: la base de datos compartida exige coordinación cuando cambia el modelo de datos, y conviene comprobar los criterios de aceptación a lo largo del sprint y no solo al final.
