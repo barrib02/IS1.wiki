@@ -1761,10 +1761,34 @@ Tabla generada a partir de las fichas de cada historia (54 historias). **Orden**
 | 10.2 Claridad de fichas técnicas | Mediano | Alta | Hecha en S4-S5 | - |
 
 ## Registro de cambios
-
-| Fecha | Cambio |
-|---|---|
-| 10/12/2026 | Tabla final regenerada desde las fichas (se añaden H4.6 y H4.7 y se corrigen los valores que no coincidían). H4.6 y H4.7 pasan de "media-alta" a "Media". Se añaden criterios medibles a H1.10, H2.2, H2.4 y H5.3. Se designa Product Owner y se ordenan las historias pendientes. |
-| 13/12/2026 | Se crea la historia H8.4 (Gestionar moderadores) a partir de la parte pendiente de H8.1 (nombrar moderadores), que pasa a considerarse hecha. Pasan a "Hecha en S5" H8.1, H8.4, H9.1, H9.2 y H9.3. La tabla pasa a tener 54 historias. |
-| 16/12/2026 | Tabla final actualizada para la entrega: las 54 historias figuran como hechas, con el sprint de entrega (S2 a S5). Se completa el nombre del Product Owner. Ya no queda ninguna historia pendiente, por lo que no hay orden. Se retira la mención residual a la música en la justificación INVEST de H2.3. |
-
+ 
+Historial completo del Product Backlog, reconstruido a partir de las versiones de esta página. Cada fila indica la fecha, quién hizo el cambio, qué se cambió y cuántas historias tenía el Backlog después (cuando cambia). Los identificadores de las historias de la época anterior al 1/12/2026 son los que tenían entonces (ver la nota de la sección 10 más abajo).
+ 
+| Fecha | Autor/a | Cambio | Historias |
+|---|---|---|---|
+| 04/10/2026 | Beatriz de Arriba | Se crea la página del Backlog. | 0 |
+| 06/10/2026 | Paula Martínez | Reorganización de la página (se recrea como «Backlog1» a partir de «Historias de usuario»). | - |
+| 06/10/2026 | Álvaro Mota | Primera versión completa del Backlog, con los criterios de aceptación de cada historia, tras presentar el proyecto en clase y pedir el profesor más historias para que el proyecto no se quede pequeño. | 44 |
+| 16/10/2026 | Álvaro Mota | Se añade la sección 10 «Asistente Inteligente» (historias 10.1 a 10.10: recomendaciones, listas, análisis de gustos, resúmenes) | 54 |
+| 21/10/2026 | Alba Rodríguez | Se añaden H1.12 (valoraciones asociadas a la cuenta), H2.9 «Más contenido para explorar» y H11.1 (consistencia visual), vinculadas al trabajo de usuarios del Sprint 2. | 57 |
+| 27/10/2026 | Álvaro Mota | Se añaden H1.13 (reseñas asociadas a la cuenta), H2.8 (sugerencias en el buscador) y H11.2 (claridad de las fichas); se reescriben criterios de H1.12, H2.1, H2.5, H2.7, H9.1, H9.2 y H11.1. La antigua H2.9 «Más contenido» **se elimina**: la ampliación del catálogo pasa a ser una tarea técnica y no una historia. | 59 |
+| 30/10/2026 | Álvaro Mota | Primera tabla de **tamaño y prioridad** de las 59 historias, al final de la página. | 59 |
+| 07/11/2026 a 09/11/2026 | Beatriz de Arriba | Se añaden a cada ficha el **análisis INVEST**, el **tamaño** y la **prioridad**, con su justificación, empezando por H1.1 y H1.2 (7/11), H1.3 a H1.6 (8 y 9/11) y H1.7 a H1.10 (9/11). | 59 |
+| 09/11/2026 y 10/11/2026 | Paula Martínez | Se completan INVEST, tamaño y prioridad de H4.1, H4.2, H4.4 y H4.5 (9/11), de H1.11 a H1.13 (10/11) y del resto de las historias hasta completar las 59 (10/11). Se limpian las fichas duplicadas que dejó el pegado (de 60 a 59 fichas). | 59 |
+| 10/11/2026 | Alba Rodríguez | Se completan INVEST, tamaño y prioridad de H11.1 y H11.2. | 59 |
+| 19/11/2026 | Álvaro Mota | Se añade **H4.6** (nombre de usuario único y modificable): al llegar el seguimiento de usuarios hacía falta identificar a cada persona. Se ajusta la justificación de prioridad de H1.1. | 60 |
+| 20/11/2026 | Beatriz de Arriba | Se añade **H4.7** (eliminar perfil) con sus criterios, INVEST, tamaño y prioridad. | 61 |
+| 01/12/2026 | Beatriz de Arriba | En H1.1 se retira «música» de los tipos de obra que tienen estados propios (los tipos son libro, película, serie y videojuego). | 61 |
+| 01/12/2026 | Iyán Díaz | **Se eliminan las 10 historias del Asistente Inteligente** (antigua sección 10). La sección 11 «Aspecto y utilización de la plataforma» pasa a ser la **10** (H11.1 y H11.2 son ahora H10.1 y H10.2). Recorte de alcance (el motivo no se anotó en la versión). | 51 |
+| 03/12/2026 | Alba Rodríguez | H1.8: se retira el criterio «en videojuegos puedo registrar porcentaje completado». H2.2: el criterio «resultados relevantes» se sustituye por «el buscador permite acceder a creadores, usuarios y listas públicas». | 51 |
+| 05/12/2026 | Beatriz de Arriba | H2.7: se define «tendencia» (la obra de cada tipo con más valoraciones; en caso de empate, el criterio de desempate). | 51 |
+| 07/12/2026 | Paula Martínez | H2.1 detallada (país configurable, España por defecto, país guardado entre sesiones). Se añaden **H2.9** (ordenar resultados por relevancia y popularidad) y **H2.10** (filtrar por idioma), con ficha completa. La H2.9 actual **no es** la H2.9 «Más contenido» eliminada el 27/10. | 53 |
+| 10/12/2026 | Álvaro Mota | Respuesta a las revisiones técnicas (RTF): nueva sección 0 «Cómo se gestiona este Product Backlog» (fuente única de verdad, un valor de tamaño y de prioridad por historia, identificadores que no se reutilizan, orden único de las pendientes). Se añaden criterios medibles a H1.10 (géneros favoritos), H2.2, H2.4 y H5.3. Se designa **Product Owner** (Álvaro Mota). La tabla final se regenera desde las fichas (se añaden H4.6 y H4.7, se corrigen los valores que no coincidían, H4.6 y H4.7 pasan de «media-alta» a «Media») y se le añaden las columnas «Estado» y «Orden». | 53 |
+| 13/12/2026 | Álvaro Mota | Se crea **H8.4** (gestionar moderadores) a partir de la parte pendiente de H8.1 (nombrar moderadores), que pasa a considerarse hecha; pasan a «Hecha en S5» H8.1, H8.4, H9.1, H9.2 y H9.3. En H2.3 se retira «música» de los filtros por tipo de obra. En esa edición el nombre del Product Owner volvió a quedar como «pendiente» (se corrige el 16/12). | 54 |
+| 16/12/2026 | Iyán Díaz y Álvaro Mota | Actualización final para la entrega: las 54 historias figuran como hechas, con su sprint de entrega (S2 a S5); no queda ninguna pendiente y por eso no hay orden. Se corrige el nombre del Product Owner, se completan los nombres y la prioridad de H4.6 y H4.7 en la tabla y se retira la mención a la música en la justificación INVEST de H2.3. | 54 |
+ 
+### Historias que han salido del Backlog
+ 
+- **10 historias del Asistente Inteligente** (10.1 a 10.10): recomendaciones personalizadas, listas, análisis de gustos, resúmenes. Añadidas el 16/10, eliminadas el 1/12/2026 (ver arriba). Su texto completo se puede consultar en la versión de esta página del 20/11/2026 («Updated Backlog», commit `32993f2` del historial de la Wiki).
+- **H2.9 «Más contenido para explorar la plataforma»** (versión antigua): añadida el 21/10, eliminada el 27/10/2026; la ampliación del catálogo se hizo como tarea técnica.
+ 
