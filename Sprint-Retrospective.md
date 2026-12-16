@@ -293,3 +293,60 @@ El Sprint 4 ha supuesto un avance importante en el desarrollo de Shelfie, tanto 
 Una de las principales dificultades ha sido la integración de las APIs externas, debido a la gran cantidad de información que necesitábamos obtener y adaptar a nuestra aplicación. Además, ha sido necesario modificar diferentes funcionalidades para garantizar que las obras externas pudieran enlazarse correctamente con sus fichas desde cualquier apartado de la web, como los perfiles, las listas, los favoritos, el buscador y las recomendaciones.
 
 Como principal aprendizaje, destacamos la importancia de la coordinación del equipo, las pruebas continuas y la planificación de las integraciones entre funcionalidades, especialmente cuando se trabaja con servicios externos que afectan a gran parte de la aplicación.
+
+# Sprint 5 - Retrospectiva del equipo
+
+## ¿Qué ha ido bien?
+
+**Planificación con datos reales**
+
+- La planificación del Sprint 5 usó por primera vez una *Definition of Ready*, anotó las dependencias entre historias (H8.2 y H8.3 dependen de la H8.1; la H5.2, de la H5.1; la H9.2 y la H9.3, de la H9.1), fijó un umbral para recortar historias a mitad de sprint y calculó la capacidad con la velocidad de los sprints anteriores.
+- Dividimos una historia que no cabía: la parte pendiente de la H8.1 (nombrar moderadores) pasó a ser la H8.4.
+
+**Pruebas**
+
+- Se escribieron pruebas con cada funcionalidad nueva y se llegó a 895 casos y un 80 % de cobertura de instrucciones. Las pruebas ayudaron a localizar errores rápido.
+- Se midió la cobertura con JaCoCo y se documentaron en [PRUEBAS.md](https://github.com/barrib02/IS1/blob/main/docs/PRUEBAS.md) las partes sin prueba propia y por qué.
+
+**Revisión y cierre**
+
+- La revisión cruzada de funcionalidades permitió encontrar enseguida los fallos de niveles, logros y moderadores y corregirlos entre dos personas.
+- Al terminar el desarrollo se hizo una auditoría de los criterios de aceptación de las 54 historias, que encontró cinco desviaciones que se corrigieron antes de la entrega.
+- Mejoramos el rendimiento del buscador (un 97,5 % menos de tiempo en las búsquedas repetidas) y la accesibilidad.
+
+## ¿Qué no ha ido tan bien?
+
+**Integrar sin probar con el resto**
+
+- La parte de niveles, logros y moderadores se subió sin haberla probado con la aplicación completa y no funcionaba: nombre de script distinto del del HTML, estilos mal colocados y una página que faltaba.
+- Dos peticiones simultáneas intentaban guardar los mismos datos y la base de datos compartida mantenía una restricción antigua: es el riesgo R4 de la gestión de riesgos, que volvió a materializarse.
+
+**Criterios de aceptación comprobados tarde**
+
+- Cinco criterios no se cumplían (permisos de H1.12 y H1.13, nombre de usuario único, géneros favoritos, mantener la sesión y obras destacadas) y los detectamos al final, justo lo que el riesgo R10 y la acción del Sprint 3 («revisar los criterios en cada daily») querían evitar.
+
+**Documentación desactualizada al final**
+
+- Varias páginas de la Wiki se quedaron desfasadas respecto al código (estados «Pendiente» de historias ya terminadas, el nombre del Product Owner sin rellenar en el Backlog y la página de gestión de riesgos sobrescrita por una copia de la planificación) y hubo que corregirlas al preparar la entrega.
+- Algunas *issues* de GitHub de historias ya terminadas siguieron abiertas, y los *Daily Scrum* tienen huecos (7/12 y del 9 al 12/12).
+
+## ¿Qué hemos aprendido?
+
+- Una parte nueva hay que probarla integrada y con la base de datos real antes de subirla, y avisar al equipo cuando cambia el modelo de datos.
+- Los criterios de aceptación se comprueban en cada daily, historia a historia, no al final del sprint.
+- Con una base de datos compartida, los cambios en nombres de enumerados o en restricciones requieren coordinar el cambio y anotar la instrucción SQL.
+- La documentación de gestión también necesita *Definition of Done*: una historia no está cerrada hasta que lo dice el Backlog y la *issue* de GitHub.
+
+## Seguimiento de las acciones del Sprint 4
+
+| Acción | Responsable | Valoración al cierre del Sprint 5 |
+|---|---|---|
+| Identificar las dependencias antes de empezar | Álvaro Mota | Cumplida: la planificación del Sprint 5 anota las dependencias de cada historia. |
+| Pruebas de integración progresivas | Iyán Díaz | Parcial: hubo revisión cruzada, pero la integración conjunta del 13/12 llegó cuando ya estaba todo subido. |
+| Reservar tiempo para revisión y corrección | Paula Martínez | Cumplida: el cronograma reservó los últimos días y la revisión de criterios del 13 al 16/12 encontró cinco desviaciones. |
+| Mantener Daily Scrum y Kanban al día | Alba Rodríguez | Parcial: hay *daily* de los días 4, 5, 6, 8 y 13/12, pero no de los demás. |
+| Reconsiderar el tamaño de las tareas | Beatriz de Arriba | Parcial: la escala en horas se definió y las historias de Sprint 5 llevan tamaño, pero la capacidad se siguió calculando en número de historias. |
+
+## Conclusión
+
+El Sprint 5 es el primero que cierra lo que prometió: todas las historias comprometidas están terminadas y con pruebas. Los problemas de este sprint ya no son de planificación, sino de **integración y de cierre**: subir sin probar con el resto, comprobar los criterios al final y dejar la documentación para el último día. Son los mismos aprendizajes de los sprints anteriores (probar antes, comprobar los criterios a lo largo del sprint, coordinar los cambios en la base de datos) y, para un próximo proyecto, el cambio más rentable sería convertir esas comprobaciones en parte de la *Definition of Done* de cada historia.
