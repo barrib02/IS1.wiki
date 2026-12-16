@@ -2,7 +2,7 @@
 
 ## 0. Cómo se gestiona este Product Backlog
 
-- **Product Owner:** [pendiente: nombre del miembro del equipo designado]. El profesor actúa como cliente. El Product Owner es quien ordena y valida el Product Backlog.
+- **Product Owner:** Álvaro Mota (designado el 10/12/2026). El profesor actúa como cliente. El Product Owner es quien ordena y valida el Product Backlog.
 - **Fuente única de verdad:** la ficha de cada historia es la que manda para el **tamaño** y la **prioridad**. La tabla final de esta página se genera a partir de las fichas y no se modifica por separado.
 - **Un único valor por historia:** cada historia tiene un solo tamaño y una sola prioridad (Baja, Media o Alta). No se usan valores intermedios como "media-alta".
 - **Orden:** solo se ordenan las historias **pendientes**, con una posición única (1 = la primera que se hace). Las historias ya hechas conservan su prioridad como histórico. Cada Sprint Planning indica qué versión del orden usa.
@@ -450,10 +450,10 @@ La historia tiene **prioridad alta** porque constituye una funcionalidad fundame
 
 - **I**: Esta historia de usuario presenta una dependencia funcional del buscador unificado, ya que los filtros se aplican sobre los resultados de búsqueda. Sin embargo, la lógica de filtrado puede desarrollarse y probarse de forma **independiente** una vez disponible el mecanismo de búsqueda, sin depender de otras funcionalidades adicionales de la plataforma.
 - **N**: La historia es **negociable**, puesto que el diseño de los filtros, su ubicación en la interfaz, la posibilidad de seleccionar varios tipos de obra simultáneamente o la forma de actualizar los resultados pueden ajustarse según las necesidades del cliente.
-- **V**: Aporta **valor** al usuario porque le permite limitar los resultados de búsqueda a los tipos de obras que realmente le interesan, evitando consultar contenido de otras categorías. Además, facilita la localización de libros, películas, series, videojuegos y música, mejorando la precisión de las búsquedas y reduciendo el tiempo necesario para encontrar una obra concreta.
+- **V**: Aporta **valor** al usuario porque le permite limitar los resultados de búsqueda a los tipos de obras que realmente le interesan, evitando consultar contenido de otras categorías. Además, facilita la localización de libros, películas, series, videojuegos, mejorando la precisión de las búsquedas y reduciendo el tiempo necesario para encontrar una obra concreta.
 - **E**: El esfuerzo puede **estimarse** con claridad gracias a los criterios de aceptación, que especifican los tipos de obras para los que deben existir filtros. Esto permite identificar las tareas necesarias para incorporar las opciones de filtrado en la interfaz, aplicar las condiciones correspondientes a las búsquedas y mostrar únicamente los resultados que cumplen los criterios seleccionados.
 - **S**: La historia se centra en una única funcionalidad de negocio, que es el filtrado de resultados de búsqueda según el tipo de obra. Aunque contempla diferentes categorías de contenido, todas utilizan el mismo mecanismo de filtrado, por lo que es lo suficientemente **pequeña** como para desarrollarse como una única historia de usuario.
-- **T**: La historia puede **probarse** verificando que existen filtros para libros, películas, series, videojuegos y música, que al seleccionar cada uno de ellos se muestran únicamente obras del tipo correspondiente y que los resultados se actualizan correctamente según el filtro aplicado.
+- **T**: La historia puede **probarse** verificando que existen filtros para libros, películas, series, videojuegos, que al seleccionar cada uno de ellos se muestran únicamente obras del tipo correspondiente y que los resultados se actualizan correctamente según el filtro aplicado.
 
 #### Tamaño
 
@@ -1653,7 +1653,7 @@ La historia tiene **prioridad alta** porque las fichas técnicas constituyen uno
 
 # Tamaño, prioridad y estado de las HU
 
-Tabla generada a partir de las fichas de cada historia (54 historias). **Orden** = posición en el Product Backlog, solo para historias pendientes. El orden es una propuesta que debe validar el Product Owner.
+Tabla generada a partir de las fichas de cada historia (54 historias). **Orden** = posición en el Product Backlog, solo para historias pendientes. El orden lo fija el Product Owner.
 
 
 ## 1. Gestión de las obras
@@ -1662,32 +1662,32 @@ Tabla generada a partir de las fichas de cada historia (54 historias). **Orden**
 |---|---|---|---|---|
 | 1.1 Estado de obra | Pequeño | Alta | Hecha en S2 (reabierta en S4) | - |
 | 1.2 Ficha técnica detallada | Grande | Media | Hecha en S1 | - |
-| 1.3 Subir obra | Grande | Media | Pendiente (parcial, S3-S4) | 3 |
+| 1.3 Subir obra | Grande | Media | Hecha en S3-S5 | - |
 | 1.4 Valoración por estrellas | Pequeño | Alta | Hecha en S2 | - |
 | 1.5 Reseñas | Mediano | Alta | Hecha en S2 | - |
-| 1.6 Crear listas | Mediano | Media | Por confirmar por el equipo | - |
-| 1.7 Añadir obras a listas | Pequeño | Media | Por confirmar por el equipo | - |
+| 1.6 Crear listas | Mediano | Media | Hecha en S2 | - |
+| 1.7 Añadir obras a listas | Pequeño | Media | Hecha en S2 | - |
 | 1.8 Registrar progreso | Grande | Media | Hecha en S4 | - |
-| 1.9 Marcar abandonada | Muy pequeño | Media | Por confirmar por el equipo | - |
+| 1.9 Marcar abandonada | Muy pequeño | Media | Hecha en S2-S4 | - |
 | 1.10 Estadísticas | Grande | Baja | Hecha en S4 | - |
 | 1.11 Exportar datos | Mediano | Baja | Hecha en S4 | - |
-| 1.12 Valoraciones asociadas al usuario | Mediano | Alta | Por confirmar por el equipo | - |
-| 1.13 Reseñas asociadas al usuario | Mediano | Alta | Por confirmar por el equipo | - |
+| 1.12 Valoraciones asociadas al usuario | Mediano | Alta | Hecha en S2, S5 | - |
+| 1.13 Reseñas asociadas al usuario | Mediano | Alta | Hecha en S2, S5 | - |
 
 ## 2. Descubrir contenido
 
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
-| 2.1 Disponibilidad en plataformas | Grande | Media | Pendiente | 10 |
+| 2.1 Disponibilidad en plataformas | Grande | Media | Hecha en S4-S5 | - |
 | 2.2 Buscador unificado | Mediano | Alta | Hecha en S1 | - |
-| 2.3 Filtros de búsqueda | Pequeño | Media | Por confirmar por el equipo | - |
+| 2.3 Filtros de búsqueda | Pequeño | Media | Hecha en S2 | - |
 | 2.4 Obras similares | Mediano | Media | Hecha en S4 | - |
-| 2.5 Recomendaciones por gustos | Grande | Media | Pendiente | 11 |
+| 2.5 Recomendaciones por gustos | Grande | Media | Hecha en S5 | - |
 | 2.6 Listas públicas | Mediano | Media | Hecha en S3 | - |
-| 2.7 Tendencias | Grande | Media | Pendiente | 12 |
-| 2.8 Sugerencias en búsqueda | Mediano | Media | Por confirmar por el equipo | - |
-| 2.9 Ordenación de resultados | Mediano | Alta | Pendiente | 6 |
-| 2.10 Filtrado por idioma | Mediano | Media | Pendiente | 7 |
+| 2.7 Tendencias | Grande | Media | Hecha en S5 | - |
+| 2.8 Sugerencias en búsqueda | Mediano | Media | Hecha en S2 | - |
+| 2.9 Ordenación de resultados | Mediano | Alta | Hecha en S5 | - |
+| 2.10 Filtrado por idioma | Mediano | Media | Hecha en S5 | - |
 
 ## 3. Fichas técnicas de creadores
 
@@ -1701,29 +1701,29 @@ Tabla generada a partir de las fichas de cada historia (54 historias). **Orden**
 
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
-| 4.1 Obras favoritas | Mediano | Baja | Por confirmar por el equipo | - |
-| 4.2 Foto de perfil | Pequeño | Media | Pendiente (parcial, S3) | 4 |
-| 4.3 Biografía | Pequeño | Baja | Por confirmar por el equipo | - |
+| 4.1 Obras favoritas | Mediano | Baja | Hecha en S2 | - |
+| 4.2 Foto de perfil | Pequeño | Media | Hecha en S3, S5 | - |
+| 4.3 Biografía | Pequeño | Baja | Hecha en S2-S3 | - |
 | 4.4 Banner | Pequeño | Baja | Hecha en S3 | - |
-| 4.5 Actividad reciente | Mediano | Media | Pendiente (parcial, S3-S4) | 5 |
-| 4.6  | Pequeño | Media-alta | Hecha en S4 | - |
-| 4.7  | Pequeño | Media-alta | Por confirmar por el equipo | - |
+| 4.5 Actividad reciente | Mediano | Media | Hecha en S3-S5 | - |
+| 4.6 Nombre de usuario | Pequeño | Media | Hecha en S4, S5 | - |
+| 4.7 Eliminar perfil | Pequeño | Media | Hecha en S4 | - |
 
 ## 5. Privacidad y notificaciones
 
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
-| 5.1 Configuración de notificaciones | Mediano | Media | Pendiente | 13 |
-| 5.2 Notificaciones de interacción | Grande | Media | Pendiente | 14 |
+| 5.1 Configuración de notificaciones | Mediano | Media | Hecha en S5 | - |
+| 5.2 Notificaciones de interacción | Grande | Media | Hecha en S5 | - |
 | 5.3 Privacidad del perfil | Grande | Alta | Hecha en S4 | - |
-| 5.4 Privacidad de listas | Mediano | Alta | Por confirmar por el equipo | - |
+| 5.4 Privacidad de listas | Mediano | Alta | Hecha en S3-S4 | - |
 
 ## 6. Registro y autenticación
 
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
-| 6.1 Registro | Grande | Alta | Pendiente (parcial) | 1 |
-| 6.2 Inicio de sesión | Mediano | Alta | Por confirmar por el equipo | - |
+| 6.1 Registro | Grande | Alta | Hecha en S2, S5 | - |
+| 6.2 Inicio de sesión | Mediano | Alta | Hecha en S2, S5 | - |
 | 6.3 Recuperación de contraseña | Mediano | Alta | Hecha en S4 | - |
 
 ## 7. Funcionalidades sociales
@@ -1731,7 +1731,7 @@ Tabla generada a partir de las fichas de cada historia (54 historias). **Orden**
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
 | 7.1 Seguir usuarios | Mediano | Media | Hecha en S4 | - |
-| 7.2 Solicitudes de amistad | Grande | Media | Por confirmar por el equipo | - |
+| 7.2 Solicitudes de amistad | Grande | Media | Hecha en S4-S5 | - |
 | 7.3 Comentarios en reseñas | Mediano | Media | Hecha en S4 | - |
 | 7.4 Me gusta en reseñas | Mediano | Media | Hecha en S4 | - |
 | 7.5 Compartir listas | Pequeño | Baja | Hecha en S3 | - |
@@ -1740,9 +1740,9 @@ Tabla generada a partir de las fichas de cada historia (54 historias). **Orden**
 
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
-| 8.1 Validación de obras | Grande | Alta | Hecha en S5 (la parte de nombrar moderadores pasa a H8.4) | - |
-| 8.2 Reportar contenido | Mediano | Alta | Pendiente | 8 |
-| 8.3 Suspender usuarios | Grande | Alta | Pendiente | 9 |
+| 8.1 Validación de obras | Grande | Alta | Hecha en S3-S5 | - |
+| 8.2 Reportar contenido | Mediano | Alta | Hecha en S5 | - |
+| 8.3 Suspender usuarios | Grande | Alta | Hecha en S5 | - |
 | 8.4 Gestionar moderadores | Mediano | Media | Hecha en S5 | - |
 
 ## 9. Gamificación
@@ -1757,8 +1757,8 @@ Tabla generada a partir de las fichas de cada historia (54 historias). **Orden**
 
 | Historia | Tamaño | Prioridad | Estado | Orden |
 |---|---|---|---|---|
-| 10.1 Consistencia visual | Grande | Alta | Por confirmar por el equipo | - |
-| 10.2 Claridad de fichas técnicas | Mediano | Alta | Por confirmar por el equipo | - |
+| 10.1 Consistencia visual | Grande | Alta | Hecha en S4-S5 | - |
+| 10.2 Claridad de fichas técnicas | Mediano | Alta | Hecha en S4-S5 | - |
 
 ## Registro de cambios
 
@@ -1766,3 +1766,5 @@ Tabla generada a partir de las fichas de cada historia (54 historias). **Orden**
 |---|---|
 | 10/12/2026 | Tabla final regenerada desde las fichas (se añaden H4.6 y H4.7 y se corrigen los valores que no coincidían). H4.6 y H4.7 pasan de "media-alta" a "Media". Se añaden criterios medibles a H1.10, H2.2, H2.4 y H5.3. Se designa Product Owner y se ordenan las historias pendientes. |
 | 13/12/2026 | Se crea la historia H8.4 (Gestionar moderadores) a partir de la parte pendiente de H8.1 (nombrar moderadores), que pasa a considerarse hecha. Pasan a "Hecha en S5" H8.1, H8.4, H9.1, H9.2 y H9.3. La tabla pasa a tener 54 historias. |
+| 16/12/2026 | Tabla final actualizada para la entrega: las 54 historias figuran como hechas, con el sprint de entrega (S2 a S5). Se completa el nombre del Product Owner. Ya no queda ninguna historia pendiente, por lo que no hay orden. Se retira la mención residual a la música en la justificación INVEST de H2.3. |
+
