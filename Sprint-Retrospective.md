@@ -1,4 +1,4 @@
-# Sprint 1 - Restrospectiva del equipo
+# Sprint 1 - Retrospectiva del equipo
 
 ## ¿Qué ha ido bien? 
 
@@ -60,7 +60,7 @@ Realizar pruebas más frecuentes entre backend y base de datos para detectar inc
 
 ## Conclusión
 El Sprint puede considerarse positivo, ya que se han completado los elementos fundamentales de la infraestructura técnica y se dispone de una base estable sobre la que seguir construyendo la aplicación. La principal incidencia detectada fue el diseño inicial del sistema de estados, que obligó a replantear parte del trabajo realizado. Sin embargo, se identificó una solución adecuada mediante la creación de la entidad EstadoObraUsuario, cuya implementación se continuará durante el próximo Sprint. El equipo finaliza el Sprint con una mejor comprensión del dominio del problema y con una arquitectura más preparada para soportar las funcionalidades futuras.
-# Sprint 2 - Restrospectiva del equipo
+# Sprint 2 - Retrospectiva del equipo
 
 ## ¿Qué ha ido bien?
 
