@@ -1728,27 +1728,27 @@ Una historia se considerará terminada cuando:
  
 El usuario podrá:
  
-✅ Registrarse e iniciar sesión.
+- Registrarse e iniciar sesión.
 
-✅ Disponer de un perfil personalizado.
+- Disponer de un perfil personalizado.
 
-✅ Añadir obras favoritas.
+- Añadir obras favoritas.
 
-✅ Crear listas personalizadas.
+- Crear listas personalizadas.
 
-✅ Gestionar estados directamente desde la web.
+- Gestionar estados directamente desde la web.
 
-✅ Guardar valoraciones y reseñas asociadas a su perfil.
+- Guardar valoraciones y reseñas asociadas a su perfil.
 
-✅ Buscar obras utilizando filtros.
+- Buscar obras utilizando filtros.
 
-✅ Utilizar autocompletado en el buscador.
+- Utilizar autocompletado en el buscador.
 
-✅ Acceder a una interfaz más cuidada y moderna.
+- Acceder a una interfaz más cuidada y moderna.
 
-✅ Consultar un catálogo más amplio de obras.
+- Consultar un catálogo más amplio de obras.
 
-✅ Utilizar una base de datos compartida entre todo el equipo.
+- Utilizar una base de datos compartida entre todo el equipo.
  
 Este Sprint constituye un producto mínimo viable.
  
@@ -1957,17 +1957,17 @@ Una historia se considerará terminada cuando:
 # Resultado esperado al finalizar el Sprint
 El usuario podrá:
  
-✅ Buscar obras.
+- Buscar obras.
  
-✅ Acceder a la ficha de una obra.
+- Acceder a la ficha de una obra.
  
-✅ Ver información detallada de la obra.
+- Ver información detallada de la obra.
  
-✅ Marcar una obra como pendiente o completada.
+- Marcar una obra como pendiente o completada.
  
-✅ Valorar una obra con estrellas.
+- Valorar una obra con estrellas.
  
-✅ Escribir una reseña (si se completa la historia opcional).
+- Escribir una reseña (si se completa la historia opcional).
  
 Este Sprint constituye el PMV inicial sobre el que se desarrollarán las funcionalidades más avanzadas en los siguientes sprints.
  
