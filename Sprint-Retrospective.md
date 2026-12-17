@@ -248,7 +248,7 @@ Como equipo hemos mejorado en pruebas, en el cierre del sprint y en el apoyo mut
 
 # Sprint 4 - Retrospectiva del equipo
 
-## ¿Qué ha funcionado bien?
+## ¿Qué ha ido bien?
 
 1. Hemos conseguido integrar correctamente las tres APIs externas.
 2. Hemos avanzado en el desarrollo de las historias de usuario.
@@ -258,7 +258,7 @@ Como equipo hemos mejorado en pruebas, en el cierre del sprint y en el apoyo mut
 6. Hemos mejorado el diseño y la experiencia de usuario de Shelfie.
 7. Hemos conseguido adaptar las funcionalidades existentes a las nuevas incorporaciones.
 
-## ¿Qué podemos mejorar?
+## ¿Qué no ha ido tan bien?
 
 1. La planificación del tiempo destinado a las tareas de mayor complejidad.
 2. La coordinación entre los integrantes del equipo cuando existen funcionalidades dependientes entre sí.
@@ -266,7 +266,12 @@ Como equipo hemos mejorado en pruebas, en el cierre del sprint y en el apoyo mut
 4. La organización de los cambios en archivos y funcionalidades compartidas.
 5. La distribución del tiempo destinado a la revisión general de la aplicación.
 
-## ¿Qué acciones tomaremos para mejorar?
+## ¿Qué hemos aprendido?
+
+- La coordinación del equipo es clave cuando varias funcionalidades dependen entre sí.
+- Las pruebas continuas y la planificación de las integraciones evitan problemas, sobre todo con servicios externos que afectan a gran parte de la aplicación.
+
+## Acciones de mejora para el próximo Sprint
 
 1. Identificar las dependencias entre tareas antes de comenzar su desarrollo.
 2. Realizar pruebas de integración de forma progresiva.
@@ -276,7 +281,7 @@ Como equipo hemos mejorado en pruebas, en el cierre del sprint y en el apoyo mut
 6. Mantener actualizados los Daily Scrum y el tablero Kanban.
 7. Reconsiderar el tamaño de las tareas para saber cuánto nos van a tomar y si son más grandes de lo que pensamos.
 
-## Seguimiento de las acciones de mejora
+### Seguimiento de las acciones de mejora
 
 | Acción | Responsable | Fecha límite | Indicador de cumplimiento |
 |---|---|---|---|
@@ -337,7 +342,13 @@ Como principal aprendizaje, destacamos la importancia de la coordinación del eq
 - Con una base de datos compartida, los cambios en nombres de enumerados o en restricciones requieren coordinar el cambio y anotar la instrucción SQL.
 - La documentación de gestión también necesita *Definition of Done*: una historia no está cerrada hasta que lo dice el Backlog y la *issue* de GitHub.
 
-## Seguimiento de las acciones del Sprint 4
+## Acciones de mejora para un próximo proyecto
+
+- Convertir en parte de la *Definition of Done* de cada historia las comprobaciones que se dejaron para el final: probar la parte nueva integrada y con la base de datos real, y comprobar los criterios de aceptación en cada daily.
+- Anotar la instrucción SQL y avisar al equipo cuando cambie el modelo de datos o una restricción de la base de datos compartida.
+- No cerrar una historia hasta que lo diga el Backlog y la *issue* de GitHub, y mantener la documentación al día durante el sprint.
+
+### Seguimiento de las acciones del Sprint 4
 
 | Acción | Responsable | Valoración al cierre del Sprint 5 |
 |---|---|---|
