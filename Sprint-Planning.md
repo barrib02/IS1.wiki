@@ -519,26 +519,30 @@ Una historia se considerará terminada cuando:
 ---
  
 # Resultado esperado
- 
+
 Al finalizar el Sprint 5 deberán quedar terminadas:
- 
-- H1.3
-- H2.1
-- H2.5
-- H2.7
-- H4.2
-- H4.5
-- H5.1
-- H5.2
-- H6.1
-- H8.1
-- H8.2
-- H8.3
-- H9.1
-- H9.2
-- H9.3
+
+- H1.3 Subir obra.
+- H4.2 Foto de perfil.
+- H4.5 Actividad reciente.
+- H6.1 Registro.
+- H8.4 Gestionar moderadores.
+- H2.1 Disponibilidad en plataformas.
+- H2.5 Recomendaciones por valoraciones.
+- H2.9 Ordenación de resultados.
+- H2.10 Filtrado por idioma.
+- H2.7 Tendencias.
+- H5.1 Configuración de notificaciones.
+- H5.2 Notificaciones de interacción.
+- H8.2 Reportar contenido.
+- H8.3 Suspender usuarios.
+- H9.1 Insignias.
+- H9.2 Niveles de experiencia.
+- H9.3 Logros.
 - Mejoras de búsqueda.
-- Mejora visual (espacios y modo oscuro).
+- Mejora visual.
+
+Con este sprint la plataforma queda completa, estable y lista para la entrega.
  
 # Sprint 4 - Planificación
  
@@ -857,6 +861,18 @@ Completar las funcionalidades más importantes pendientes relacionadas con estad
 - Demo interna.
  
 ---
+
+# Definición de Hecho
+
+Una historia se considerará terminada cuando:
+
+- El código esté subido al repositorio.
+- Cumpla todos los criterios de aceptación.
+- Haya sido revisada por otro miembro del equipo.
+- Funcione correctamente con la base de datos compartida.
+- No tenga errores críticos.
+- Esté integrada en la rama principal.
+
  
 # Resultado esperado
  
@@ -879,6 +895,8 @@ Y quedar muy avanzadas:
  
 - H2.4
 - H3.3
+
+Con este sprint la plataforma queda prácticamente terminada para el último sprint.
  
 # Sprint 3 - Planificación
  
@@ -1255,6 +1273,54 @@ Todos los integrantes colaborarán en:
 - Desarrollo de estadísticas.
 - Desarrollo de foto de perfil y banner.
 - Desarrollo de listas públicas.
+
+## Semana 2
+
+### Días 6-8
+
+- Frontend.
+- Integración.
+- Validaciones.
+
+### Días 9-10
+
+- Testing completo.
+- Corrección de errores.
+- Revisión de criterios de aceptación.
+- Demo interna.
+
+---
+
+# Definición de Hecho
+
+Una historia se considerará terminada cuando:
+
+- El código esté subido al repositorio.
+- Cumpla todos los criterios de aceptación.
+- Haya sido revisada por otro miembro del equipo.
+- Funcione correctamente con la base de datos compartida.
+- No tenga errores críticos.
+- Esté integrada en la rama principal.
+
+---
+
+# Resultado esperado
+
+Al finalizar el Sprint 3 deberán quedar terminadas:
+
+- H2.6 Listas públicas de otros usuarios.
+- H7.5 Compartir listas.
+- H1.3 Subir obra.
+- H1.8 Registrar progreso.
+- H1.10 Estadísticas de actividad.
+- H3.1 Ficha de creador.
+- H3.2 Filmografía/Bibliografía.
+- H4.2 Foto de perfil.
+- H4.4 Banner de perfil.
+- H4.5 Actividad reciente.
+- Mejoras técnicas y de usabilidad.
+
+Con este sprint la plataforma deja de ser solo un producto mínimo: se pueden consultar perfiles, listas públicas y creadores, subir obras, registrar el progreso y ver estadísticas de consumo.
  
 # Sprint 2 - Planificación
  
