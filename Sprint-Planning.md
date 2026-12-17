@@ -1517,7 +1517,7 @@ Desarrollar una versión más completa de la plataforma que permita a un usuario
  
 ### Historia asignada
  
-H6.1 y H.2 - Registro e inicio de sesión
+H6.1 y H6.2 - Registro e inicio de sesión
  
 ### Tareas
  
