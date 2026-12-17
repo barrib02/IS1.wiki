@@ -43,6 +43,7 @@ Para cada riesgo estimamos la **probabilidad** de que ocurra y el **impacto** qu
 | R9 | Errores en estados, valoraciones, reseñas y progreso | Técnico | Controlar | Media | Media | 4 (Media) |
 | R12 | Errores en permisos y privacidad | Técnico | Controlar | Baja | Alta | 3 (Media) |
 | R3 | Pérdida de código o conflictos al compartirlo | Proyecto | Asumir | Baja | Alta | 3 (Media) |
+| R13 | Límite de almacenamiento de la base de datos compartida | Técnico | Evitar | Baja | Alta | 3 (Media) |
  
 ## 3. Reducción, supervisión y gestión del riesgo
  
@@ -165,6 +166,15 @@ Cuando varias personas modifican el mismo código pueden aparecer conflictos o p
 - **Reducción.** Trabajamos todos sobre la rama principal, por lo que hacemos `git pull` antes de empezar y antes de subir, subimos cambios pequeños y con frecuencia, y avisamos cuando se va a tocar un archivo compartido.
 - **Supervisión.** En los daily preguntamos si alguien ha tenido conflictos o ha tocado archivos compartidos.
 - **Gestión.** Recuperar la última versión estable del repositorio y resolver los conflictos entre dos personas.
+
+
+### 3.13. R13 - Límite de almacenamiento de la base de datos compartida
+
+Toda la aplicación usa una única base de datos compartida cuyo espacio es limitado. Si se llenara, la aplicación dejaría de guardar valoraciones, reseñas, listas y estados de todo el equipo a la vez. Aún no ha ocurrido (probabilidad baja), pero su impacto sería alto, y por eso lo evitamos desde el diseño en lugar de esperar a que pase. El riesgo se hizo más importante al integrar las APIs externas (TMDB, Google Books y RAWG), porque copiar su catálogo entero habría llenado el espacio en poco tiempo.
+
+- **Reducción.** De las obras que vienen de una API se guarda solo una referencia mínima (la API de origen, su identificador, el tipo, el título, el idioma y los géneros), lo imprescindible para que las valoraciones, reseñas, listas y estados de las personas puedan apuntar a la obra. El resto de los datos y las portadas no se copian: se obtienen de la API cuando se muestra la obra, y las portadas de las obras subidas a mano se guardan como una dirección (URL) y no como imagen. Las fotos de perfil se guardan en un servicio externo de imágenes, no en la base de datos. Además, las búsquedas repetidas se atienden desde una caché y no se guardan.
+- **Supervisión.** Al cambiar el modelo de datos o añadir una integración nueva, se revisa qué datos nuevos se guardan y si se pueden pedir a la API en lugar de copiarlos. Se vigila el uso de espacio de la base de datos en el panel del proveedor al cerrar cada sprint.
+- **Gestión.** Si el espacio se acercara al límite, borrar los datos de prueba y las referencias de obras que nadie ha usado, y reducir lo que se guarda de cada obra.
  
 ## 4. Planificación temporal
  
@@ -189,4 +199,5 @@ Historial completo de este documento, reconstruido a partir de las versiones de 
 | 10/12/2026 | Álvaro Mota | Respuesta a las revisiones técnicas (RTF). Se definen los **niveles de la escala** de probabilidad e impacto y la **línea de corte** (qué riesgos reciben seguimiento completo y cuáles solo revisión en la retrospectiva). Se añade la **estrategia** de cada riesgo (evitar, controlar, asumir o transferir) y la nueva sección 3.0 de **seguimiento de los riesgos críticos** (R1, R4 y R7) con responsable, señal observable, umbral, fecha de revisión y estado. Se asignan **responsables y fecha de revisión** a los riesgos de gravedad 6 (R2, R5, R10 y R11) y se añaden señales de alarma a las medidas de supervisión. Se actualizan R8 (rendimiento: lo hecho en el Sprint 4, con menos consultas y resultados limitados a 50) y R10 (criterios que faltaban en H1.3 y H8.1) con lo ocurrido en el Sprint 4, y se reescriben las medidas de R3 para reflejar que el equipo trabaja sobre la rama principal. |
 | 13/12/2026 | Álvaro Mota | **Error:** el contenido de esta página se sustituyó por una copia del texto de la planificación del Sprint 5 al pegar el texto en la página equivocada. Durante tres días el documento de riesgos no estuvo disponible en la Wiki. |
 | 16/12/2026 | Iyán Díaz | Se restaura el documento de riesgos tal como estaba el 10/12/2026 y se completa este registro de cambios. |
+| 16/12/2026 | Paula Martínez | Se añade el riesgo R13 (límite de almacenamiento de la base de datos compartida) y su plan. Documenta una decisión que el equipo ya había aplicado al programar las integraciones con las APIs: guardar solo una referencia mínima de las obras externas y no copiar sus portadas. |
  
