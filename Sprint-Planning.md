@@ -665,7 +665,15 @@ Completar las funcionalidades más importantes pendientes relacionadas con estad
   - Música.
  
 ---
- 
+## Historias que continúan de sprints anteriores
+
+Además de las historias de este sprint, se continúa con tres que ya estaban empezadas y están asignadas en el reparto:
+
+- H1.3 Editar obra enviada.
+- H2.4 Obras similares (muy avanzada al terminar el sprint).
+- H3.3 Creadores relacionados (muy avanzada al terminar el sprint).
+
+
 # Reparto del Trabajo
  
 ## Persona 1 - Estadísticas, exportación y progreso
