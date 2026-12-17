@@ -44,19 +44,19 @@
 
 ## ¿Qué hemos hecho?
 
-1. Hemos mejorado el buscador, incorporando filtros de idioma y una ordenación de las obras según su relevancia y popularidad, tanto externa como interna.
-2. Hemos incorporado el almacenamiento de idiomas y géneros de las obras externas, permitiendo también registrar nuevos géneros dinámicamente.
-3. Hemos desarrollado un sistema de recomendaciones personalizadas basado en las valoraciones, los favoritos y las preferencias de cada usuario.
-4. Hemos incorporado la selección del país en la configuración del usuario para consultar la disponibilidad de películas y series en las plataformas correspondientes.
-5. Hemos optimizado el rendimiento del buscador mediante una caché temporal, la ejecución simultánea de consultas a las APIs externas y mejoras en el autocompletado.
-6. Hemos conseguido reducir un 97,5 % el tiempo medio de las búsquedas repetidas mediante el uso de la caché.
-7. Hemos mejorado la presentación visual de las fichas de las obras y del perfil.
-8. Hemos desarrollado 230 nuevas pruebas unitarias, recuperado 6 pruebas anteriores y corregido los errores detectados durante su ejecución.
+- Hemos mejorado el buscador, incorporando filtros de idioma y una ordenación de las obras según su relevancia y popularidad, tanto externa como interna.
+- Hemos incorporado el almacenamiento de idiomas y géneros de las obras externas, permitiendo también registrar nuevos géneros dinámicamente.
+- Hemos desarrollado un sistema de recomendaciones personalizadas basado en las valoraciones, los favoritos y las preferencias de cada usuario.
+- Hemos incorporado la selección del país en la configuración del usuario para consultar la disponibilidad de películas y series en las plataformas correspondientes.
+- Hemos optimizado el rendimiento del buscador mediante una caché temporal, la ejecución simultánea de consultas a las APIs externas y mejoras en el autocompletado.
+- Hemos conseguido reducir un 97,5 % el tiempo medio de las búsquedas repetidas mediante el uso de la caché.
+- Hemos mejorado la presentación visual de las fichas de las obras y del perfil.
+- Hemos desarrollado 230 nuevas pruebas unitarias, recuperado 6 pruebas anteriores y corregido los errores detectados durante su ejecución.
 
 ## ¿Qué vamos a hacer?
 
-1. Actualizar las historias de usuario, sus criterios de aceptación y el tablero Kanban.
-2. Documentar las funcionalidades desarrolladas, las pruebas unitarias y los resultados de la optimización.
+- Actualizar las historias de usuario, sus criterios de aceptación y el tablero Kanban.
+- Documentar las funcionalidades desarrolladas, las pruebas unitarias y los resultados de la optimización.
 
 
 # 05/12/2026 (Sprint 5)
@@ -88,125 +88,125 @@
 # 04/12/2026 (Sprint 5)
 
 ## ¿Qué hemos hecho?
-1. Hemos completado la historia de usuario H4.2 (Foto de perfil), estableciendo una imagen de perfil por defecto para aquellos usuarios que no hayan subido una fotografía propia.
-2. Hemos completado la mejora de la historia H6.1 (Registro), garantizando que el correo electrónico no se almacene en la base de datos cuando falle el envío del correo de verificación.
-3. Hemos desarrollado la historia de usuario H2.7 (Tendencias), incorporando una sección dedicada a mostrar el contenido más popular de la plataforma. Se considera el contenido con más valoraciones al más popular.
-4. Hemos organizado las tendencias por tipo de obra para facilitar la navegación y el descubrimiento de contenido.
-5. Hemos habilitado el acceso directo a la ficha técnica de cada obra desde la sección de tendencias.
-6. Hemos implementado la actualización automática de las tendencias con una periodicidad de menos de 24 horas.
-7. Hemos desarrollado la historia de usuario H8.3 (Suspender usuarios), permitiendo a los administradores suspender cuentas que incumplen las normas de la comunidad.
-8. Hemos añadido la funcionalidad para restaurar cuentas previamente suspendidas.
-9. Hemos incorporado un historial de sanciones para registrar las acciones administrativas realizadas sobre los usuarios.
-10. Hemos garantizado que las cuentas suspendidas no puedan iniciar sesión mientras la sanción permanezca activa.
-11. Hemos realizado pruebas funcionales y de integración para validar el correcto comportamiento de las nuevas funcionalidades implementadas.
+- Hemos completado la historia de usuario H4.2 (Foto de perfil), estableciendo una imagen de perfil por defecto para aquellos usuarios que no hayan subido una fotografía propia.
+- Hemos completado la mejora de la historia H6.1 (Registro), garantizando que el correo electrónico no se almacene en la base de datos cuando falle el envío del correo de verificación.
+- Hemos desarrollado la historia de usuario H2.7 (Tendencias), incorporando una sección dedicada a mostrar el contenido más popular de la plataforma. Se considera el contenido con más valoraciones al más popular.
+- Hemos organizado las tendencias por tipo de obra para facilitar la navegación y el descubrimiento de contenido.
+- Hemos habilitado el acceso directo a la ficha técnica de cada obra desde la sección de tendencias.
+- Hemos implementado la actualización automática de las tendencias con una periodicidad de menos de 24 horas.
+- Hemos desarrollado la historia de usuario H8.3 (Suspender usuarios), permitiendo a los administradores suspender cuentas que incumplen las normas de la comunidad.
+- Hemos añadido la funcionalidad para restaurar cuentas previamente suspendidas.
+- Hemos incorporado un historial de sanciones para registrar las acciones administrativas realizadas sobre los usuarios.
+- Hemos garantizado que las cuentas suspendidas no puedan iniciar sesión mientras la sanción permanezca activa.
+- Hemos realizado pruebas funcionales y de integración para validar el correcto comportamiento de las nuevas funcionalidades implementadas.
 
 ## ¿Qué vamos a hacer?
-1. Corregir las incidencias detectadas durante las pruebas unitarias.
-2. Revisar la consistencia visual de la sección de reseñas, comentarios y valoraciones con el resto de la aplicación.
-3. Preparar la documentación técnica y de usuario correspondiente a las nuevas funcionalidades implementadas.
-4. Integrar los cambios con el resto de desarrollos del sprint y resolver posibles conflictos o incompatibilidades.
+- Corregir las incidencias detectadas durante las pruebas unitarias.
+- Revisar la consistencia visual de la sección de reseñas, comentarios y valoraciones con el resto de la aplicación.
+- Preparar la documentación técnica y de usuario correspondiente a las nuevas funcionalidades implementadas.
+- Integrar los cambios con el resto de desarrollos del sprint y resolver posibles conflictos o incompatibilidades.
 
 # 30/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
-1. Hemos completado la historia de usuario 2.4 (Obras similares): las fichas de las obras muestran recomendaciones en un desplegable, calculadas por géneros compartidos.
-2. Hemos indicado en cada recomendación los géneros en común con la obra original y hemos enlazado cada una con su ficha.
-3. Hemos garantizado un mínimo de cinco recomendaciones, tanto en las obras del catálogo de Shelfie como en las externas (TMDB, Google Books y RAWG).
-4. Hemos completado la historia de usuario 3.3 (Creadores relacionados): las fichas muestran el director, autor o desarrollador de la obra con enlace a su página.
-5. Hemos creado la página de creador, que muestra sus obras y un desplegable de creadores relacionados por géneros, con los géneros en común y los proyectos compartidos.
-6. Hemos añadido un buscador de creadores en la sección de búsqueda, que consulta el catálogo de Shelfie, TMDB, Google Books y RAWG.
-7. Hemos hecho públicos los endpoints de recomendaciones y creadores para que puedan consultarse sin iniciar sesión.
-8. Hemos mostrado los géneros en la ficha técnica de los libros de Google Books.
-9. Hemos añadido un selector de géneros (hasta cinco) al formulario de subida y edición de obras, de modo que las obras de la comunidad también aparecen en las recomendaciones.
-10. Hemos comprobado el funcionamiento de las recomendaciones, los creadores relacionados y el buscador directamente con la API.
+- Hemos completado la historia de usuario 2.4 (Obras similares): las fichas de las obras muestran recomendaciones en un desplegable, calculadas por géneros compartidos.
+- Hemos indicado en cada recomendación los géneros en común con la obra original y hemos enlazado cada una con su ficha.
+- Hemos garantizado un mínimo de cinco recomendaciones, tanto en las obras del catálogo de Shelfie como en las externas (TMDB, Google Books y RAWG).
+- Hemos completado la historia de usuario 3.3 (Creadores relacionados): las fichas muestran el director, autor o desarrollador de la obra con enlace a su página.
+- Hemos creado la página de creador, que muestra sus obras y un desplegable de creadores relacionados por géneros, con los géneros en común y los proyectos compartidos.
+- Hemos añadido un buscador de creadores en la sección de búsqueda, que consulta el catálogo de Shelfie, TMDB, Google Books y RAWG.
+- Hemos hecho públicos los endpoints de recomendaciones y creadores para que puedan consultarse sin iniciar sesión.
+- Hemos mostrado los géneros en la ficha técnica de los libros de Google Books.
+- Hemos añadido un selector de géneros (hasta cinco) al formulario de subida y edición de obras, de modo que las obras de la comunidad también aparecen en las recomendaciones.
+- Hemos comprobado el funcionamiento de las recomendaciones, los creadores relacionados y el buscador directamente con la API.
 
 ## ¿Qué vamos a hacer?
-1. Eliminar los datos de ejemplo de la base de datos antes de la entrega.
-2. Realizar la revisión conjunta de la aplicación cuando finalice el desarrollo del sprint.
-3. Corregir los errores que surjan en las pruebas de integración con el resto de funcionalidades del Sprint 4.
-4. Revisar la consistencia visual de los nuevos desplegables con el resto de la interfaz.
+- Eliminar los datos de ejemplo de la base de datos antes de la entrega.
+- Realizar la revisión conjunta de la aplicación cuando finalice el desarrollo del sprint.
+- Corregir los errores que surjan en las pruebas de integración con el resto de funcionalidades del Sprint 4.
+- Revisar la consistencia visual de los nuevos desplegables con el resto de la interfaz.
 
 # 28/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
-1. Hemos acabado la historia 7.3. 
-2. Hemos implementado la persistencia de comentarios en base de datos, creando las entidades, repositorios, servicios y controladores necesarios.
-3. Hemos conectado los comentarios con las reseñas para que cada reseña muestre sus comentarios asociados correctamente.
-4. Hemos desarrollado la interfaz de usuario para visualizar comentarios, incluyendo la carga dinámica y la opción de desplegar información adicional desde la ficha de una obra.
-5. Hemos integrado las reseñas de la comunidad en la vista de detalle de las obras, mostrando inicialmente las más relevantes y permitiendo cargar más contenido bajo demanda.
-6. Hemos completado la historia de usuario 7.4 (Me gusta en reseñas), permitiendo que los usuarios puedan indicar que una reseña les ha resultado útil.
-7. Hemos implementado la funcionalidad para añadir y retirar "me gusta" sobre las reseñas, actualizando el contador en tiempo real.
-8. Hemos adaptado los endpoints y servicios necesarios para gestionar las interacciones de los usuarios con las reseñas.
-9. Hemos desarrollado y revisado las pruebas unitarias asociadas a las funcionalidades de comentarios y valoraciones positivas.
-10. Hemos realizado pruebas de integración para validar la correcta interacción entre reseñas, comentarios y sistema de "me gusta".
-11. Hemos hecho la historia 7.1
+- Hemos acabado la historia 7.3. 
+- Hemos implementado la persistencia de comentarios en base de datos, creando las entidades, repositorios, servicios y controladores necesarios.
+- Hemos conectado los comentarios con las reseñas para que cada reseña muestre sus comentarios asociados correctamente.
+- Hemos desarrollado la interfaz de usuario para visualizar comentarios, incluyendo la carga dinámica y la opción de desplegar información adicional desde la ficha de una obra.
+- Hemos integrado las reseñas de la comunidad en la vista de detalle de las obras, mostrando inicialmente las más relevantes y permitiendo cargar más contenido bajo demanda.
+- Hemos completado la historia de usuario 7.4 (Me gusta en reseñas), permitiendo que los usuarios puedan indicar que una reseña les ha resultado útil.
+- Hemos implementado la funcionalidad para añadir y retirar "me gusta" sobre las reseñas, actualizando el contador en tiempo real.
+- Hemos adaptado los endpoints y servicios necesarios para gestionar las interacciones de los usuarios con las reseñas.
+- Hemos desarrollado y revisado las pruebas unitarias asociadas a las funcionalidades de comentarios y valoraciones positivas.
+- Hemos realizado pruebas de integración para validar la correcta interacción entre reseñas, comentarios y sistema de "me gusta".
+- Hemos hecho la historia 7.1
 
 ## ¿Qué vamos a hacer?
-1. Revisar el seguimiento de los usuarios. 
-2. Eliminar los datos de ejemplo de la base de datos antes de la entrega.
+- Revisar el seguimiento de los usuarios. 
+- Eliminar los datos de ejemplo de la base de datos antes de la entrega.
 
 # 25/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
-1. Hemos finalizado la integración de las APIs de TMDB, Google Books y RAWG.
-2. Hemos mejorado la búsqueda de obras y comprobado las posibles coincidencias antes de registrar nuevas obras.
-3. Hemos adaptado los estados de las obras según su tipo y su visualización en perfiles y listas.
-4. Hemos completado la historia de usuario 4.5 (Historial de actividad).
-5. Hemos implementado la historia de usuario 5.3 (Privacidad del perfil), dejando preparada la integración con el sistema de amigos.
-6. Hemos completado la historia de usuario 6.3 (Recuperación de contraseña).
-7. Hemos incorporado la validación de temporadas y episodios reales de las series.
-8. Hemos desarrollado y superado las pruebas unitarias y funcionales correspondientes.
-9. Hemos realizado una copia de seguridad de la base de datos principal y eliminado las obras manuales utilizadas durante las pruebas.
-10. Hemos actualizado y verificado el funcionamiento de la aplicación con la base de datos principal.
+- Hemos finalizado la integración de las APIs de TMDB, Google Books y RAWG.
+- Hemos mejorado la búsqueda de obras y comprobado las posibles coincidencias antes de registrar nuevas obras.
+- Hemos adaptado los estados de las obras según su tipo y su visualización en perfiles y listas.
+- Hemos completado la historia de usuario 4.5 (Historial de actividad).
+- Hemos implementado la historia de usuario 5.3 (Privacidad del perfil), dejando preparada la integración con el sistema de amigos.
+- Hemos completado la historia de usuario 6.3 (Recuperación de contraseña).
+- Hemos incorporado la validación de temporadas y episodios reales de las series.
+- Hemos desarrollado y superado las pruebas unitarias y funcionales correspondientes.
+- Hemos realizado una copia de seguridad de la base de datos principal y eliminado las obras manuales utilizadas durante las pruebas.
+- Hemos actualizado y verificado el funcionamiento de la aplicación con la base de datos principal.
 
 ## ¿Qué vamos a hacer?
-1. Continuar con el desarrollo de las tareas restantes del Sprint 4 por parte del resto del equipo.
-2. Integrar las funcionalidades sociales con las opciones de privacidad del perfil.
-3. Implementar la parte social de la aplicación para poder integrar el perfil público o exclusivo de amigos.
-3. Realizar la revisión conjunta de la aplicación cuando finalice el desarrollo del sprint.
+- Continuar con el desarrollo de las tareas restantes del Sprint 4 por parte del resto del equipo.
+- Integrar las funcionalidades sociales con las opciones de privacidad del perfil.
+- Implementar la parte social de la aplicación para poder integrar el perfil público o exclusivo de amigos.
+- Realizar la revisión conjunta de la aplicación cuando finalice el desarrollo del sprint.
 
 # 23/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
-1. Hemos avanzado en la integración de las APIs de TMDB y Google Books para incorporar películas, series y libros a la aplicación.
-2. Hemos mejorado las fichas de las obras, incluyendo sus imágenes, información y plataformas disponibles.
-3. Hemos adaptado el almacenamiento de las obras externas para optimizar el espacio utilizado en la base de datos.
-4. Hemos creado una rama de pruebas en Neon para trabajar sin afectar a la base de datos principal.
-5. Hemos realizado pruebas de integración de las APIs con las funcionalidades existentes.
+- Hemos avanzado en la integración de las APIs de TMDB y Google Books para incorporar películas, series y libros a la aplicación.
+- Hemos mejorado las fichas de las obras, incluyendo sus imágenes, información y plataformas disponibles.
+- Hemos adaptado el almacenamiento de las obras externas para optimizar el espacio utilizado en la base de datos.
+- Hemos creado una rama de pruebas en Neon para trabajar sin afectar a la base de datos principal.
+- Hemos realizado pruebas de integración de las APIs con las funcionalidades existentes.
 
 ## ¿Qué vamos a hacer?
-1. Finalizar la integración de las APIs, incluyendo RAWG para los videojuegos.
-2. Mejorar la búsqueda de obras y los estantes de recomendaciones.
-3. Revisar y limpiar las obras introducidas manualmente durante las pruebas.
-4. Continuar con el desarrollo de las historias de usuario asignadas al Sprint 4.
+- Finalizar la integración de las APIs, incluyendo RAWG para los videojuegos.
+- Mejorar la búsqueda de obras y los estantes de recomendaciones.
+- Revisar y limpiar las obras introducidas manualmente durante las pruebas.
+- Continuar con el desarrollo de las historias de usuario asignadas al Sprint 4.
 
 
 # 22/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
-1. Hemos corregido la navegación desde los favoritos hacia las fichas de TMDB.
-2. Hemos adaptado la información devuelta por el sistema de favoritos para identificar las obras externas.
-3. Hemos comprobado que las películas de TMDB se abren correctamente desde las listas y los favoritos.
-4. Hemos revisado y corregido un error introducido en el código del perfil.
-5. Hemos verificado el funcionamiento de la integración con TMDB.
+- Hemos corregido la navegación desde los favoritos hacia las fichas de TMDB.
+- Hemos adaptado la información devuelta por el sistema de favoritos para identificar las obras externas.
+- Hemos comprobado que las películas de TMDB se abren correctamente desde las listas y los favoritos.
+- Hemos revisado y corregido un error introducido en el código del perfil.
+- Hemos verificado el funcionamiento de la integración con TMDB.
 
 ## ¿Qué vamos a hacer?
-1. Comenzar con la integración de la siguiente API externa.
-2. Continuar con las tareas asignadas a la Persona 2.
-3. Realizar las pruebas necesarias para comprobar el funcionamiento de la nueva integración.
+- Comenzar con la integración de la siguiente API externa.
+- Continuar con las tareas asignadas a la Persona 2.
+- Realizar las pruebas necesarias para comprobar el funcionamiento de la nueva integración.
 
 # 21/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
-1. Hemos continuado con la integración de TMDB para películas y series.
-2. Hemos revisado cómo se almacenan las obras externas en Neon, evitando guardar información innecesaria.
-3. Hemos corregido la identificación de las obras procedentes de TMDB.
-4. Hemos adaptado las listas para que las obras externas abran sus fichas completas.
+- Hemos continuado con la integración de TMDB para películas y series.
+- Hemos revisado cómo se almacenan las obras externas en Neon, evitando guardar información innecesaria.
+- Hemos corregido la identificación de las obras procedentes de TMDB.
+- Hemos adaptado las listas para que las obras externas abran sus fichas completas.
 
 ## ¿Qué vamos a hacer?
-1. Comprobar el funcionamiento de las obras externas desde los favoritos.
-2. Corregir los posibles problemas de navegación entre las distintas páginas.
-3. Continuar con las tareas de integración de APIs.
+- Comprobar el funcionamiento de las obras externas desde los favoritos.
+- Corregir los posibles problemas de navegación entre las distintas páginas.
+- Continuar con las tareas de integración de APIs.
 
 # 18/11/2026 (Sprint 4)
 
@@ -241,138 +241,138 @@
 
 ## ¿Qué hemos hecho?
 
-1. Hemos completado la funcionalidad de registro de progreso de usuario sobre las obras.
-2. Hemos ampliado la entidad de relación usuario\-obra para almacenar información de progreso.
-3. Hemos añadido persistencia del progreso en la base de datos mediante una nueva columna específica.
-4. Hemos implementado los métodos de servicio necesarios para guardar y consultar el progreso de una obra.
-5. Hemos desarrollado endpoints REST para actualizar y recuperar el progreso asociado a un usuario y una obra.
-6. Hemos integrado la funcionalidad de progreso dentro de la ficha individual de cada obra.
-7. Hemos añadido un campo específico para introducir el progreso desde la interfaz de usuario.
-8. Hemos implementado la carga automática del progreso previamente guardado al acceder a una obra.
-9. Hemos desarrollado la actualización dinámica de las etiquetas de progreso según el tipo de contenido.
-10. Hemos añadido textos específicos para libros (páginas leídas), series (episodios vistos), videojuegos (porcentaje completado) y películas (porcentaje visto).
-11. Hemos incorporado placeholders adaptados a cada tipo de obra para mejorar la experiencia de usuario.
-12. Hemos implementado la recuperación de todos los progresos asociados a un usuario.
-13. Hemos desarrollado un endpoint para consultar el conjunto de progresos de un usuario.
-14. Hemos realizado pruebas funcionales completas del sistema de progreso.
-15. Hemos validado el correcto almacenamiento y recuperación de datos desde PostgreSQL.
-16. Hemos corregido incidencias relacionadas con constructores, persistencia y sincronización entre frontend y backend.
+- Hemos completado la funcionalidad de registro de progreso de usuario sobre las obras.
+- Hemos ampliado la entidad de relación usuario\-obra para almacenar información de progreso.
+- Hemos añadido persistencia del progreso en la base de datos mediante una nueva columna específica.
+- Hemos implementado los métodos de servicio necesarios para guardar y consultar el progreso de una obra.
+- Hemos desarrollado endpoints REST para actualizar y recuperar el progreso asociado a un usuario y una obra.
+- Hemos integrado la funcionalidad de progreso dentro de la ficha individual de cada obra.
+- Hemos añadido un campo específico para introducir el progreso desde la interfaz de usuario.
+- Hemos implementado la carga automática del progreso previamente guardado al acceder a una obra.
+- Hemos desarrollado la actualización dinámica de las etiquetas de progreso según el tipo de contenido.
+- Hemos añadido textos específicos para libros (páginas leídas), series (episodios vistos), videojuegos (porcentaje completado) y películas (porcentaje visto).
+- Hemos incorporado placeholders adaptados a cada tipo de obra para mejorar la experiencia de usuario.
+- Hemos implementado la recuperación de todos los progresos asociados a un usuario.
+- Hemos desarrollado un endpoint para consultar el conjunto de progresos de un usuario.
+- Hemos realizado pruebas funcionales completas del sistema de progreso.
+- Hemos validado el correcto almacenamiento y recuperación de datos desde PostgreSQL.
+- Hemos corregido incidencias relacionadas con constructores, persistencia y sincronización entre frontend y backend.
 
 ## ¿Qué vamos a hacer?
 
-1. Mostrar el progreso de las obras dentro del perfil de usuario.
-2. Desarrollar la visualización agregada de los progresos registrados.
-3. Implementar la historia de usuario H1.10 \- Estadísticas de actividad.
-4. Calcular el número de libros completados por usuario.
-5. Calcular el número de películas vistas por usuario.
-6. Calcular el número de series completadas por usuario.
-7. Calcular el número de videojuegos completados por usuario.
-8. Implementar la obtención de géneros favoritos en función de la actividad registrada.
-9. Crear los endpoints necesarios para consultar estadísticas personalizadas.
-10. Diseñar el panel visual de estadísticas dentro del perfil de usuario.
-11. Realizar pruebas funcionales y de integración sobre las estadísticas generadas.
-12. Revisar posibles mejoras de usabilidad en la interfaz de perfil y seguimiento de progreso.
-13. Resolver incidencias detectadas durante la implementación de progreso y estadísticas.
-14. Preparar la demostración de las nuevas funcionalidades para la Sprint Review.
+- Mostrar el progreso de las obras dentro del perfil de usuario.
+- Desarrollar la visualización agregada de los progresos registrados.
+- Implementar la historia de usuario H1.10 \- Estadísticas de actividad.
+- Calcular el número de libros completados por usuario.
+- Calcular el número de películas vistas por usuario.
+- Calcular el número de series completadas por usuario.
+- Calcular el número de videojuegos completados por usuario.
+- Implementar la obtención de géneros favoritos en función de la actividad registrada.
+- Crear los endpoints necesarios para consultar estadísticas personalizadas.
+- Diseñar el panel visual de estadísticas dentro del perfil de usuario.
+- Realizar pruebas funcionales y de integración sobre las estadísticas generadas.
+- Revisar posibles mejoras de usabilidad en la interfaz de perfil y seguimiento de progreso.
+- Resolver incidencias detectadas durante la implementación de progreso y estadísticas.
+- Preparar la demostración de las nuevas funcionalidades para la Sprint Review.
 
 # 13/11/2026 (Sprint 4)
 
 ## ¿Qué hemos hecho?
 
-1. Hemos completado la funcionalidad de listas públicas de usuarios.
-2. Hemos añadido la visualización de listas públicas accesibles para cualquier usuario autenticado.
-3. Hemos incorporado la información del creador y la descripción de cada lista pública.
-4. Hemos implementado la búsqueda de listas públicas desde el buscador principal mediante un sistema de pestañas (Obras / Listas).
-5. Hemos añadido autocompletado para la búsqueda de listas públicas.
-6. Hemos implementado la posibilidad de compartir listas mediante URL y mediante las opciones nativas del navegador (WhatsApp, correo electrónico, Telegram, etc.).
-7. Hemos desarrollado la funcionalidad de subida de obras por parte de los usuarios.
-8. Hemos añadido los campos de autor y estado de validación a las obras.
-9. Hemos implementado los endpoints para crear, editar y consultar el estado de validación de una obra.
-10. Hemos creado la interfaz para subir nuevas obras desde la aplicación.
-11. Hemos añadido acceso directo a la subida de obras desde el perfil del usuario.
-12. Hemos implementado un sistema de validación de obras mediante moderadores.
-13. Hemos creado los roles de usuario y moderador.
-14. Hemos desarrollado la pantalla de revisión de obras pendientes de validación.
-15. Hemos implementado las acciones de validar y rechazar obras.
-16. Hemos añadido la visualización de los estados PENDIENTE, VALIDADA y RECHAZADA.
-17. Hemos incorporado la descripción de las listas en el proceso de creación y edición.
-18. Hemos mejorado la gestión y visualización de listas dentro del perfil de usuario.
-19. Hemos realizado pruebas funcionales de todas las funcionalidades desarrolladas durante el sprint.
-20. Hemos corregido incidencias relacionadas con la base de datos, la validación de obras y la gestión de listas.
+- Hemos completado la funcionalidad de listas públicas de usuarios.
+- Hemos añadido la visualización de listas públicas accesibles para cualquier usuario autenticado.
+- Hemos incorporado la información del creador y la descripción de cada lista pública.
+- Hemos implementado la búsqueda de listas públicas desde el buscador principal mediante un sistema de pestañas (Obras / Listas).
+- Hemos añadido autocompletado para la búsqueda de listas públicas.
+- Hemos implementado la posibilidad de compartir listas mediante URL y mediante las opciones nativas del navegador (WhatsApp, correo electrónico, Telegram, etc.).
+- Hemos desarrollado la funcionalidad de subida de obras por parte de los usuarios.
+- Hemos añadido los campos de autor y estado de validación a las obras.
+- Hemos implementado los endpoints para crear, editar y consultar el estado de validación de una obra.
+- Hemos creado la interfaz para subir nuevas obras desde la aplicación.
+- Hemos añadido acceso directo a la subida de obras desde el perfil del usuario.
+- Hemos implementado un sistema de validación de obras mediante moderadores.
+- Hemos creado los roles de usuario y moderador.
+- Hemos desarrollado la pantalla de revisión de obras pendientes de validación.
+- Hemos implementado las acciones de validar y rechazar obras.
+- Hemos añadido la visualización de los estados PENDIENTE, VALIDADA y RECHAZADA.
+- Hemos incorporado la descripción de las listas en el proceso de creación y edición.
+- Hemos mejorado la gestión y visualización de listas dentro del perfil de usuario.
+- Hemos realizado pruebas funcionales de todas las funcionalidades desarrolladas durante el sprint.
+- Hemos corregido incidencias relacionadas con la base de datos, la validación de obras y la gestión de listas.
 
 ## ¿Qué vamos a hacer?
 
-1. Realizar una revisión completa de integración de todas las funcionalidades desarrolladas durante el sprint.
-2. Comprobar el comportamiento de los permisos de usuario y moderador en diferentes escenarios.
-3. Ejecutar pruebas manuales sobre las historias de usuario implementadas.
-4. Verificar el correcto funcionamiento de las búsquedas y del autocompletado de listas y obras.
-5. Revisar la interfaz de usuario para detectar posibles mejoras de usabilidad y presentación.
-6. Resolver errores o incidencias que puedan detectarse durante las pruebas finales.
-7. Preparar la demostración y documentación de las funcionalidades implementadas para la Sprint Review.
-8. Queda acabar el criterio de aceptación de la historia 1.3, "Puedo editar información enviada".
-9. Queda acabar el criterio de aceptación de la historia 8.1, "Puedo escribir una justificación" y "El autor recibe una notificación".
+- Realizar una revisión completa de integración de todas las funcionalidades desarrolladas durante el sprint.
+- Comprobar el comportamiento de los permisos de usuario y moderador en diferentes escenarios.
+- Ejecutar pruebas manuales sobre las historias de usuario implementadas.
+- Verificar el correcto funcionamiento de las búsquedas y del autocompletado de listas y obras.
+- Revisar la interfaz de usuario para detectar posibles mejoras de usabilidad y presentación.
+- Resolver errores o incidencias que puedan detectarse durante las pruebas finales.
+- Preparar la demostración y documentación de las funcionalidades implementadas para la Sprint Review.
+- Queda acabar el criterio de aceptación de la historia 1.3, "Puedo editar información enviada".
+- Queda acabar el criterio de aceptación de la historia 8.1, "Puedo escribir una justificación" y "El autor recibe una notificación".
 
 # 09/11/2026 (Sprint 3)
 ## ¿Qué hemos hecho?
-1. Hemos desarrollado las historias de usuario 4.2 (Foto de perfil), 4.4 (Banner de perfil) y 4.5 (Historial de actividad reciente).
-2. Hemos integrado el almacenamiento de imágenes para permitir la personalización del perfil.
-3. Hemos realizado las pruebas unitarias de las funcionalidades desarrolladas, obteniendo resultados satisfactorios.
-4. Hemos comprobado el funcionamiento de la foto de perfil desde la aplicación.
+- Hemos desarrollado las historias de usuario 4.2 (Foto de perfil), 4.4 (Banner de perfil) y 4.5 (Historial de actividad reciente).
+- Hemos integrado el almacenamiento de imágenes para permitir la personalización del perfil.
+- Hemos realizado las pruebas unitarias de las funcionalidades desarrolladas, obteniendo resultados satisfactorios.
+- Hemos comprobado el funcionamiento de la foto de perfil desde la aplicación.
 
 ## ¿Qué vamos a hacer?
-1. Comprobar el funcionamiento del banner y del historial de actividad desde la aplicación.
-2. Revisar la integración de las funcionalidades desarrolladas con el trabajo del resto del equipo.
-3. Continuar con la revisión y cierre del Sprint 3.
+- Comprobar el funcionamiento del banner y del historial de actividad desde la aplicación.
+- Revisar la integración de las funcionalidades desarrolladas con el trabajo del resto del equipo.
+- Continuar con la revisión y cierre del Sprint 3.
 
 # 08/11/2026 (Sprint 3)
 ## ¿Qué hemos hecho?
-1. Completar historia de usuario 3.1 (Ficha del creador)
-2. Completar historia de usuario 3.2 (Filmografía/Bibliografía)
-3. Crear pruebas unitarias relacionadas con los creadores y sus fichas técnicas. 
-4. Revisar las historias de usuario y la gestión de riesgos de cara a la revisión de calidad. 
-5. Añadir nuevos autores y obras a la base de datos para así poder mostrar desde la página web las nuevas funcionalidades añadidas al realizar las historias de usuario 3.1 y 3.2.
+- Completar historia de usuario 3.1 (Ficha del creador)
+- Completar historia de usuario 3.2 (Filmografía/Bibliografía)
+- Crear pruebas unitarias relacionadas con los creadores y sus fichas técnicas. 
+- Revisar las historias de usuario y la gestión de riesgos de cara a la revisión de calidad. 
+- Añadir nuevos autores y obras a la base de datos para así poder mostrar desde la página web las nuevas funcionalidades añadidas al realizar las historias de usuario 3.1 y 3.2.
 
 ## ¿Qué vamos a hacer?
-1. Seguir revisando las historias de usuario y la gestión de riesgos de cara a la revisión técnica. 
-2. Continuar con el desarrollo del sprint 3. 
+- Seguir revisando las historias de usuario y la gestión de riesgos de cara a la revisión técnica. 
+- Continuar con el desarrollo del sprint 3. 
 
 
 # 07/11/2026 (Sprint 3)
 ## ¿Qué hemos hecho?
-1. Hemos creado las pruebas unitarias de todo el código que teníamos ya al inicio del sprint.
-2. Hemos comenzado a desarrollar la historia de usuario 3.1 (Ficha del creador).
-3. Hemos revisado las historias de usuario y la gestión de riesgos, de cara a la revisión de calidad.
+- Hemos creado las pruebas unitarias de todo el código que teníamos ya al inicio del sprint.
+- Hemos comenzado a desarrollar la historia de usuario 3.1 (Ficha del creador).
+- Hemos revisado las historias de usuario y la gestión de riesgos, de cara a la revisión de calidad.
 
 ## ¿Qué vamos a hacer?
-1. Vamos a terminar con el desarrollo de la historia de usuario 3.1.
-2. Continuar con el desarrollo del sprint 3. 
+- Vamos a terminar con el desarrollo de la historia de usuario 3.1.
+- Continuar con el desarrollo del sprint 3. 
 
 
 # 28/10/2026
 
 ## ¿Qué hemos hecho?
 
-1. Hemos creado el backend del perfil de usuario, de favoritos y de listas personalizadas.
-2. Hemos creado el frontend del perfil y de las listas.
-3. Hemos ampliado el catálogo de la base de datos compartida con 24 obras nuevas.
+- Hemos creado el backend del perfil de usuario, de favoritos y de listas personalizadas.
+- Hemos creado el frontend del perfil y de las listas.
+- Hemos ampliado el catálogo de la base de datos compartida con 24 obras nuevas.
 
 ## ¿Qué vamos a hacer?
-1. Vamos a añadir un enlace a "Mi perfil" en la navegación (`search.html` y `work.html`).
+- Vamos a añadir un enlace a "Mi perfil" en la navegación (`search.html` y `work.html`).
 
 # 27/10/2026
 
 ## ¿Qué hemos hecho?
 
-1. Hemos comprobbado el correcto arranque de la aplicación con Java y la conexión exitosa con la base de datos PostgreSQL alojada en Neon.
-2. Hemos implementado los endpoints para consultar y actualizar el estado de una obra por usuario.
-3. Hemos adaptado las entidades correspondientes (como Valoración o Resena, por ejemplo) para poder asociarlas a los usuarios.
-4. Hemos actualizado los formularios frontend de valoraciones y reseñas para incluir el identificador de usuario.
+- Hemos comprobbado el correcto arranque de la aplicación con Java y la conexión exitosa con la base de datos PostgreSQL alojada en Neon.
+- Hemos implementado los endpoints para consultar y actualizar el estado de una obra por usuario.
+- Hemos adaptado las entidades correspondientes (como Valoración o Resena, por ejemplo) para poder asociarlas a los usuarios.
+- Hemos actualizado los formularios frontend de valoraciones y reseñas para incluir el identificador de usuario.
 
 ## ¿Qué vamos a hacer?
 
-1. Vamos a probar todas las funcionalidades desde la interfaz web.
-2. Vamos a integrar el estado de cada obra en las listas y la actividad (valoraciones y reseñas).
-3. Vamos a realizar más pruebas de integración para verificar que todo funcione correctamente con la base de datos.
+- Vamos a probar todas las funcionalidades desde la interfaz web.
+- Vamos a integrar el estado de cada obra en las listas y la actividad (valoraciones y reseñas).
+- Vamos a realizar más pruebas de integración para verificar que todo funcione correctamente con la base de datos.
 
 # 26/10/2026
 
@@ -417,88 +417,88 @@
 
 # 23/10/2026
 ## ¿Qué hemos hecho?
-1. Hemos configurado una base de datos PostgreSQL compartida en Neon para el proyecto.
-2. Hemos conectado correctamente el proyecto de Spring Boot en Eclipse con la base de datos de Neon mediante JDBC.
-3. Hemos solucionado los problemas de conexión provocados por el bloqueo del puerto 5432 en la red Wi-Fi.
-4. Hemos configurado las credenciales mediante variables de entorno (DB_USER y DB_PASSWORD) para evitar incluirlas en el código y en GitHub.
-5. Hemos comprobado que la aplicación arranca correctamente y que Hibernate crea las tablas correspondientes en Neon.
+- Hemos configurado una base de datos PostgreSQL compartida en Neon para el proyecto.
+- Hemos conectado correctamente el proyecto de Spring Boot en Eclipse con la base de datos de Neon mediante JDBC.
+- Hemos solucionado los problemas de conexión provocados por el bloqueo del puerto 5432 en la red Wi-Fi.
+- Hemos configurado las credenciales mediante variables de entorno (DB_USER y DB_PASSWORD) para evitar incluirlas en el código y en GitHub.
+- Hemos comprobado que la aplicación arranca correctamente y que Hibernate crea las tablas correspondientes en Neon.
 
 ## ¿Qué vamos a hacer?
-1.Configurar la conexión a Neon en los Eclipse de todos los integrantes del equipo.
-2.Configurar pgAdmin 4 en cada ordenador para poder consultar y gestionar la base de datos compartida.
-3.Comprobar que todos los integrantes pueden acceder correctamente a las mismas tablas y datos.
-4.Realizar pruebas de inserción, modificación y consulta de datos desde diferentes ordenadores para verificar que la base de datos funciona de forma compartida.
+- Configurar la conexión a Neon en los Eclipse de todos los integrantes del equipo.
+- Configurar pgAdmin 4 en cada ordenador para poder consultar y gestionar la base de datos compartida.
+- Comprobar que todos los integrantes pueden acceder correctamente a las mismas tablas y datos.
+- Realizar pruebas de inserción, modificación y consulta de datos desde diferentes ordenadores para verificar que la base de datos funciona de forma compartida.
 
 # 18/10/2026
 
 ## ¿Qué hemos hecho?
-1. Hemos modificado ObraService para adecuarlo a los cambios hechos en el código.
-2. Hemos implementado el endpoint para cambiar el estado de una obra.
+- Hemos modificado ObraService para adecuarlo a los cambios hechos en el código.
+- Hemos implementado el endpoint para cambiar el estado de una obra.
 
 ## ¿Qué vamos a hacer?
 
-1. Vamos a ampliar la información visible de cada obra.
-2. Vamos a conectar conn PostgreSQL para que los datos se mantengan al cerrar la aplicación.
+- Vamos a ampliar la información visible de cada obra.
+- Vamos a conectar conn PostgreSQL para que los datos se mantengan al cerrar la aplicación.
 
 # 17/10/2026
 ## ¿Qué hemos hecho?
-1. Hemos instalado y configurado PostgreSQL para el proyecto, creando la base de datos goodreadsplus y conectándola correctamente con Spring Boot.
-2. Hemos creado el modelo de datos de las obras mediante la entidad Obra, además de los enumerados TipoObra y los géneros de las obras.
-3. Hemos creado el repositorio ObraRepository usando JPA para poder acceder a las obras almacenadas en la base de datos.
-4. Hemos migrado el servicio de obras para que deje de utilizar listas en memoria y empiece a trabajar con PostgreSQL.
-5. Hemos implementado el endpoint de búsqueda por título utilizando consultas sobre la base de datos y búsquedas parciales mediante Spring Data JPA.
-6. Hemos solucionado distintos errores de configuración y mapeo en Spring Boot, incluyendo conflictos entre controladores y rutas duplicadas.
-7. Hemos creado la página search.html con una barra de búsqueda que consulta el backend mediante peticiones HTTP.
-8. Hemos implementado la página de resultados para mostrar las obras encontradas y la información básica de cada una.
-9. Hemos añadido enlaces desde los resultados de búsqueda hacia la ficha de cada obra para facilitar la navegación dentro de la aplicación.
-10. Hemos realizado pruebas del buscador comprobando búsquedas sin resultados, coincidencias parciales y resultados múltiples.
-11. Hemos revisado el modelo de datos y detectado que los estados, valoraciones y reseñas deben estar asociados a cada usuario en lugar de a la obra, preparando el sistema para futuras funcionalidades de usuarios.
+- Hemos instalado y configurado PostgreSQL para el proyecto, creando la base de datos goodreadsplus y conectándola correctamente con Spring Boot.
+- Hemos creado el modelo de datos de las obras mediante la entidad Obra, además de los enumerados TipoObra y los géneros de las obras.
+- Hemos creado el repositorio ObraRepository usando JPA para poder acceder a las obras almacenadas en la base de datos.
+- Hemos migrado el servicio de obras para que deje de utilizar listas en memoria y empiece a trabajar con PostgreSQL.
+- Hemos implementado el endpoint de búsqueda por título utilizando consultas sobre la base de datos y búsquedas parciales mediante Spring Data JPA.
+- Hemos solucionado distintos errores de configuración y mapeo en Spring Boot, incluyendo conflictos entre controladores y rutas duplicadas.
+- Hemos creado la página search.html con una barra de búsqueda que consulta el backend mediante peticiones HTTP.
+- Hemos implementado la página de resultados para mostrar las obras encontradas y la información básica de cada una.
+- Hemos añadido enlaces desde los resultados de búsqueda hacia la ficha de cada obra para facilitar la navegación dentro de la aplicación.
+- Hemos realizado pruebas del buscador comprobando búsquedas sin resultados, coincidencias parciales y resultados múltiples.
+- Hemos revisado el modelo de datos y detectado que los estados, valoraciones y reseñas deben estar asociados a cada usuario en lugar de a la obra, preparando el sistema para futuras funcionalidades de usuarios.
 
 
 ## ¿Qué vamos a hacer?
-1. Vamos a mejorar la ficha técnica de las obras para mostrar más información y cambiar mismo estilo visual utilizado en el buscador.
-2. Vamos a seguir adaptando el modelo de datos para que los estados, valoraciones y reseñas sean personales para cada usuario que inicie sesión.
-3. Vamos a revisar los datos almacenados en PostgreSQL y completar las descripciones e información de prueba de las obras.
-4. Vamos a terminar la integración entre buscador, fichas técnicas y resto de funcionalidades de la plataforma.
-5. Vamos a realizar más pruebas de integración para validar el funcionamiento conjunto de la base de datos, backend y frontend.
+- Vamos a mejorar la ficha técnica de las obras para mostrar más información y cambiar mismo estilo visual utilizado en el buscador.
+- Vamos a seguir adaptando el modelo de datos para que los estados, valoraciones y reseñas sean personales para cada usuario que inicie sesión.
+- Vamos a revisar los datos almacenados en PostgreSQL y completar las descripciones e información de prueba de las obras.
+- Vamos a terminar la integración entre buscador, fichas técnicas y resto de funcionalidades de la plataforma.
+- Vamos a realizar más pruebas de integración para validar el funcionamiento conjunto de la base de datos, backend y frontend.
 
 # 14/10/2026
 ## ¿Qué hemos hecho?
-1. Hemos desarrollado las funcionalidades de valoraciones por estrellas (H1.4) y reseñas (H1.5).
-2. Hemos creado las entidades Valoracion y Reseña y sus correspondientes repositorios, servicios y controladores.
-3. Hemos implementado los métodos para crear, consultar, editar y eliminar valoraciones y reseñas.
-4. Hemos añadido la validación de las puntuaciones y el límite de 200 palabras para las reseñas.
-5. Hemos relacionado las valoraciones y reseñas con el ID de cada obra.
-6. Hemos creado la interfaz web para valorar obras mediante estrellas y escribir reseñas.
-7. Hemos implementado la carga de valoraciones y reseñas existentes, así como su modificación y eliminación desde la interfaz.
-8. Hemos realizado pruebas manuales para comprobar que las funcionalidades funcionan correctamente.
-10. Hemos solucionado los errores encontrados durante el desarrollo.
+- Hemos desarrollado las funcionalidades de valoraciones por estrellas (H1.4) y reseñas (H1.5).
+- Hemos creado las entidades Valoracion y Reseña y sus correspondientes repositorios, servicios y controladores.
+- Hemos implementado los métodos para crear, consultar, editar y eliminar valoraciones y reseñas.
+- Hemos añadido la validación de las puntuaciones y el límite de 200 palabras para las reseñas.
+- Hemos relacionado las valoraciones y reseñas con el ID de cada obra.
+- Hemos creado la interfaz web para valorar obras mediante estrellas y escribir reseñas.
+- Hemos implementado la carga de valoraciones y reseñas existentes, así como su modificación y eliminación desde la interfaz.
+- Hemos realizado pruebas manuales para comprobar que las funcionalidades funcionan correctamente.
+- Hemos solucionado los errores encontrados durante el desarrollo.
 
 ## ¿Qué vamos a hacer?
-1. Comprobar la integración de las valoraciones y reseñas con el resto de funcionalidades del proyecto.
-2. Realizar pruebas adicionales para detectar posibles errores.
-3. Corregir las incidencias que puedan aparecer durante la integración.
+- Comprobar la integración de las valoraciones y reseñas con el resto de funcionalidades del proyecto.
+- Realizar pruebas adicionales para detectar posibles errores.
+- Corregir las incidencias que puedan aparecer durante la integración.
 
 # 07/10/2026
 ## ¿Qué hemos hecho?
-1. Hemos creado los paquetes sobre los que trabajaremos durante todo el proyecto.
-2. Hemos creado una clase para el dto.
-3. Hemos creado una clase de control para comprobar que funciona el dto.
+- Hemos creado los paquetes sobre los que trabajaremos durante todo el proyecto.
+- Hemos creado una clase para el dto.
+- Hemos creado una clase de control para comprobar que funciona el dto.
 
 ## ¿Qué vamos a hacer?
-1. Hay que crear las entidades obra, usuario, reseña y recomendación.
-2. Conectarlo al postgre.
-3. Crear las tablas y guardar los datos.
+- Hay que crear las entidades obra, usuario, reseña y recomendación.
+- Conectarlo al postgre.
+- Crear las tablas y guardar los datos.
 
 # 06/10/2026
 ## ¿Qué hemos hecho?
-1. Hemos presentado el proyecto en clase y hemos recibido el feedback del profesor. 
-2. Hemos creado nuevas historias de usuario para que el proyecto no se quede tan pequeño.
-3. Hemos añadido las nuevas historias de usuario en el backlog del kanban y hemos marcado como completadas las tareas que se terminaron la semana pasada.
-4. Hemos metido el proyecto en git para que todos podamos tener acceso al código.
-5. Hemos hecho el primer Sprint Planning.
+- Hemos presentado el proyecto en clase y hemos recibido el feedback del profesor. 
+- Hemos creado nuevas historias de usuario para que el proyecto no se quede tan pequeño.
+- Hemos añadido las nuevas historias de usuario en el backlog del kanban y hemos marcado como completadas las tareas que se terminaron la semana pasada.
+- Hemos metido el proyecto en git para que todos podamos tener acceso al código.
+- Hemos hecho el primer Sprint Planning.
 
 ## ¿Qué vamos a hacer?
-1. Vamos a ayudarnos de la IA para dividir las tareas en este primer Sprint.
-2. Vamos a definir mejor las tareas del Sprint Planning, poniendo dependencias y tamaños.
-3. Vamos a empezar a poner las primeras líneas de código, intentando familiarizarnos con las tecnologías.
+- Vamos a ayudarnos de la IA para dividir las tareas en este primer Sprint.
+- Vamos a definir mejor las tareas del Sprint Planning, poniendo dependencias y tamaños.
+- Vamos a empezar a poner las primeras líneas de código, intentando familiarizarnos con las tecnologías.
